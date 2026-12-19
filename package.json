@@ -16,6 +16,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "e2e": "npm run build && node e2e/run.mjs",
+    "store-images": "npm run build && node e2e/store.mjs",
     "icons": "node scripts/make-icons.mjs",
     "record-fixtures": "tsx scripts/record-fixtures.ts",
     "zip": "node scripts/zip.mjs",
