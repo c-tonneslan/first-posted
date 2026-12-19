@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>First Posted options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <header class="brand">
+        <img src="icons/icon-48.png" width="40" height="40" alt="" />
+        <div>
+          <h1>First Posted</h1>
+          <p class="muted">When a job was really first posted, from the job board's own API.</p>
+        </div>
+      </header>
+
+      <section aria-labelledby="features-h">
+        <h2 id="features-h">Features</h2>
+        <p>The posting date, age and verdict are always shown. Everything else can be turned off.</p>
+        <div class="toggles">
+          <label class="toggle">
+            <input type="checkbox" data-feature="autoShow" />
+            <span><strong>Show automatically on job pages</strong><br /><span class="muted">On Greenhouse, Lever and Ashby job pages. Off means the panel only appears when you click the First Posted toolbar button.</span></span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" data-feature="updated" />
+            <span><strong>Last updated</strong><br /><span class="muted">Greenhouse only. Flags an update made long after the job was posted, and says when it was a batch edit across the whole board instead.</span></span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" data-feature="duplicates" />
+            <span><strong>Same title</strong><br /><span class="muted">Other open postings at the company with the same title, ignoring case, punctuation and location. Different seniority levels are listed separately.</span></span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" data-feature="company" />
+            <span><strong>Company context</strong><br /><span class="muted">How many roles the company has open, and how many of them have been open 90 days or more.</span></span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" data-feature="pay" />
+            <span><strong>Pay range</strong><br /><span class="muted">From the job board's structured pay fields, or a dollar range stated in the description. Nothing is estimated.</span></span>
+          </label>
+        </div>
+        <p id="features-status" class="status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section aria-labelledby="cache-h">
+        <h2 id="cache-h">Cache</h2>
+        <p>Board listings and job reports are kept for 6 hours in <code>chrome.storage.local</code> on this device, so revisiting a job makes no requests.</p>
+        <div class="row actions">
+          <button type="button" id="clear-cache" class="btn">Clear cached results</button>
+        </div>
+        <p id="cache-status" class="status" role="status" aria-live="polite"></p>
+      </section>
+
+      <section aria-labelledby="privacy-h">
+        <h2 id="privacy-h">Privacy</h2>
+        <ul class="facts">
+          <li><strong>No analytics, no accounts, no server.</strong> Nothing about you or your browsing leaves your device.</li>
+          <li><strong>Requests go only to the public job board APIs</strong>: <code>boards-api.greenhouse.io</code>, <code>api.lever.co</code> and <code>api.ashbyhq.com</code>. No cookies are sent.</li>
+          <li><strong>Other sites are only read when you click the toolbar button</strong>, and then only the page address and its links, frames and script addresses, to find an embedded job.</li>
+        </ul>
+      </section>
+
+      <footer class="muted">
+        <a href="https://github.com/c-tonneslan/first-posted" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+        · v<span id="version"></span>
+      </footer>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
