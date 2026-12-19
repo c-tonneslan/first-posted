@@ -1,0 +1,2414 @@
+{
+ "recordedAt": "2026-12-19T22:01:48.137Z",
+ "ats": "ashby",
+ "board": "ramp",
+ "targets": [
+  {
+   "id": "09a9381c-677b-40a5-9ff1-027bd4302c13",
+   "why": "tiered-pay"
+  },
+  {
+   "id": "3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+   "why": "newest"
+  }
+ ],
+ "responses": {
+  "https://api.ashbyhq.com/posting-api/job-board/ramp?includeCompensation=true": {
+   "status": 200,
+   "body": {
+    "jobs": [
+     {
+      "id": "a6f959cb-1076-40d5-bfd1-7293cc77826b",
+      "title": "Paid Growth Lead, International",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b",
+      "publishedAt": "2026-12-19T06:47:34.720+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "085e48b9-793b-4d35-840f-bd3f36640648",
+      "title": "Organic Growth Lead, International",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/085e48b9-793b-4d35-840f-bd3f36640648",
+      "publishedAt": "2026-12-19T06:52:51.685+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "e963a548-bf8f-4788-8a5f-25f25926def1",
+      "title": "Field and Events Marketing Manager, UK",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1",
+      "publishedAt": "2026-12-19T06:58:44.396+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+      "title": "Field and Events Marketing Manager, Canada",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+      "publishedAt": "2026-12-19T07:04:30.756+00:00",
+      "location": "Remote (Canada)",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "compensation": {
+       "compensationTierSummary": "CA$161K – CA$272K • Offers Equity",
+       "scrapeableCompensationSalarySummary": "CA$161K - CA$272K",
+       "compensationTiers": [
+        {
+         "id": "6c7b7204-f5d1-44bf-b1af-5500d22468c7",
+         "tierSummary": "Target Base Salary CA$161K – CA$272K • Offers Equity",
+         "title": "Canada",
+         "additionalInformation": null,
+         "components": [
+          {
+           "id": "53adcb2e-9d4f-402d-a38b-f8f7d5fce9f4",
+           "summary": "Target Base Salary CA$161K – CA$272K",
+           "compensationType": "Salary",
+           "interval": "1 YEAR",
+           "currencyCode": "CAD",
+           "minValue": 161000,
+           "maxValue": 272000
+          },
+          {
+           "id": "7143b8ed-8d92-4942-bbde-6ddee897b90e",
+           "summary": "Offers Equity",
+           "compensationType": "EquityCashValue",
+           "interval": "1 YEAR",
+           "currencyCode": "CAD",
+           "minValue": null,
+           "maxValue": null
+          }
+         ]
+        }
+       ],
+       "summaryComponents": [
+        {
+         "compensationType": "Salary",
+         "interval": "1 YEAR",
+         "currencyCode": "CAD",
+         "minValue": 161000,
+         "maxValue": 272000
+        },
+        {
+         "compensationType": "EquityCashValue",
+         "interval": "1 YEAR",
+         "currencyCode": "CAD",
+         "minValue": null,
+         "maxValue": null
+        }
+       ]
+      },
+      "descriptionPlain": "ABOUT RAMP\n\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\n\nThe problems are high-stakes, data-dense, and unforgiving.\n\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\n\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\n\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\n\n\n\n\nABOUT THE ROLE \n\nSome of the best customer relationships start in a room: over dinner, around a roundtable, or through an unexpected conversation at a conference. We’re looking for someone to create those moments for Ramp in Canada, bringing together the people we want to reach through events that are genuinely worth their time.\n\nAs our Field and Events Marketing Manager, you’ll take on a founding field marketing role in Canada, with the freedom to build the events program rather than inherit a fixed playbook. You’ll choose and test the mix of Ramp-hosted, third-party and virtual events most likely to generate sales-qualified leads (SQLs). This is a hands-on individual-contributor role: you’ll own the calendar and budget, work closely with sales and turn promising ideas into a repeatable source of pipeline.\n\n\n\n\nWHAT YOU'LL DO\n\n - Set the program and budget. Build the program from the ground up, choosing where to invest across Ramp-hosted, co-hosted, third-party and virtual events. Agree SQL goals with sales, test formats and move budget towards what performs.\n\n - Create and deliver Ramp events. Develop in-person gatherings and virtual events that give our target customers real value, owning concepts, content, speakers, venues or platforms, suppliers and delivery.\n\n - Extend our reach. Build co-hosting partnerships and choose the conferences and community events worth investing in. Plan a presence that stands out, from speaking slots and side events to booth concepts and meeting programs.\n\n - Partner with sales throughout. Agree target accounts and invite lists, brief the team, make introductions and capture leads. Drive timely follow-up and clear handovers that turn event conversations into sales opportunities.\n\n - Measure and improve. Review SQLs, pipeline and cost per SQL with sales. Use results to decide which formats to scale, adapt or stop.\n\n - Build smarter ways of working. Use templates, checklists and AI-assisted workflows for research, invitations, briefings and follow-up so that the program grows without losing quality.\n\n\n\n\nWHAT YOU NEED\n\n - Hands-on experience delivering B2B events, from hosted experiences to third-party sponsorships, that generate qualified leads and pipeline.\n\n - Experience partnering with sales, aligning on targets, invite lists and follow-up that turns attendees into opportunities.\n\n - Knowledge of the Canadian events landscape, including relevant venues, suppliers and business communities.\n\n - Creativity and attention to detail, with the resourcefulness to take an idea from concept through to delivery.\n\n - Commercial and analytical judgment: you manage budgets, negotiate with suppliers and use results to improve each event.\n\n - Clear communication and confidence engaging senior audiences.\n\n\n\n\nNICE-TO-HAVES\n\n - Experience in fintech, financial services, another regulated industry or B2B software.\n\n - Experience building an events program in an early-stage market.\n\n - Existing relationships with venues, event organizers, communities or partners relevant to our audience in Canada.\n\n - Familiarity with CRM and marketing automation tools for lead capture and reporting.\n\n - French language skills.\n\n\n\n\nBENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)\n\n - Flexible PTO\n\n - Centralized home-office equipment ordering\n\n - Health and wellness stipend\n\n - Budget for intra-office travel\n\n - Weekly coffee stipend\n\n\n\n\nUNITED STATES\n\n - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents\n\n - One Medical annual membership\n\n - 401(k), including employer match on contributions made while employed by Ramp\n\n - Fertility HRA (up to $10,000 per year)\n\n - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay\n\n - Pet insurance\n\n - In-office perks: lunch, snacks, drinks, and more\n\n - Relocation expense coverage to NYC or SF (if needed)\n   \n   \n\n\nCANADA\n\n - Group medical, dental, and vision coverage through Sun Life\n\n - Life, AD&D, and disability coverage\n\n - Fertility drug coverage (up to $4,000 lifetime)\n\n - Group Retirement Plan with employer match (RRSP + DPSP)\n\n - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay\n\n - Employee Assistance Program and virtual care through Lumino Health\n\n\n\n\nUNITED KINGDOM\n\n - Private medical insurance through Freedom Elite\n\n - Virtual GP and at-home care via eMed x Livi\n\n - Workplace pension through Penfold, with salary sacrifice option\n\n - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay\n\n\n\n\nREFERRAL INSTRUCTIONS\n\nIf you are being referred for the role, please contact that person to apply on your behalf.\n\n \n\n\nOTHER NOTICES\n\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\n \n\nBeware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.\n\n \n\nRamp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice"
+     },
+     {
+      "id": "34413f8d-26bf-4bbc-8ade-eb309a0e2245",
+      "title": " Software Engineer, Security, Cloud",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/34413f8d-26bf-4bbc-8ade-eb309a0e2245",
+      "publishedAt": "2026-04-07T17:12:35.753+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "f564dcf9-9390-4a3f-896f-8047a5086040",
+      "title": "Software Engineer, Android",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f564dcf9-9390-4a3f-896f-8047a5086040",
+      "publishedAt": "2025-07-31T21:58:34.674+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "707d5f91-bcf7-42b2-a0e6-8130bf13e56b",
+      "title": "Account Executive | Strategic ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/707d5f91-bcf7-42b2-a0e6-8130bf13e56b",
+      "publishedAt": "2026-08-11T17:13:52.073+00:00",
+      "location": "San Francisco, CA",
+      "isListed": true
+     },
+     {
+      "id": "4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
+      "title": "Software Engineer, iOS",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/4859cd5e-f2a9-44d7-81f7-8bfc0e62369f",
+      "publishedAt": "2025-07-31T21:50:51.242+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "b55447c0-4adc-42eb-9ca2-f88fd44e0e5b",
+      "title": "Partner Development Representative | Accounting ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b55447c0-4adc-42eb-9ca2-f88fd44e0e5b",
+      "publishedAt": "2026-09-30T22:45:28.341+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "60ed4fac-3833-4495-9b0f-75e6dfe4b36c",
+      "title": "Manager, Account Executive | Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/60ed4fac-3833-4495-9b0f-75e6dfe4b36c",
+      "publishedAt": "2026-09-10T00:03:38.552+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "b9568fb8-a47e-4738-87fb-a6d88c3a505f",
+      "title": "Account Manager | Commercial",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b9568fb8-a47e-4738-87fb-a6d88c3a505f",
+      "publishedAt": "2025-12-10T14:44:21.253+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Denver, CO"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "eca54d0e-232a-4c3e-bfcc-d6c6add393f5",
+      "title": "Product Designer",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/eca54d0e-232a-4c3e-bfcc-d6c6add393f5",
+      "publishedAt": "2026-02-09T20:22:43.425+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "fc971889-db1d-4a20-a25e-f282f9296936",
+      "title": "Customer Experience Associate | New Grad",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936",
+      "publishedAt": "2026-11-06T15:56:23.780+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "29d188c7-0529-4bc8-a04a-57902df2a7ae",
+      "title": "Partner Development Representative | Private Equity",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/29d188c7-0529-4bc8-a04a-57902df2a7ae",
+      "publishedAt": "2026-07-29T20:23:40.144+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "d84bbf19-572a-499c-9c87-0c154ce85caf",
+      "title": "Account Manager | Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/d84bbf19-572a-499c-9c87-0c154ce85caf",
+      "publishedAt": "2026-09-23T16:15:40.412+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "cdc3cb5a-8c6d-4820-86cf-5f9daa2b41fc",
+      "title": "Product Marketing Manager - General (All Levels)",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/cdc3cb5a-8c6d-4820-86cf-5f9daa2b41fc",
+      "publishedAt": "2026-11-12T19:03:49.958+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "09a9381c-677b-40a5-9ff1-027bd4302c13",
+      "title": "Customer Activation Manager | Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/09a9381c-677b-40a5-9ff1-027bd4302c13",
+      "publishedAt": "2025-03-27T22:17:14.532+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Hybrid",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "compensation": {
+       "compensationTierSummary": "$182K – $278K • Offers Equity • Multiple Ranges",
+       "scrapeableCompensationSalarySummary": "$182K - $278K",
+       "compensationTiers": [
+        {
+         "id": "8e4ce154-d674-4507-8421-5d9482713262",
+         "tierSummary": "The listed range is the total OTE which includes a 70/30 split $182K – $250K • Offers Equity",
+         "title": "Nationwide",
+         "additionalInformation": null,
+         "components": [
+          {
+           "id": "51180cd5-5328-4a2f-8071-cd623dcb6d4a",
+           "summary": "Offers Equity",
+           "compensationType": "EquityCashValue",
+           "interval": "1 YEAR",
+           "currencyCode": "USD",
+           "minValue": null,
+           "maxValue": null
+          },
+          {
+           "id": "a98e647d-e472-458e-8b7c-24319188f75d",
+           "summary": "The listed range is the total OTE which includes a 70/30 split $182K – $250K",
+           "compensationType": "Salary",
+           "interval": "1 YEAR",
+           "currencyCode": "USD",
+           "minValue": 182000,
+           "maxValue": 250000
+          }
+         ]
+        },
+        {
+         "id": "a1c66f0b-e3bc-47c3-b9c5-f0d840504d30",
+         "tierSummary": "The listed range is the total OTE which includes a 70/30 split $202K – $278K • Offers Equity",
+         "title": "NYC/SF",
+         "additionalInformation": null,
+         "components": [
+          {
+           "id": "d9b84d17-3ee1-4687-852d-4a089ade0039",
+           "summary": "The listed range is the total OTE which includes a 70/30 split $202K – $278K",
+           "compensationType": "Salary",
+           "interval": "1 YEAR",
+           "currencyCode": "USD",
+           "minValue": 202000,
+           "maxValue": 278000
+          },
+          {
+           "id": "d71b2263-645d-43f7-ad66-b5e3ef5e349b",
+           "summary": "Offers Equity",
+           "compensationType": "EquityCashValue",
+           "interval": "1 YEAR",
+           "currencyCode": "USD",
+           "minValue": null,
+           "maxValue": null
+          }
+         ]
+        }
+       ],
+       "summaryComponents": [
+        {
+         "compensationType": "EquityCashValue",
+         "minValue": null,
+         "maxValue": null,
+         "interval": "1 YEAR"
+        },
+        {
+         "minValue": 182000,
+         "maxValue": 278000,
+         "currencyCode": "USD",
+         "interval": "1 YEAR",
+         "compensationType": "Salary"
+        }
+       ]
+      },
+      "descriptionPlain": "ABOUT RAMP\n\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\n\nThe problems are high-stakes, data-dense, and unforgiving.\n\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\n\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\n\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\n\n\n\nAbout the Role\n\nRamp's Enterprise CSMs don't manage accounts — they transform how companies run their finances. This is a role for people who have been inside large organizations when change was hard, who speak the language of a CFO, and who already use AI the way surgeons use instruments: not occasionally, not as an experiment, but as the default way they work. You'll be embedded in Ramp's enterprise accounts, responsible for driving genuine workflow transformation — not just onboarding completion.\n\n\n\nWhat You'll Do\n\n - Lead enterprise customers through the full transformation journey — from implementation through agentic workflow adoption — with clear accountability for time-to-value and measurable business outcomes\n\n - Build and own the change management strategy for each account: map stakeholders, diagnose resistance, build internal coalitions, and drive adoption past the finish line\n\n - Quantify and communicate Ramp's impact in the language CFOs and Controllers care about — close cycle improvement, spend visibility, variance reduction, and ROI — not just product usage metrics\n\n - Run executive-level stakeholder management across multiple layers of a customer org, including C-suite relationships you own independently\n\n - Use AI tools daily to prepare for customer calls, build materials, synthesize data, identify account risk, and operate at a pace traditional methods can't match\n\n - Help customers understand and adopt Ramp's agentic finance capabilities — positioning new workflows not as features, but as fundamental changes to how their finance team operates\n\n - Partner with Account Executives and Technical Consulting to deliver seamless implementations and expand Ramp's footprint within accounts\n\n - Bring customer insight back to Product — surfacing patterns, gaps, and opportunities from your accounts to shape how Ramp evolves\n\n - About 30% travel expected\n\n\n\nMust-Haves\n\n - Enterprise change management — You've driven workflow adoption inside complex organizations, navigated real resistance from real stakeholders, and have measurable results to show for it. Finance or fintech context is a plus but not required.\n\n - ERP system fluency — You're comfortable working within and around major ERP platforms (NetSuite, SAP S/4HANA, Workday, Sage Intacct, or similar). You understand how these systems structure financial data, where integrations typically break, and how workflow changes ripple through an ERP-centric finance stack. This fluency is what lets you speak credibly to Controllers and finance ops teams about how Ramp fits into their existing systems of record.\n\n - AI fluency as a daily habit — You already use AI tools habitually in your work. You use them to prep for calls, synthesize information, build customer-facing materials, and automate repetitive tasks. This is how you work, not something you're exploring. Ramp is a builder culture: if you don't instinctively reach for AI before doing things manually, this role will be a hard adjustment.\n\n - Financial impact communication — You can walk a CFO through the business case for a workflow change, connect implementation milestones to P&L outcomes, and run executive updates in financial terms, not product terms. A finance background is not required — fluency is.\n\n - Technical acumen — You can hold your own in conversations with Product and Engineering on integrations, APIs, and workflow architecture. You don't need to code, but credibility in technical conversations is what earns you a seat at the table with the full customer stakeholder group.\n\n - 7+ years in enterprise customer success or implementations — You’ve spent enough time navigating complex organizations and senior stakeholders that it’s second nature. You know how to move an enterprise, not just support one.\n\n\n\nNice-to-Haves\n\n - Agentic workflow experience — You've helped customers adopt AI-powered or agentic workflows at scale. You understand what friction looks like in practice and what makes transformation actually stick.\n\n - Finance domain depth — Exposure to FP&A, accounting software ecosystems (Netsuite, Sage, QuickBooks, Xero), expense management, or CFO-adjacent workflows. Accelerates credibility with Ramp's customer base.\n\n - Demonstrated commercial impact — You can point to expansion, retention, or time-to-value outcomes with specific metrics attached — not described in general terms.\n\n - Background at an AI-first or AI transformation company — not just a company that uses AI, but one where rethinking workflows around it was part of the product or culture\n\n - High-growth or startup experience (comfort operating in ambiguity and rapid change)\n\n - C-suite relationships built and maintained independently, without relying on a sales counterpart\n\n\n\nFor candidates located in NYC or SF, the pay range for this role is $163,000 - $262,000. For candidates located in all other locations, the pay range for this role is $147,000- $236,000.\n\n\n\n\n\n\nBENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)\n\n - Flexible PTO\n\n - Centralized home-office equipment ordering\n\n - Health and wellness stipend\n\n - Budget for intra-office travel\n\n - Weekly coffee stipend\n\n\n\n\nUNITED STATES\n\n - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents\n\n - One Medical annual membership\n\n - 401(k), including employer match on contributions made while employed by Ramp\n\n - Fertility HRA (up to $10,000 per year)\n\n - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay\n\n - Pet insurance\n\n - In-office perks: lunch, snacks, drinks, and more\n\n - Relocation expense coverage to NYC or SF (if needed)\n   \n   \n\n\nCANADA\n\n - Group medical, dental, and vision coverage through Sun Life\n\n - Life, AD&D, and disability coverage\n\n - Fertility drug coverage (up to $4,000 lifetime)\n\n - Group Retirement Plan with employer match (RRSP + DPSP)\n\n - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay\n\n - Employee Assistance Program and virtual care through Lumino Health\n\n\n\n\nUNITED KINGDOM\n\n - Private medical insurance through Freedom Elite\n\n - Virtual GP and at-home care via eMed x Livi\n\n - Workplace pension through Penfold, with salary sacrifice option\n\n - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay\n\n\n\n\nREFERRAL INSTRUCTIONS\n\nIf you are being referred for the role, please contact that person to apply on your behalf.\n\n \n\n\nOTHER NOTICES\n\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\n \n\nBeware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.\n\n \n\nRamp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice"
+     },
+     {
+      "id": "8086c65e-b4cc-4bdd-8f1f-5bdf03130ff4",
+      "title": "Customer Activation Manager | Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8086c65e-b4cc-4bdd-8f1f-5bdf03130ff4",
+      "publishedAt": "2026-02-19T14:50:34.267+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "8c004352-f162-4d89-858f-75a649e77ec4",
+      "title": "Account Executive | Commercial",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8c004352-f162-4d89-858f-75a649e77ec4",
+      "publishedAt": "2025-10-09T20:16:19.133+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "94d79eed-34db-42c8-b47c-5edef335b7f2",
+      "title": "Customer Activation Manager | Scaled",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/94d79eed-34db-42c8-b47c-5edef335b7f2",
+      "publishedAt": "2026-08-10T16:22:34.383+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "3f94674f-6af8-4e10-9631-77b1b0a410bf",
+      "title": "Account Executive | Commercial - Canada",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/3f94674f-6af8-4e10-9631-77b1b0a410bf",
+      "publishedAt": "2026-08-06T16:05:16.694+00:00",
+      "location": "Toronto, ON",
+      "isListed": true
+     },
+     {
+      "id": "29b679a8-9990-48c1-b91e-001c566ced27",
+      "title": "Solutions Consultant | Enterprise ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/29b679a8-9990-48c1-b91e-001c566ced27",
+      "publishedAt": "2026-09-03T21:55:28.736+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "40f43993-21e8-4db1-a9f4-7a3e6098a9ba",
+      "title": "Customer Experience Associate (Evening Shift)",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/40f43993-21e8-4db1-a9f4-7a3e6098a9ba",
+      "publishedAt": "2026-11-06T15:57:51.702+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "Denver, CO"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "f5b60cf1-c0ec-42c1-89db-ece853e998ab",
+      "title": "Software Engineer, Growth Platform",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f5b60cf1-c0ec-42c1-89db-ece853e998ab",
+      "publishedAt": "2025-09-29T22:46:04.471+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "7c26780b-7923-42d5-8111-9825ff996966",
+      "title": "Software Engineer, Security, Product",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/7c26780b-7923-42d5-8111-9825ff996966",
+      "publishedAt": "2026-01-20T21:47:15.308+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "40295bb5-3b56-4544-b7fb-5c1b20383525",
+      "title": "Account Manager | Strategic",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/40295bb5-3b56-4544-b7fb-5c1b20383525",
+      "publishedAt": "2026-10-08T22:52:16.432+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "95f450a1-0d38-4d58-9aac-9d7e655adc36",
+      "title": "Software Engineer, Security, Privacy",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/95f450a1-0d38-4d58-9aac-9d7e655adc36",
+      "publishedAt": "2026-01-20T21:47:19.654+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "440606b5-1923-4f9d-a0ed-c126445b9477",
+      "title": "Channel Partner Manager, Accounting  ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/440606b5-1923-4f9d-a0ed-c126445b9477",
+      "publishedAt": "2026-10-09T23:32:30.531+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "ee493d8f-c75e-4ca4-b665-1576e835f522",
+      "title": "Lead Recruiter | Design",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/ee493d8f-c75e-4ca4-b665-1576e835f522",
+      "publishedAt": "2026-06-15T19:10:56.634+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "c63ba7d7-5290-4d9b-b002-40b2873b66f6",
+      "title": "Partner Consultant, Accounting",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/c63ba7d7-5290-4d9b-b002-40b2873b66f6",
+      "publishedAt": "2026-09-02T17:17:20.841+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "624cd0cc-7471-4c9a-99be-56b90809d2ce",
+      "title": "Technical Recruiter | Engineering ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/624cd0cc-7471-4c9a-99be-56b90809d2ce",
+      "publishedAt": "2026-05-07T21:54:56.273+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "f0f95d20-fb64-4c06-86ff-6142e937fe0b",
+      "title": "Senior Customer Activation Manager | Scaled",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f0f95d20-fb64-4c06-86ff-6142e937fe0b",
+      "publishedAt": "2026-08-10T16:22:38.329+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "d204e136-2749-42de-82b4-88a0dd352090",
+      "title": "Applied AI Engineer",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/d204e136-2749-42de-82b4-88a0dd352090",
+      "publishedAt": "2026-01-12T16:46:17.571+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "cce684de-191d-4a8a-bc42-7ded3ccd47af",
+      "title": "Business Development Representative - Canada",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/cce684de-191d-4a8a-bc42-7ded3ccd47af",
+      "publishedAt": "2026-08-10T20:09:27.474+00:00",
+      "location": "Toronto, ON",
+      "isListed": true
+     },
+     {
+      "id": "6c1c3192-2508-4805-9dbb-08a4f581b44d",
+      "title": "Sales Development Representative | Public Sector",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/6c1c3192-2508-4805-9dbb-08a4f581b44d",
+      "publishedAt": "2026-10-27T20:09:06.102+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Washington, D.C."
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "59d37975-3e84-4d55-adb7-11dccf97ad88",
+      "title": "Sales Development Representative | New Grad",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88",
+      "publishedAt": "2026-12-16T18:10:46.344+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "8fa367de-71ba-409e-befd-175a163acb1b",
+      "title": "Software Engineer, Backend, Identity",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8fa367de-71ba-409e-befd-175a163acb1b",
+      "publishedAt": "2026-03-27T20:01:22.099+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "ab74a687-4545-47c9-870d-bfd7e7cde576",
+      "title": "Customer Activation Manager | Enterprise Bill Pay & Procurement ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/ab74a687-4545-47c9-870d-bfd7e7cde576",
+      "publishedAt": "2026-09-15T22:24:08.782+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "Miami, FL"
+       },
+       {
+        "location": "Washington, D.C."
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "97898101-f97b-47c8-a991-267afc517ae5",
+      "title": "Senior Customer Activation Manager, Partnerships ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/97898101-f97b-47c8-a991-267afc517ae5",
+      "publishedAt": "2026-08-10T20:47:02.283+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Toronto, ON"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "a4ecdd59-e379-4841-9bd3-c3f1f86da008",
+      "title": "Customer Activation Manager | Commercial ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/a4ecdd59-e379-4841-9bd3-c3f1f86da008",
+      "publishedAt": "2026-08-04T17:33:05.466+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "add8bb4a-f618-44f9-9874-81b32d7d862b",
+      "title": "Business Development Representative | Inbound - Canada",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/add8bb4a-f618-44f9-9874-81b32d7d862b",
+      "publishedAt": "2026-12-15T18:09:16.257+00:00",
+      "location": "Toronto, ON",
+      "isListed": true
+     },
+     {
+      "id": "30323399-3039-499d-a0b6-a891ced89e1e",
+      "title": "Head of Brand",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/30323399-3039-499d-a0b6-a891ced89e1e",
+      "publishedAt": "2026-07-01T18:00:02.705+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "7bfa613e-151c-469b-9973-c89ee3d14838",
+      "title": "Backend Engineer, Ops Engineering",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/7bfa613e-151c-469b-9973-c89ee3d14838",
+      "publishedAt": "2026-03-04T19:24:48.925+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "220e674a-fc70-439f-bacf-687553ca59c9",
+      "title": "Solutions Consultant | Commercial",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/220e674a-fc70-439f-bacf-687553ca59c9",
+      "publishedAt": "2026-11-25T20:23:25.735+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       },
+       {
+        "location": "Toronto, ON"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "657dedaa-a828-4f4f-ae67-9e976127d907",
+      "title": "Customer Marketing Lead, Strategic Programs",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/657dedaa-a828-4f4f-ae67-9e976127d907",
+      "publishedAt": "2026-11-10T19:48:31.653+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "b599c5a9-9c9d-4826-b67a-ca5e012faaad",
+      "title": "Partner Development Representative | Reseller",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b599c5a9-9c9d-4826-b67a-ca5e012faaad",
+      "publishedAt": "2026-11-12T18:30:11.942+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "f7c4de3c-1d64-42e9-8111-f38e265327d8",
+      "title": " Account Executive | Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f7c4de3c-1d64-42e9-8111-f38e265327d8",
+      "publishedAt": "2026-06-16T21:07:21.159+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "8efd3a0a-fc66-46e2-9415-bffba10e2919",
+      "title": "AI Solutions Engineer",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8efd3a0a-fc66-46e2-9415-bffba10e2919",
+      "publishedAt": "2026-11-23T16:55:06.572+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Boston, MA"
+       },
+       {
+        "location": "Chicago, IL"
+       },
+       {
+        "location": "Denver, CO"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "f9d015d7-d5cb-450b-9936-afd8d1c4f4cc",
+      "title": "Manager, Account Executive, Strategic",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f9d015d7-d5cb-450b-9936-afd8d1c4f4cc",
+      "publishedAt": "2026-11-07T02:57:03.574+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "be496b52-cfbf-494e-b862-61fb4a188b24",
+      "title": "Software Engineer, Production Engineering",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/be496b52-cfbf-494e-b862-61fb4a188b24",
+      "publishedAt": "2026-04-27T16:15:05.326+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "c0fe115a-6251-4608-af07-d222ab6a0f42",
+      "title": "Senior Product Partnerships Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/c0fe115a-6251-4608-af07-d222ab6a0f42",
+      "publishedAt": "2026-09-01T22:11:40.115+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "0d731586-3626-48fb-9dc5-3061ae5fd240",
+      "title": "Customer Experience Associate - London",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/0d731586-3626-48fb-9dc5-3061ae5fd240",
+      "publishedAt": "2026-12-07T17:09:03.535+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "428f41e2-48e8-409d-b5e3-8053f7fc7a27",
+      "title": "Software Engineer, Backend, Growth",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/428f41e2-48e8-409d-b5e3-8053f7fc7a27",
+      "publishedAt": "2026-05-13T23:29:57.643+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "f5cf4790-0b77-47be-b332-02ca6ec755fd",
+      "title": "Account Manager | Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f5cf4790-0b77-47be-b332-02ca6ec755fd",
+      "publishedAt": "2026-08-11T22:25:11.605+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "78b98c66-af59-4fa8-a5ae-d8af8d737976",
+      "title": "Director, Product Design",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/78b98c66-af59-4fa8-a5ae-d8af8d737976",
+      "publishedAt": "2026-06-08T20:49:17.168+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "72ba7873-254f-45dc-9e7b-595c9d1f8acf",
+      "title": "Senior/Lead Recruiter | GTM",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/72ba7873-254f-45dc-9e7b-595c9d1f8acf",
+      "publishedAt": "2026-05-21T22:15:05.301+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "6a508863-352b-4f39-b299-5a3b6693605a",
+      "title": "Manager, Customer Activation | Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/6a508863-352b-4f39-b299-5a3b6693605a",
+      "publishedAt": "2026-10-22T22:24:53.127+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "f0e3a8bb-5f86-4ce1-b345-80d8912f9ddc",
+      "title": "Senior Customer Activation Manager | Procurement",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f0e3a8bb-5f86-4ce1-b345-80d8912f9ddc",
+      "publishedAt": "2026-07-01T14:12:47.507+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "d238a056-3a1f-4dcc-99de-fadc95b9f31c",
+      "title": "Manager, Procurement Product Activation",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/d238a056-3a1f-4dcc-99de-fadc95b9f31c",
+      "publishedAt": "2026-07-01T14:14:07.210+00:00",
+      "location": "San Francisco, CA",
+      "secondaryLocations": [
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+      "title": "HRIS Analyst (Workday)",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/a11f7720-f3a8-4e86-9cc6-562bb11420b2",
+      "publishedAt": "2026-09-17T04:12:23.468+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "6b8f241c-a5e4-407a-baab-37aa7cb84d77",
+      "title": "Money Laundering Reporting Officer, Canada",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/6b8f241c-a5e4-407a-baab-37aa7cb84d77",
+      "publishedAt": "2026-10-26T16:41:13.554+00:00",
+      "location": "Remote (Canada)",
+      "isListed": true
+     },
+     {
+      "id": "50770187-f226-468a-823e-fe193287c59f",
+      "title": "KYB/AML Analyst, Sweden",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/50770187-f226-468a-823e-fe193287c59f",
+      "publishedAt": "2026-10-26T16:39:59.395+00:00",
+      "location": "Stockholm, SWE",
+      "isListed": true
+     },
+     {
+      "id": "1515fe6d-1d8e-475b-a5ee-cefe43e78cb7",
+      "title": "Account Executive",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/1515fe6d-1d8e-475b-a5ee-cefe43e78cb7",
+      "publishedAt": "2026-06-08T19:17:53.481+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "c495a261-789f-4718-9286-3bba81052b4b",
+      "title": "Business Development",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/c495a261-789f-4718-9286-3bba81052b4b",
+      "publishedAt": "2026-06-11T19:19:38.436+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "7a6ad0e2-8249-476e-a173-2b1a6bd7766b",
+      "title": "Engagement Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/7a6ad0e2-8249-476e-a173-2b1a6bd7766b",
+      "publishedAt": "2026-06-10T18:45:18.963+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "6a7e382f-240a-4952-b9e5-7fe2b3856bc9",
+      "title": "Applied AI Engineer, Fullstack",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/6a7e382f-240a-4952-b9e5-7fe2b3856bc9",
+      "publishedAt": "2026-06-24T14:30:42.943+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "390f4cd0-e0e4-451c-ae28-e6b19861dda9",
+      "title": "Partner Development Representative | Advisory and Services",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/390f4cd0-e0e4-451c-ae28-e6b19861dda9",
+      "publishedAt": "2026-11-04T03:18:27.534+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "1c8e2b03-fcb3-4949-9113-07812f138eb6",
+      "title": "Senior Analyst, Employee Lifecycle Data (Workday)",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/1c8e2b03-fcb3-4949-9113-07812f138eb6",
+      "publishedAt": "2026-10-04T13:55:38.925+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "492823d8-9651-46cf-9d33-a632ef706879",
+      "title": "Solutions Consultant, Post Sales | Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/492823d8-9651-46cf-9d33-a632ef706879",
+      "publishedAt": "2026-11-10T22:25:34.609+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       },
+       {
+        "location": "Toronto, ON"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "8ca5c32b-e6c7-47e3-af23-291f122fa0f8",
+      "title": "Solutions Consultant, Post Sales | Commercial",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8ca5c32b-e6c7-47e3-af23-291f122fa0f8",
+      "publishedAt": "2026-11-10T22:22:36.217+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       },
+       {
+        "location": "Toronto, ON"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "971abc99-f20b-43f0-91d6-90bcbfa2c8d9",
+      "title": "Solutions Consultant, Post Sales | Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/971abc99-f20b-43f0-91d6-90bcbfa2c8d9",
+      "publishedAt": "2026-11-10T23:28:38.243+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       },
+       {
+        "location": "Toronto, ON"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "623abf6f-84c6-49d2-8276-385c1ffec097",
+      "title": "Manager, Account Executive | Commercial",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/623abf6f-84c6-49d2-8276-385c1ffec097",
+      "publishedAt": "2026-09-03T23:29:15.642+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "24e4023e-6923-4ada-8af3-4716d047fc29",
+      "title": "Office Manager, SF",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/24e4023e-6923-4ada-8af3-4716d047fc29",
+      "publishedAt": "2026-12-08T17:50:14.999+00:00",
+      "location": "San Francisco, CA",
+      "isListed": true
+     },
+     {
+      "id": "b614563f-3ce6-4dca-b5ba-0e5a6c8bda27",
+      "title": "Software Engineer, Forward Deployed, AI Solutions",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27",
+      "publishedAt": "2026-07-28T17:56:57.225+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "70958953-f10f-4dba-a606-80a10f80a8f6",
+      "title": "Scaled Customer Activation Manager | Canada",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/70958953-f10f-4dba-a606-80a10f80a8f6",
+      "publishedAt": "2026-12-10T16:07:35.202+00:00",
+      "location": "Toronto, ON",
+      "isListed": true
+     },
+     {
+      "id": "f65b0f22-e2b1-4081-b4db-a4a0b0e31055",
+      "title": "Account Manager | Commercial - Canada ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f65b0f22-e2b1-4081-b4db-a4a0b0e31055",
+      "publishedAt": "2026-08-06T15:30:18.046+00:00",
+      "location": "Toronto, ON",
+      "isListed": true
+     },
+     {
+      "id": "8f3c27f0-50fb-47ba-a3dd-597428380843",
+      "title": "Account Executive | Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8f3c27f0-50fb-47ba-a3dd-597428380843",
+      "publishedAt": "2026-09-14T03:34:59.834+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "af262319-1c4f-4a36-93bd-ef260cb02aed",
+      "title": "Recruiting Coordinator (Temporary Full Time)",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/af262319-1c4f-4a36-93bd-ef260cb02aed",
+      "publishedAt": "2026-11-04T22:31:42.861+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "398a73d4-e10f-491f-884e-4ab0b5560bc6",
+      "title": "Manager, Technical Consulting | Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/398a73d4-e10f-491f-884e-4ab0b5560bc6",
+      "publishedAt": "2026-12-10T03:46:21.809+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "f4545aaa-c98b-4134-b250-f12dc46ad6a8",
+      "title": "Performance Marketing Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f4545aaa-c98b-4134-b250-f12dc46ad6a8",
+      "publishedAt": "2026-09-14T19:56:35.214+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "65815087-ad5a-4924-a67a-9e72e2a77e8b",
+      "title": "Senior Manager, Competitive Intelligence",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/65815087-ad5a-4924-a67a-9e72e2a77e8b",
+      "publishedAt": "2026-12-11T19:08:55.421+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "d64609dd-c391-45a2-bfdb-c1bb34e8f93c",
+      "title": "Customer Experience Associate",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/d64609dd-c391-45a2-bfdb-c1bb34e8f93c",
+      "publishedAt": "2026-11-06T15:55:20.931+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "Denver, CO"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "a9cb5fd3-1acb-474e-ab7c-b811eeb5b0c2",
+      "title": "Senior Software Engineer, Product Foundations",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/a9cb5fd3-1acb-474e-ab7c-b811eeb5b0c2",
+      "publishedAt": "2026-11-17T19:46:00.800+00:00",
+      "location": "Remote (US)",
+      "isListed": true
+     },
+     {
+      "id": "a28ae194-7b53-40b6-be8d-bd2c63859465",
+      "title": "Solutions Consultant, Stack",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/a28ae194-7b53-40b6-be8d-bd2c63859465",
+      "publishedAt": "2026-12-08T23:04:11.677+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "6ac50530-ce1c-4375-9cc1-c56f8b5925fd",
+      "title": "Account Manager | Growth",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/6ac50530-ce1c-4375-9cc1-c56f8b5925fd",
+      "publishedAt": "2026-10-20T18:32:31.155+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "83eec8f4-c37d-43c9-860b-27223eee3643",
+      "title": "Sales Development Representative, Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/83eec8f4-c37d-43c9-860b-27223eee3643",
+      "publishedAt": "2026-09-03T23:12:25.420+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "60d6aef5-b60d-4163-82b7-00bad89c6d3f",
+      "title": "Sales Development Representative | Commercial",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/60d6aef5-b60d-4163-82b7-00bad89c6d3f",
+      "publishedAt": "2026-09-03T23:11:53.396+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "539c56a8-0664-4149-b5ce-9b90d5cf01ac",
+      "title": "Channel Partner Manager | Accounting",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/539c56a8-0664-4149-b5ce-9b90d5cf01ac",
+      "publishedAt": "2026-09-10T16:56:13.539+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "6310f1b3-1ae2-476c-b4ce-affe530ede26",
+      "title": "Senior Business Systems Engineer, Quote-to-Cash",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/6310f1b3-1ae2-476c-b4ce-affe530ede26",
+      "publishedAt": "2026-09-03T20:59:21.918+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "f1ebd439-56ed-4d12-a8fd-979c74604eca",
+      "title": "Manager, Sales Development | Commercial",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f1ebd439-56ed-4d12-a8fd-979c74604eca",
+      "publishedAt": "2026-09-17T12:33:01.170+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "85063603-e470-497d-b1e8-c05b664353e9",
+      "title": "Channel Partner Manager | Flex",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/85063603-e470-497d-b1e8-c05b664353e9",
+      "publishedAt": "2026-09-10T17:45:18.741+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "be75224c-854c-4a55-9da5-62ca2dcc09df",
+      "title": "Software Engineer, International",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/be75224c-854c-4a55-9da5-62ca2dcc09df",
+      "publishedAt": "2026-12-10T00:28:12.042+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "b39ceb08-a0a7-4f8b-a760-2fb88e209956",
+      "title": "Applied Scientist Intern",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956",
+      "publishedAt": "2026-09-15T01:44:04.643+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "ec51d0aa-a167-4c38-b955-07c55057267d",
+      "title": "Manager, Sales Development | Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/ec51d0aa-a167-4c38-b955-07c55057267d",
+      "publishedAt": "2026-10-08T16:51:24.792+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "7c55aa7c-90a5-46af-9ce7-134fbf370284",
+      "title": "Sales Development Representative | Strategic Accounts",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/7c55aa7c-90a5-46af-9ce7-134fbf370284",
+      "publishedAt": "2026-09-25T20:21:55.101+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "7cd46077-05fe-4cd7-816f-5528638342f1",
+      "title": "Software Engineer, Frontend, Growth",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/7cd46077-05fe-4cd7-816f-5528638342f1",
+      "publishedAt": "2026-09-21T22:38:37.920+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "3c43dea1-3cd7-45ab-96f1-4054cfa875ff",
+      "title": "Software Engineer, Tech Lead, Travel",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/3c43dea1-3cd7-45ab-96f1-4054cfa875ff",
+      "publishedAt": "2026-09-22T19:00:18.922+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "abd1360f-bd9d-4649-ac02-9af2a437ff98",
+      "title": "Chief Compliance Officer, Ramp Advisory LLC",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/abd1360f-bd9d-4649-ac02-9af2a437ff98",
+      "publishedAt": "2026-10-16T21:05:12.511+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (US or Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "8be55ffc-d512-4ef3-a14d-3a4cb29a60d4",
+      "title": "Senior Technical Program Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8be55ffc-d512-4ef3-a14d-3a4cb29a60d4",
+      "publishedAt": "2026-10-16T18:04:33.419+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "871d2fc8-def8-4837-a9b0-7cc4fe126c2b",
+      "title": "Product Operations | Procurement",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/871d2fc8-def8-4837-a9b0-7cc4fe126c2b",
+      "publishedAt": "2026-09-23T01:35:11.594+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "a13ae586-f4cb-4385-8822-c42b9b54ed74",
+      "title": "Software Engineering Intern, Frontend",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74",
+      "publishedAt": "2026-09-24T00:40:15.975+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "acf6b28d-767f-483f-8ff2-114620cd7e04",
+      "title": "Software Engineering Intern, Backend",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04",
+      "publishedAt": "2026-04-09T01:01:29.953+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
+      "title": "Software Engineering Intern, Android",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
+      "publishedAt": "2026-09-24T00:55:33.807+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "f2495eb1-ca1c-48ee-bdac-d50b0c8c0d16",
+      "title": "Partner Development Representative | Franchise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f2495eb1-ca1c-48ee-bdac-d50b0c8c0d16",
+      "publishedAt": "2026-11-20T22:22:48.648+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "baa94095-c976-46d0-8d18-25a951950714",
+      "title": "Principal Product Designer, Design Systems Lead",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/baa94095-c976-46d0-8d18-25a951950714",
+      "publishedAt": "2026-09-30T16:00:23.869+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "96250bac-465c-4524-bc7c-ba0f0b05310f",
+      "title": " Senior Manager, Account Manager, Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/96250bac-465c-4524-bc7c-ba0f0b05310f",
+      "publishedAt": "2026-10-15T21:33:08.330+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "0378cc97-de79-42f9-8401-d301c678f4d7",
+      "title": "Business Lead",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/0378cc97-de79-42f9-8401-d301c678f4d7",
+      "publishedAt": "2026-10-12T13:48:36.560+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "6511d68f-b65d-4499-962f-7e2f75eabe3f",
+      "title": "Software Engineer, Frontend",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/6511d68f-b65d-4499-962f-7e2f75eabe3f",
+      "publishedAt": "2026-11-04T19:56:37.701+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "0775bf66-8524-412b-906b-6e51695d8fdb",
+      "title": "Manager, Account Executive | Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/0775bf66-8524-412b-906b-6e51695d8fdb",
+      "publishedAt": "2026-10-07T17:35:49.374+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "71d6bbfc-95dd-4e20-9876-8f732207abc5",
+      "title": "Senior Web Designer, Growth",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/71d6bbfc-95dd-4e20-9876-8f732207abc5",
+      "publishedAt": "2026-12-04T22:42:02.708+00:00",
+      "location": "San Francisco, CA",
+      "isListed": true
+     },
+     {
+      "id": "7e531974-caac-46a2-804e-c6c3140bfda4",
+      "title": "Associate, Deal Operations",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/7e531974-caac-46a2-804e-c6c3140bfda4",
+      "publishedAt": "2026-10-15T13:17:35.182+00:00",
+      "location": "San Francisco, CA",
+      "isListed": true
+     },
+     {
+      "id": "83e5a0bb-c7c4-4118-9526-0215f260bfc2",
+      "title": "Brand Partnerships Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/83e5a0bb-c7c4-4118-9526-0215f260bfc2",
+      "publishedAt": "2026-10-15T13:23:59.449+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "a808d519-404a-4aee-9189-2b1ad62d0330",
+      "title": "Account Executive | SLED",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/a808d519-404a-4aee-9189-2b1ad62d0330",
+      "publishedAt": "2026-10-13T03:26:10.759+00:00",
+      "location": "San Francisco, CA",
+      "secondaryLocations": [
+       {
+        "location": "Remote (US)"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "e8e96e0c-3780-42ed-8297-1ccfa505cd94",
+      "title": "Technical Sourcer | Engineering (Contract)",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/e8e96e0c-3780-42ed-8297-1ccfa505cd94",
+      "publishedAt": "2026-10-19T14:22:49.288+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "b7514711-8a29-4bd2-a97a-967be14e336f",
+      "title": "Software Engineer, Backend, AI Spend Management",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b7514711-8a29-4bd2-a97a-967be14e336f",
+      "publishedAt": "2026-10-20T13:40:20.264+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "0d52b853-4088-45dd-8c4b-0702da1bf5ed",
+      "title": "Lead Recruiter | Executive",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/0d52b853-4088-45dd-8c4b-0702da1bf5ed",
+      "publishedAt": "2026-10-19T17:06:15.365+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "c0a71032-1efb-40dc-b1e8-aa0f30cd5961",
+      "title": "Software Engineer, Backend, Accounting",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/c0a71032-1efb-40dc-b1e8-aa0f30cd5961",
+      "publishedAt": "2026-10-21T18:22:42.345+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "8d516dbd-e5b7-43da-922f-1417ead4d082",
+      "title": "Account Executive | Inside Sales",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8d516dbd-e5b7-43da-922f-1417ead4d082",
+      "publishedAt": "2026-11-06T00:21:17.869+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "09360e92-fc95-4ba6-9611-dfefd60b13ce",
+      "title": "Software Engineer, Forward Deployed, Enterprise Product",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce",
+      "publishedAt": "2026-10-22T19:20:13.000+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "adcef3bb-54a8-48e1-a63f-5a22051f2917",
+      "title": "Web Design Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/adcef3bb-54a8-48e1-a63f-5a22051f2917",
+      "publishedAt": "2026-12-07T19:41:18.450+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+      "title": "Product Operations | General Builder (All Levels)",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/e0cca3aa-24f7-46ca-9493-9984a7ae2285",
+      "publishedAt": "2026-10-23T19:41:17.713+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "164c8051-fe1b-456a-9ca2-bfb201b34cd5",
+      "title": "Senior Strategic Events Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/164c8051-fe1b-456a-9ca2-bfb201b34cd5",
+      "publishedAt": "2026-12-16T00:51:15.603+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "1e3b5c1e-28aa-4a8b-9af6-785df4aacd5f",
+      "title": "KYB Operations Lead, UK",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/1e3b5c1e-28aa-4a8b-9af6-785df4aacd5f",
+      "publishedAt": "2026-10-26T16:41:43.709+00:00",
+      "location": "London, UK",
+      "secondaryLocations": [
+       {
+        "location": "Remote (UK)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "a5c7c68a-33f9-4f78-929e-29b58f26d22a",
+      "title": "People Business Partner, G&A",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/a5c7c68a-33f9-4f78-929e-29b58f26d22a",
+      "publishedAt": "2026-10-28T22:02:17.374+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "8f1aa562-5599-491b-b94c-128511ac40b2",
+      "title": "Manager, Account Manager, Commercial",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8f1aa562-5599-491b-b94c-128511ac40b2",
+      "publishedAt": "2026-10-28T21:16:53.953+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "aa0c645d-7aa0-40b0-bdfa-9b3fb19da404",
+      "title": "Customer Activation Manager | Stack Accounting",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/aa0c645d-7aa0-40b0-bdfa-9b3fb19da404",
+      "publishedAt": "2026-10-30T19:35:16.997+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "814edb3c-fa7a-452f-bde6-91daa9ffdd86",
+      "title": "Manager, Account Manager | Growth",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/814edb3c-fa7a-452f-bde6-91daa9ffdd86",
+      "publishedAt": "2026-11-05T02:27:54.494+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "70c26b31-1afb-4fab-b3d3-019261d428c2",
+      "title": "Customer Activation Manager | Accounts Receivable",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/70c26b31-1afb-4fab-b3d3-019261d428c2",
+      "publishedAt": "2026-11-02T14:04:22.562+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "d8925f84-562f-470c-a5bd-4f6c20009361",
+      "title": "Research Engineer, Benchmarks & Evaluation",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/d8925f84-562f-470c-a5bd-4f6c20009361",
+      "publishedAt": "2026-11-03T00:39:43.962+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "f90d32c1-7c10-4161-8913-075e1b423697",
+      "title": "Research Engineer, Agentic Systems",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f90d32c1-7c10-4161-8913-075e1b423697",
+      "publishedAt": "2026-11-18T21:30:13.928+00:00",
+      "location": "Remote (US)",
+      "isListed": true
+     },
+     {
+      "id": "fe280d10-4258-420a-b0bb-0dc9021bd803",
+      "title": "Senior Manager, Customer Experience Strategy & Operations",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/fe280d10-4258-420a-b0bb-0dc9021bd803",
+      "publishedAt": "2026-11-03T23:23:04.552+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "b18f851e-8784-452f-9eb1-43b57e8c2871",
+      "title": "Associate, GTM Operations",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b18f851e-8784-452f-9eb1-43b57e8c2871",
+      "publishedAt": "2026-11-20T21:25:08.270+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "b6132946-62e7-4ed4-9b93-f7cbe0e2c1fe",
+      "title": "Fraud Operations Specialist",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b6132946-62e7-4ed4-9b93-f7cbe0e2c1fe",
+      "publishedAt": "2026-11-04T20:58:36.946+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "658e1d19-65ee-4ca7-a087-33ab1f455107",
+      "title": "Account Executive, Federal",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/658e1d19-65ee-4ca7-a087-33ab1f455107",
+      "publishedAt": "2026-11-10T18:06:27.161+00:00",
+      "location": "Washington, D.C.",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "f330ccd7-59f5-4032-82b0-4448482769e4",
+      "title": "Customer Activation Manager | Strategic Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f330ccd7-59f5-4032-82b0-4448482769e4",
+      "publishedAt": "2026-01-16T18:04:53.200+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "9ef1c3f4-c5bb-46ae-b03c-3f79205e1102",
+      "title": "Senior Brand Design Recruiter",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/9ef1c3f4-c5bb-46ae-b03c-3f79205e1102",
+      "publishedAt": "2026-11-06T20:52:45.172+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "574f46a4-42b2-46be-ba5c-de07c5e173c5",
+      "title": "Customer Activation Manager | Public Sector",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/574f46a4-42b2-46be-ba5c-de07c5e173c5",
+      "publishedAt": "2026-11-12T19:10:17.611+00:00",
+      "location": "San Francisco, CA",
+      "isListed": true
+     },
+     {
+      "id": "26855617-1697-4fd2-8c33-a5fb11fc4c77",
+      "title": "Senior Engineer, Backend, Bill Pay",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/26855617-1697-4fd2-8c33-a5fb11fc4c77",
+      "publishedAt": "2026-11-10T20:13:53.266+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "8101bdeb-69ff-4797-838b-7344842b85a4",
+      "title": "Senior Engineer, Backend, Procurement",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8101bdeb-69ff-4797-838b-7344842b85a4",
+      "publishedAt": "2026-11-10T21:13:22.545+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "31bd9e9e-102f-4051-abc1-22cdd7d9617a",
+      "title": "Legal & Privacy Operations Associate",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/31bd9e9e-102f-4051-abc1-22cdd7d9617a",
+      "publishedAt": "2026-11-09T20:49:25.353+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
+      "title": "IT Site Specialist",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/96fb14e0-c44f-409d-aeb4-b2e864bfa36f",
+      "publishedAt": "2026-11-19T16:43:34.003+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+      "title": "Risk Strategy Intern",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b87e898f-8d8b-447d-b3d5-9073ccf7d109",
+      "publishedAt": "2026-11-13T17:31:05.947+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
+      "title": "Senior Design Systems Engineer",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
+      "publishedAt": "2026-11-12T20:01:54.072+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "55bd9ab4-8edc-4493-b577-4277ad2f9ae6",
+      "title": "Risk Operations Specialist, Onboarding",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/55bd9ab4-8edc-4493-b577-4277ad2f9ae6",
+      "publishedAt": "2026-11-12T01:19:57.296+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "6e717b06-6613-42ad-a1ee-f852a305fa37",
+      "title": "Software Engineer, Fullstack, Spend Controls",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/6e717b06-6613-42ad-a1ee-f852a305fa37",
+      "publishedAt": "2026-11-13T21:52:14.463+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
+      "title": "Solutions Consultant, Post Sales | Strategic",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
+      "publishedAt": "2026-11-19T19:09:55.904+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "New York, NY (HQ)"
+       },
+       {
+        "location": "Toronto, ON"
+       },
+       {
+        "location": "Miami, FL"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+      "title": "Account Executive, Stack",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/4f76ae92-2fe6-41ed-bc4e-0efae2733b57",
+      "publishedAt": "2026-11-20T01:04:32.067+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "498d0fa0-d6e2-4755-9004-736dcae47d81",
+      "title": "Customer Success Manager | Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/498d0fa0-d6e2-4755-9004-736dcae47d81",
+      "publishedAt": "2026-11-13T00:09:32.544+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "4727e0b5-eafa-41ab-89ce-f6a1d19d3f0e",
+      "title": "Customer Success Manager | Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/4727e0b5-eafa-41ab-89ce-f6a1d19d3f0e",
+      "publishedAt": "2026-11-13T00:09:36.315+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "da40ed6e-1c32-4284-89f5-2ad0813b8d49",
+      "title": "FinOps Specialist, Production Engineering",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/da40ed6e-1c32-4284-89f5-2ad0813b8d49",
+      "publishedAt": "2026-11-19T18:02:36.287+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "3cfbf693-58e3-423f-87a8-a93dbd0839b0",
+      "title": "Software Engineer, Backend, AI Ventures",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/3cfbf693-58e3-423f-87a8-a93dbd0839b0",
+      "publishedAt": "2026-11-17T17:52:33.611+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "f424733c-6dc9-4194-82a5-c658812a946e",
+      "title": "Solutions Lead",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f424733c-6dc9-4194-82a5-c658812a946e",
+      "publishedAt": "2026-11-17T00:07:46.502+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "f34619af-0475-4987-83b9-eb926b4bb07a",
+      "title": "Customer Success Manager | Strategic ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f34619af-0475-4987-83b9-eb926b4bb07a",
+      "publishedAt": "2026-11-16T22:38:33.564+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "df5e48f0-f7a0-4cf3-a85b-9d4bb070b0d7",
+      "title": "Manager, Customer Activation Managers | Frontier Products",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/df5e48f0-f7a0-4cf3-a85b-9d4bb070b0d7",
+      "publishedAt": "2026-11-19T20:35:41.185+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "ed1cdf7e-eb48-43bf-abc7-b058224492fc",
+      "title": "Senior Partner Account Manager, Embedded",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/ed1cdf7e-eb48-43bf-abc7-b058224492fc",
+      "publishedAt": "2026-11-25T00:06:00.794+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "b5bd9c30-4bc3-435e-aec1-43405474d317",
+      "title": "Associate, GTM Finance",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317",
+      "publishedAt": "2026-11-23T18:02:43.597+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "42fcee41-692f-4d0a-b04d-d7368357332a",
+      "title": "Senior Account-Based Marketing Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/42fcee41-692f-4d0a-b04d-d7368357332a",
+      "publishedAt": "2026-11-19T20:13:49.372+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "ed41c87a-f944-447c-b1aa-7d8a2c005560",
+      "title": "People Strategy, M&A Lead",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/ed41c87a-f944-447c-b1aa-7d8a2c005560",
+      "publishedAt": "2026-11-25T00:36:30.897+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "b15a2f20-a84c-4935-ada7-68e615319e33",
+      "title": "Growth Lead, New Product",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/b15a2f20-a84c-4935-ada7-68e615319e33",
+      "publishedAt": "2026-11-24T18:58:34.921+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "182baee3-b452-4ec2-a73b-7d626a0b6d55",
+      "title": "Staff Motion Designer, Growth",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/182baee3-b452-4ec2-a73b-7d626a0b6d55",
+      "publishedAt": "2026-12-04T22:40:51.674+00:00",
+      "location": "San Francisco, CA",
+      "isListed": true
+     },
+     {
+      "id": "f9549c76-1a7b-4463-aae2-0733c15c1455",
+      "title": "Associate Product Partnerships Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/f9549c76-1a7b-4463-aae2-0733c15c1455",
+      "publishedAt": "2026-12-11T20:58:28.804+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "6e76d06e-ca8b-4b6d-bed4-54a8cc0b54a7",
+      "title": "Creative Director - Campaigns",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/6e76d06e-ca8b-4b6d-bed4-54a8cc0b54a7",
+      "publishedAt": "2026-12-04T22:15:35.840+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "506cd527-efa4-482a-8b29-e9cd06b9a0c7",
+      "title": "Senior Brand Designer, Product Launches",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/506cd527-efa4-482a-8b29-e9cd06b9a0c7",
+      "publishedAt": "2026-12-04T22:25:55.898+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "002f8b24-d4b3-4840-abd2-e558ecb64a5d",
+      "title": "Creative Lead, Product Launches",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/002f8b24-d4b3-4840-abd2-e558ecb64a5d",
+      "publishedAt": "2026-12-04T22:28:09.411+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "5decb4c1-dcc0-495b-a7d3-24df50b3fee9",
+      "title": "Senior Motion Designer, Campaigns ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/5decb4c1-dcc0-495b-a7d3-24df50b3fee9",
+      "publishedAt": "2026-12-04T22:32:07.329+00:00",
+      "location": "London, UK",
+      "isListed": true
+     },
+     {
+      "id": "4ab7e941-5a47-45d5-8d7f-976d7d75389a",
+      "title": "Lead Creative Producer, Product Launches",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/4ab7e941-5a47-45d5-8d7f-976d7d75389a",
+      "publishedAt": "2026-12-18T15:34:05.853+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "0f820e50-5036-4f16-afb3-e944e524242d",
+      "title": "Staff Web Designer ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/0f820e50-5036-4f16-afb3-e944e524242d",
+      "publishedAt": "2026-12-04T22:39:25.614+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "690ad816-df67-4d87-9267-894d85d15285",
+      "title": "Technical Consultant, Workday Financial Planning | Enterprise ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/690ad816-df67-4d87-9267-894d85d15285",
+      "publishedAt": "2026-12-03T22:43:42.845+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "178290e1-ee61-43e1-8781-b82d00f77218",
+      "title": "Technical Consultant, NetSuite | Commercial",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/178290e1-ee61-43e1-8781-b82d00f77218",
+      "publishedAt": "2026-12-03T22:36:39.096+00:00",
+      "location": "Remote (US)",
+      "isListed": true
+     },
+     {
+      "id": "8e8ec12a-33b4-4d31-875f-cfee3c5a55d8",
+      "title": "Technical Consultant, Sage Intacct | Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8e8ec12a-33b4-4d31-875f-cfee3c5a55d8",
+      "publishedAt": "2026-12-03T22:39:08.684+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "e7db32ca-8c42-4919-9217-8795e13d7ffc",
+      "title": "Technical Consultant, Business Central | Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/e7db32ca-8c42-4919-9217-8795e13d7ffc",
+      "publishedAt": "2026-12-03T22:41:03.960+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "443cfbb4-9fd2-4511-aa80-ae8dcc94a5b6",
+      "title": "Technical Consultant, S/4HANA | Enterprise ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/443cfbb4-9fd2-4511-aa80-ae8dcc94a5b6",
+      "publishedAt": "2026-12-03T22:45:52.455+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "baf0a4d2-e07e-4f76-af85-d85c91f479a4",
+      "title": "Senior Manager, Account Manager | Mid-Market",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/baf0a4d2-e07e-4f76-af85-d85c91f479a4",
+      "publishedAt": "2026-12-16T00:40:30.792+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "741dde51-4691-4a65-9dd5-44d01a887779",
+      "title": "Technical Consultant, NetSuite | Strategic",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/741dde51-4691-4a65-9dd5-44d01a887779",
+      "publishedAt": "2026-12-03T22:48:40.030+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "822faa12-5483-4b4a-8b93-786a5733dbcf",
+      "title": "Associate Channel Partner Manager | Accounting  ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/822faa12-5483-4b4a-8b93-786a5733dbcf",
+      "publishedAt": "2026-12-08T22:50:10.223+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "466b2789-7e93-44f3-802a-88f9fe65889e",
+      "title": "Customer Activation Manager, Commercial - Canada ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/466b2789-7e93-44f3-802a-88f9fe65889e",
+      "publishedAt": "2026-12-04T20:34:22.232+00:00",
+      "location": "Toronto, ON",
+      "isListed": true
+     },
+     {
+      "id": "aa2184ef-ddfd-42f4-bba3-a587161aa474",
+      "title": "Senior Business Systems Analyst, Post-Sales",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/aa2184ef-ddfd-42f4-bba3-a587161aa474",
+      "publishedAt": "2026-12-16T23:21:30.930+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (Canada)"
+       },
+       {
+        "location": "San Francisco, CA"
+       },
+       {
+        "location": "Remote (US)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "20e8c294-5cbb-45b4-ad1d-61adb804c516",
+      "title": "Program Manager, Fraud Operations",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/20e8c294-5cbb-45b4-ad1d-61adb804c516",
+      "publishedAt": "2026-12-08T21:59:39.354+00:00",
+      "location": "Remote (US)",
+      "secondaryLocations": [
+       {
+        "location": "Remote (US or Canada)"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
+      "title": "Software Engineer, Tech Lead Manager, Card Platform",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/fd7189e2-dd3d-49af-a98a-7869a91f0bb1",
+      "publishedAt": "2026-12-14T19:48:52.214+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+      "title": "Software Engineer, Backend, Billing",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1",
+      "publishedAt": "2026-12-14T19:33:56.307+00:00",
+      "location": "New York, NY (HQ)",
+      "isListed": true
+     },
+     {
+      "id": "7ddb6d79-41e5-42f7-8e07-c4efe69d4be0",
+      "title": "Senior Revenue Accountant",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/7ddb6d79-41e5-42f7-8e07-c4efe69d4be0",
+      "publishedAt": "2026-12-14T13:58:41.221+00:00",
+      "location": "San Francisco, CA",
+      "isListed": true
+     },
+     {
+      "id": "611472be-800f-4c85-907d-d864d515fbe2",
+      "title": "Bank Controller",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/611472be-800f-4c85-907d-d864d515fbe2",
+      "publishedAt": "2026-12-17T18:48:31.448+00:00",
+      "location": "New York, NY (HQ)",
+      "secondaryLocations": [
+       {
+        "location": "San Francisco, CA"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "ddceca80-3bf8-42c0-84ca-39d5ad09f736",
+      "title": "Country Launcher ",
+      "jobUrl": "https://jobs.ashbyhq.com/ramp/ddceca80-3bf8-42c0-84ca-39d5ad09f736",
+      "publishedAt": "2026-12-17T21:19:36.922+00:00",
+      "location": "London, UK",
+      "isListed": true
+     }
+    ]
+   }
+  }
+ }
+}

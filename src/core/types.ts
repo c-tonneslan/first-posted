@@ -90,8 +90,13 @@ export interface DuplicatePosting {
   url: string;
   location: string;
   postedAt: string | null;
-  /** `same-opening`: same Greenhouse internal_job_id. `same-title`: same normalized title. `other-level`: same title once seniority is removed. */
-  reason: 'same-opening' | 'same-title' | 'other-level';
+  /**
+   * `same-title`: same normalized title. `same-opening`: different title, same
+   * Greenhouse internal_job_id. `other-level`: same title once seniority is removed.
+   */
+  reason: 'same-title' | 'same-opening' | 'other-level';
+  /** Same Greenhouse internal_job_id as the target (any reason). */
+  sameOpening: boolean;
 }
 
 export interface CompanyStats {

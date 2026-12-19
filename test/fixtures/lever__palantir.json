@@ -1,0 +1,3846 @@
+{
+ "recordedAt": "2026-12-19T22:01:32.922Z",
+ "ats": "lever",
+ "board": "palantir",
+ "targets": [
+  {
+   "id": "5168e8fd-fec1-4fea-b7a1-81bdaea65850",
+   "why": "oldest"
+  },
+  {
+   "id": "79c3f906-622b-4261-8fc6-8af0028caa27",
+   "why": "repeated-title"
+  },
+  {
+   "id": "f10a06c2-0589-4b4b-8a4d-04deac23c82d",
+   "why": "newest"
+  }
+ ],
+ "responses": {
+  "https://api.lever.co/v0/postings/palantir?mode=json": {
+   "status": 200,
+   "body": [
+    {
+     "id": "6ed76ce8-4156-4b60-b120-403538bd66cd",
+     "text": "Administrative Business Partner",
+     "hostedUrl": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
+     "createdAt": 1786469891368,
+     "categories": {
+      "location": "Singapore, Singapore",
+      "allLocations": [
+       "Singapore, Singapore"
+      ]
+     }
+    },
+    {
+     "id": "ac978161-6f46-4f6b-ad9e-a258e642751c",
+     "text": "Administrative Business Partner",
+     "hostedUrl": "https://jobs.lever.co/palantir/ac978161-6f46-4f6b-ad9e-a258e642751c",
+     "createdAt": 1711403416463,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "e8576397-de3b-41dd-8c34-34cad0e2ad4f",
+     "text": "Administrative Business Partner - UK Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/e8576397-de3b-41dd-8c34-34cad0e2ad4f",
+     "createdAt": 1797350658158,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "10dfc8bc-99ad-4ca2-ab76-853cb90a92c2",
+     "text": "Backend Software Engineer - Application Development",
+     "hostedUrl": "https://jobs.lever.co/palantir/10dfc8bc-99ad-4ca2-ab76-853cb90a92c2",
+     "createdAt": 1710188707256,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
+     "text": "Backend Software Engineer - Application Development",
+     "hostedUrl": "https://jobs.lever.co/palantir/ab7e3425-81d5-4705-a7b5-cd60c8a45cdb",
+     "createdAt": 1710191082166,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "9aadca04-df88-4b46-95d8-c3b2628b30b0",
+     "text": "Backend Software Engineer - Data Connectors",
+     "hostedUrl": "https://jobs.lever.co/palantir/9aadca04-df88-4b46-95d8-c3b2628b30b0",
+     "createdAt": 1793825826330,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "1345438c-ebfc-4fa5-b545-30c1414f317c",
+     "text": "Backend Software Engineer - Defense",
+     "hostedUrl": "https://jobs.lever.co/palantir/1345438c-ebfc-4fa5-b545-30c1414f317c",
+     "createdAt": 1740435531334,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "a8174f9c-6f46-46b4-8e15-d1ff9e37c9eb",
+     "text": "Backend Software Engineer - Defense",
+     "hostedUrl": "https://jobs.lever.co/palantir/a8174f9c-6f46-46b4-8e15-d1ff9e37c9eb",
+     "createdAt": 1740435552105,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+     "text": "Backend Software Engineer - Defense",
+     "hostedUrl": "https://jobs.lever.co/palantir/d33e0c31-ac7e-4f57-ba74-36f2df6ae2f5",
+     "createdAt": 1740435575088,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "6fe5515f-f677-4d98-8ac2-1775a425f5e7",
+     "text": "Backend Software Engineer - Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/6fe5515f-f677-4d98-8ac2-1775a425f5e7",
+     "createdAt": 1754508487190,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "f70cdff7-c62f-4b73-a136-909e5e3d1891",
+     "text": "Backend Software Engineer - Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/f70cdff7-c62f-4b73-a136-909e5e3d1891",
+     "createdAt": 1708452790131,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "aaee4d20-7f1b-48b1-ad23-d52ffbf42a49",
+     "text": "Backend Software Engineer - Infrastructure, Foundations",
+     "hostedUrl": "https://jobs.lever.co/palantir/aaee4d20-7f1b-48b1-ad23-d52ffbf42a49",
+     "createdAt": 1774528539111,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "fb2d3222-dbd8-4e03-8d39-47b820e9509c",
+     "text": "Backend Software Engineer - Infrastructure, Foundations",
+     "hostedUrl": "https://jobs.lever.co/palantir/fb2d3222-dbd8-4e03-8d39-47b820e9509c",
+     "createdAt": 1708449747920,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "c1849644-0d00-4bd2-ac68-1d9f16de098e",
+     "text": "Capture and Proposal Strategist - UK Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/c1849644-0d00-4bd2-ac68-1d9f16de098e",
+     "createdAt": 1762268275323,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "f163223b-db5d-4c6d-b73f-0a2eaf85583f",
+     "text": "Commercial Administrative Business Partner",
+     "hostedUrl": "https://jobs.lever.co/palantir/f163223b-db5d-4c6d-b73f-0a2eaf85583f",
+     "createdAt": 1780672683975,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "45241c61-11af-45b5-86a0-a5302c028d6d",
+     "text": "Commercial Contracts Specialist",
+     "hostedUrl": "https://jobs.lever.co/palantir/45241c61-11af-45b5-86a0-a5302c028d6d",
+     "createdAt": 1648073203684,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "9675791e-59c3-4677-ac62-0c80c38da2eb",
+     "text": "Commercial Contracts Specialist",
+     "hostedUrl": "https://jobs.lever.co/palantir/9675791e-59c3-4677-ac62-0c80c38da2eb",
+     "createdAt": 1648150733190,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "4d3986f0-4c01-4327-a0e4-e7d9bc7bc0c3",
+     "text": "Compliance Analyst",
+     "hostedUrl": "https://jobs.lever.co/palantir/4d3986f0-4c01-4327-a0e4-e7d9bc7bc0c3",
+     "createdAt": 1750176235223,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "c6f9eaaf-b397-476f-8b7d-c511cfb7e5c6",
+     "text": "Compliance Analyst",
+     "hostedUrl": "https://jobs.lever.co/palantir/c6f9eaaf-b397-476f-8b7d-c511cfb7e5c6",
+     "createdAt": 1750176192698,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "2a41a2e2-55a4-4641-a3bf-101b7616dd63",
+     "text": "Contract Operations",
+     "hostedUrl": "https://jobs.lever.co/palantir/2a41a2e2-55a4-4641-a3bf-101b7616dd63",
+     "createdAt": 1790350177738,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "2bc07b65-3f3a-4565-8d7c-d015bed92166",
+     "text": "Contract Operations",
+     "hostedUrl": "https://jobs.lever.co/palantir/2bc07b65-3f3a-4565-8d7c-d015bed92166",
+     "createdAt": 1790350196130,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "9d0cf52c-089a-41fd-93ee-3d501c8c14d8",
+     "text": "Contract Operations",
+     "hostedUrl": "https://jobs.lever.co/palantir/9d0cf52c-089a-41fd-93ee-3d501c8c14d8",
+     "createdAt": 1790350161615,
+     "categories": {
+      "location": "Denver, CO",
+      "allLocations": [
+       "Denver, CO"
+      ]
+     }
+    },
+    {
+     "id": "bf3792b7-f485-47a3-ad8c-97c2d793207b",
+     "text": "Contract Operations",
+     "hostedUrl": "https://jobs.lever.co/palantir/bf3792b7-f485-47a3-ad8c-97c2d793207b",
+     "createdAt": 1790350141737,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "1b690123-1766-4e75-a0ef-0f58afa864b4",
+     "text": "Data Engineer - Talent Acquisition Operations",
+     "hostedUrl": "https://jobs.lever.co/palantir/1b690123-1766-4e75-a0ef-0f58afa864b4",
+     "createdAt": 1791416144350,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "16a1b500-13fe-4c22-ad89-372093b462da",
+     "text": "Deal Team - Business Affairs",
+     "hostedUrl": "https://jobs.lever.co/palantir/16a1b500-13fe-4c22-ad89-372093b462da",
+     "createdAt": 1631653025119,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "2add8e90-c65a-4684-8c0d-6dfa7a541871",
+     "text": "Deal Team - Business Affairs",
+     "hostedUrl": "https://jobs.lever.co/palantir/2add8e90-c65a-4684-8c0d-6dfa7a541871",
+     "createdAt": 1631655146735,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "a7a77fc5-9f68-4ded-aad7-4814d96cb316",
+     "text": "Deal Team - Business Affairs",
+     "hostedUrl": "https://jobs.lever.co/palantir/a7a77fc5-9f68-4ded-aad7-4814d96cb316",
+     "createdAt": 1631654772683,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "2e193bdf-e668-49c1-ba32-66cc1aa131a4",
+     "text": "Deployment Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/2e193bdf-e668-49c1-ba32-66cc1aa131a4",
+     "createdAt": 1650642179333,
+     "categories": {
+      "location": "Seoul, South Korea",
+      "allLocations": [
+       "Seoul, South Korea"
+      ]
+     }
+    },
+    {
+     "id": "79c3f906-622b-4261-8fc6-8af0028caa27",
+     "text": "Deployment Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/79c3f906-622b-4261-8fc6-8af0028caa27",
+     "createdAt": 1362700800000,
+     "categories": {
+      "commitment": "Full-time",
+      "location": "London, United Kingdom",
+      "team": "Echo",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     },
+     "workplaceType": "hybrid",
+     "descriptionPlain": "A World-Changing Company\n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nWhat We're About\n \nAt its core, this role is about uncovering dots and—without knowing the shape they form—figuring out how to connect them. Our customers come to us with a hunch that the only way to protect their troops, manufacture high-quality products, structure effective healthcare policies, or deliver aid to refugees safely is to make better use of their data. Deployment Strategists are responsible for turning that hunch into reality.\n \nIf you believe in the transformational power of data and technology and in your own ability to bring that power to bear against complex problems, we want to meet you.\n \nWhat We Do\n \nAs a Deployment Strategist, you'll work as part of a driven and creative team of Engineers, Product Designers, and other Deployment Strategists to deploy software against the most challenging problems our world faces. Your mission is to synthesize disconnected streams of thought into a cohesive understanding of what the most important problem is, what the data means, what the product needs, what users are motivated by, and where the impact could be.\n \nDeployment Strategists are do-ers who immerse themselves in our customers' most intricate workflows, partner with customer teams and explore the data, and dive into the product landscape to enable us to scale. A select number of Deployments Strategists may also be deployed to Palantir internal teams and problems. In this role, the problems you'll tackle will require a curious and analytical mindset, a sharp intuition for product, and a strong degree of user empathy to ultimately empower our customers to make better decisions.\n",
+     "additionalPlain": "Life at Palantir\n \nWe want every Palantirian to achieve their best outcomes, that’s why we celebrate individuals’ strengths, skills, and interests, from your first interview to your longterm growth, rather than rely on traditional career ladders. Paying attention to the needs of our community enables us to optimize our opportunities to grow and helps ensure many pathways to success at Palantir. Promoting health and well-being across all areas of Palantirians’ lives is just one of the ways we’re investing in our community. Learn more at Life at Palantir and note that our offerings may vary by region.\n \nIn keeping consistent with Palantir’s values and culture, we believe employees are “better together” and in-person work affords the opportunity for more creative outcomes. Therefore, we encourage employees to work from our offices to foster connectivity and innovation. Many teams do offer hybrid options (WFH a day or two a week), allowing our employees to strike the right trade-off for their personal productivity. Based on business need, there are a few roles that allow for “Remote” work on an exceptional basis. If you are applying for one of these roles, you must work from the city and or country in which you are employed. If the posting is specified as Onsite, you are required to work from an office.\n \nIf you want to empower the world's most important institutions, you belong here. Palantir values excellence regardless of background. We are committed to making the application and hiring process accessible to everyone and will provide a reasonable accommodation for those living with a disability. If you need an accommodation for the application or hiring process, please reach out and let us know how we can help.\n \nPlease note that you will never be asked to submit a payment or share financial information to participate in our interview process. If you suspect that you've been contacted by a scammer, we recommend you cease all communication with the individual and consider reporting them to the relevant authorities, such as the US FBI Internet Crime Complaint Center (IC3).\n",
+     "lists": [
+      {
+       "text": "No two days are the same, but as a Deployment Strategist you can expect to:",
+       "content": "\n<li>Go onsite and meet with customer analysts to understand the critical questions they need to answer and locate their biggest pain points.</li>\n<li>Identify relevant datasets through deep engagement with customer problems and workflows, and work with Forward Deployed Engineers to integrate the data into a stable and extensible pipeline.</li>\n<li>Work with the customer to build bespoke workflows for new user groups.</li>\n<li>Lead training sessions to ensure that the product is meeting user needs, and to ensure it is being used widely enough to have concrete impact on our partners' operations.</li>\n<li>Present the results of our work and proposals for future work to audiences ranging from analysts to C-suite executives.</li>\n<li>Embed with our Software Engineering and Product Design teams to incorporate what you saw in the field into cross-Palantir product offerings.</li>\n<li>Build and deliver demos to new and existing customers.</li>\n<li>Scope out potential engagements in new industries and in increasingly expanding locations around the world.</li>\n"
+      },
+      {
+       "text": "What We Value",
+       "content": "\n<li>We value team members who aren’t satisfied with surface-level answers. We value the desire to dive into the details of the data because that’s the core of our work. And we value low ego because the outcome matters more than who gets the credit.</li>\n<li>Extraordinary ability to take on open-ended problems in unstructured environments.</li>\n<li>Adaptive and introspective; willing to learn, teach, lead and follow.</li>\n<li>Ability to travel 25 – 75% required. Varies by location and team.</li>\n<li>Experience with programming, scripting or statistical packages (e.g. Python, R, Matlab, SQL) is a plus.</li>\n"
+      }
+     ]
+    },
+    {
+     "id": "9ace479e-a9e4-4610-a553-122d3831863a",
+     "text": "Deployment Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/9ace479e-a9e4-4610-a553-122d3831863a",
+     "createdAt": 1635394388600,
+     "categories": {
+      "location": "Warsaw, Poland",
+      "allLocations": [
+       "Warsaw, Poland"
+      ]
+     }
+    },
+    {
+     "id": "bc087dba-1e41-49e0-83bd-36832122363d",
+     "text": "Deployment Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/bc087dba-1e41-49e0-83bd-36832122363d",
+     "createdAt": 1651059808711,
+     "categories": {
+      "location": "Chicago, IL",
+      "allLocations": [
+       "Chicago, IL"
+      ]
+     }
+    },
+    {
+     "id": "e0ab8226-b928-4e3a-bf87-08fe7b1ea595",
+     "text": "Deployment Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/e0ab8226-b928-4e3a-bf87-08fe7b1ea595",
+     "createdAt": 1669756040118,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "e65e0d73-1d91-4696-809f-7810ecd474d1",
+     "text": "Deployment Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/e65e0d73-1d91-4696-809f-7810ecd474d1",
+     "createdAt": 1460130670921,
+     "categories": {
+      "location": "Singapore, Singapore",
+      "allLocations": [
+       "Singapore, Singapore"
+      ]
+     }
+    },
+    {
+     "id": "6940fc9a-b79c-4935-a90f-1c6a02e54fb1",
+     "text": "Deployment Strategist - Germany Forward Deployed",
+     "hostedUrl": "https://jobs.lever.co/palantir/6940fc9a-b79c-4935-a90f-1c6a02e54fb1",
+     "createdAt": 1792762503402,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "e5b8c2f0-aa26-4615-ba92-f4b5c175c112",
+     "text": "Deployment Strategist - Intel",
+     "hostedUrl": "https://jobs.lever.co/palantir/e5b8c2f0-aa26-4615-ba92-f4b5c175c112",
+     "createdAt": 1634546460896,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "ba8fdce3-7f60-45f6-8323-d74cc18c4320",
+     "text": "Deployment Strategist - Japan Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/ba8fdce3-7f60-45f6-8323-d74cc18c4320",
+     "createdAt": 1778857464910,
+     "categories": {
+      "location": "Tokyo, Japan",
+      "allLocations": [
+       "Tokyo, Japan"
+      ]
+     }
+    },
+    {
+     "id": "fa93a1f8-dc95-40d0-b5ca-f2aebaab0806",
+     "text": "Deployment Strategist - Japan Forward Deployed",
+     "hostedUrl": "https://jobs.lever.co/palantir/fa93a1f8-dc95-40d0-b5ca-f2aebaab0806",
+     "createdAt": 1727961520616,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "2bfdcb53-7abd-42a4-9eaf-ebe07450f798",
+     "text": "Deployment Strategist - Japan Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/2bfdcb53-7abd-42a4-9eaf-ebe07450f798",
+     "createdAt": 1754645389724,
+     "categories": {
+      "location": "Tokyo, Japan",
+      "allLocations": [
+       "Tokyo, Japan"
+      ]
+     }
+    },
+    {
+     "id": "1a53939d-8ffa-4570-b31a-6d0bc53fdb59",
+     "text": "Deployment Strategist - Korea Forward Deployed",
+     "hostedUrl": "https://jobs.lever.co/palantir/1a53939d-8ffa-4570-b31a-6d0bc53fdb59",
+     "createdAt": 1727960713676,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "2f3a0a57-8f77-44d2-99c3-18aef115374f",
+     "text": "Deployment Strategist - UK Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/2f3a0a57-8f77-44d2-99c3-18aef115374f",
+     "createdAt": 1642085343259,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "30c2563d-9a16-4dd7-81e8-b6f646384199",
+     "text": "Deployment Strategist - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/30c2563d-9a16-4dd7-81e8-b6f646384199",
+     "createdAt": 1588985527307,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "44d3394e-003e-4609-b864-ff141e233635",
+     "text": "Deployment Strategist - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/44d3394e-003e-4609-b864-ff141e233635",
+     "createdAt": 1791841622809,
+     "categories": {
+      "location": "Norfolk, VA",
+      "allLocations": [
+       "Norfolk, VA"
+      ]
+     }
+    },
+    {
+     "id": "4775e970-ade8-4a0d-8145-9255dc4cbac9",
+     "text": "Deployment Strategist - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/4775e970-ade8-4a0d-8145-9255dc4cbac9",
+     "createdAt": 1791910356052,
+     "categories": {
+      "location": "Laurel, MD",
+      "allLocations": [
+       "Laurel, MD"
+      ]
+     }
+    },
+    {
+     "id": "5f39f83b-ef08-4ee8-afda-a2c77440598f",
+     "text": "Deployment Strategist - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/5f39f83b-ef08-4ee8-afda-a2c77440598f",
+     "createdAt": 1768257880602,
+     "categories": {
+      "location": "Fayetteville, NC",
+      "allLocations": [
+       "Fayetteville, NC"
+      ]
+     }
+    },
+    {
+     "id": "6f5cf287-1d3e-4c10-abf6-18cf4c955ded",
+     "text": "Deployment Strategist - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/6f5cf287-1d3e-4c10-abf6-18cf4c955ded",
+     "createdAt": 1649700360960,
+     "categories": {
+      "location": "Honolulu, HI",
+      "allLocations": [
+       "Honolulu, HI"
+      ]
+     }
+    },
+    {
+     "id": "802add74-04cf-479c-9479-ff3043940e29",
+     "text": "Deployment Strategist - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/802add74-04cf-479c-9479-ff3043940e29",
+     "createdAt": 1790261634739,
+     "categories": {
+      "location": "Kitsap, WA",
+      "allLocations": [
+       "Kitsap, WA"
+      ]
+     }
+    },
+    {
+     "id": "e2a3c133-7964-4e64-ba17-84a8b0b19506",
+     "text": "Deployment Strategist - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/e2a3c133-7964-4e64-ba17-84a8b0b19506",
+     "createdAt": 1788381965526,
+     "categories": {
+      "location": "Miami, FL",
+      "allLocations": [
+       "Miami, FL"
+      ]
+     }
+    },
+    {
+     "id": "ead4e034-e6e1-4993-86d1-ad9b8e2933a5",
+     "text": "Deployment Strategist - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/ead4e034-e6e1-4993-86d1-ad9b8e2933a5",
+     "createdAt": 1597853452133,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "8c95f750-9d42-456e-91fd-464ad87e4b83",
+     "text": "Deployment Strategist - Warp Speed",
+     "hostedUrl": "https://jobs.lever.co/palantir/8c95f750-9d42-456e-91fd-464ad87e4b83",
+     "createdAt": 1738968067197,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0",
+     "text": "Deployment Strategist, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0",
+     "createdAt": 1778517108152,
+     "categories": {
+      "location": "Paris, France",
+      "allLocations": [
+       "Paris, France"
+      ]
+     }
+    },
+    {
+     "id": "a49d4181-a289-435a-b581-7f5af0497c8e",
+     "text": "Deployment Strategist, Internship - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e",
+     "createdAt": 1765492275446,
+     "categories": {
+      "location": "Honolulu, HI",
+      "allLocations": [
+       "Honolulu, HI"
+      ]
+     }
+    },
+    {
+     "id": "d5f11334-3a73-4094-b7e0-d05b54e475b8",
+     "text": "Deployment Strategist, New Grad - Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/d5f11334-3a73-4094-b7e0-d05b54e475b8",
+     "createdAt": 1786371234429,
+     "categories": {
+      "location": "Seoul, South Korea",
+      "allLocations": [
+       "Seoul, South Korea"
+      ]
+     }
+    },
+    {
+     "id": "5d8286d6-992a-404b-94af-99c173d40299",
+     "text": "Deployment Strategist, New Grad - Intel, US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/5d8286d6-992a-404b-94af-99c173d40299",
+     "createdAt": 1781541777674,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "51ea4a3b-7764-4c87-96e4-310e19c856d5",
+     "text": "DevOps Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/51ea4a3b-7764-4c87-96e4-310e19c856d5",
+     "createdAt": 1530203163486,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "c3f40e41-6258-4233-a7f9-091bf67df30b",
+     "text": "DevOps Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/c3f40e41-6258-4233-a7f9-091bf67df30b",
+     "createdAt": 1530201745138,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "3d06b4bc-6a7b-4f73-b5c5-4544354e3d0f",
+     "text": "Edge Infrastructure Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/3d06b4bc-6a7b-4f73-b5c5-4544354e3d0f",
+     "createdAt": 1777626681817,
+     "categories": {
+      "location": "Warsaw, Poland",
+      "allLocations": [
+       "Warsaw, Poland"
+      ]
+     }
+    },
+    {
+     "id": "2b6793b8-2516-4700-a5b5-a66d86680d2a",
+     "text": "Endpoint Systems Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/2b6793b8-2516-4700-a5b5-a66d86680d2a",
+     "createdAt": 1550614972485,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "f28561f3-58a8-459e-a709-779db6b4beb5",
+     "text": "Endpoint Systems Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/f28561f3-58a8-459e-a709-779db6b4beb5",
+     "createdAt": 1550094842369,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "4c13fdb2-308e-4185-bb6b-105d7bf38d92",
+     "text": "Finance Operator",
+     "hostedUrl": "https://jobs.lever.co/palantir/4c13fdb2-308e-4185-bb6b-105d7bf38d92",
+     "createdAt": 1793405473562,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "bd7766c4-6aea-4b37-8d47-a8864bb9bd69",
+     "text": "Finance Operator Intern",
+     "hostedUrl": "https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69",
+     "createdAt": 1793405734399,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "636fc05c-d348-4a06-be51-597cb9e07488",
+     "text": "Forward Deployed AI Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/636fc05c-d348-4a06-be51-597cb9e07488",
+     "createdAt": 1711140275560,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "ff1029bd-bb6d-4d78-a03e-5f9744d0b798",
+     "text": "Forward Deployed AI Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/ff1029bd-bb6d-4d78-a03e-5f9744d0b798",
+     "createdAt": 1715265181644,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "00c2c97b-8514-4617-9883-e53e486b6dcd",
+     "text": "Forward Deployed Enablement Engineer - Customer Success",
+     "hostedUrl": "https://jobs.lever.co/palantir/00c2c97b-8514-4617-9883-e53e486b6dcd",
+     "createdAt": 1731430306017,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "4cba9c95-d16f-440d-83e7-2352480f689f",
+     "text": "Forward Deployed Enablement Engineer - Customer Success",
+     "hostedUrl": "https://jobs.lever.co/palantir/4cba9c95-d16f-440d-83e7-2352480f689f",
+     "createdAt": 1731495587380,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "a90eb029-19cc-413c-bd51-b8411053d7d4",
+     "text": "Forward Deployed Enablement Engineer - Customer Success",
+     "hostedUrl": "https://jobs.lever.co/palantir/a90eb029-19cc-413c-bd51-b8411053d7d4",
+     "createdAt": 1760624901686,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "96a0ce26-cf84-4fa8-934b-acc4363620b2",
+     "text": "Forward Deployed Engineer - Mixed Reality",
+     "hostedUrl": "https://jobs.lever.co/palantir/96a0ce26-cf84-4fa8-934b-acc4363620b2",
+     "createdAt": 1738954423524,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "72e51928-07f0-4be0-aae5-0ae6956a4846",
+     "text": "Forward Deployed Infrastructure Engineer - UK Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/72e51928-07f0-4be0-aae5-0ae6956a4846",
+     "createdAt": 1754551961467,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "0fccbe95-2520-4df3-8600-7897656c06a2",
+     "text": "Forward Deployed Infrastructure Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/0fccbe95-2520-4df3-8600-7897656c06a2",
+     "createdAt": 1777931172356,
+     "categories": {
+      "location": "Honolulu, HI",
+      "allLocations": [
+       "Honolulu, HI"
+      ]
+     }
+    },
+    {
+     "id": "74748e0e-a0bc-4c53-a636-ef14e36d9b5e",
+     "text": "Forward Deployed Infrastructure Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/74748e0e-a0bc-4c53-a636-ef14e36d9b5e",
+     "createdAt": 1694655119967,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "b57f08e9-546c-4b9b-8d21-db0ebbc11363",
+     "text": "Forward Deployed Infrastructure Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/b57f08e9-546c-4b9b-8d21-db0ebbc11363",
+     "createdAt": 1694654631418,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "cadc0eb2-2703-43e4-8e4f-41edf5b071c6",
+     "text": "Forward Deployed Infrastructure Engineer, New Grad - UK Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/cadc0eb2-2703-43e4-8e4f-41edf5b071c6",
+     "createdAt": 1788161381774,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "689e6869-01bc-40f1-b580-adb33a020065",
+     "text": "Forward Deployed Reliability Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/689e6869-01bc-40f1-b580-adb33a020065",
+     "createdAt": 1770733866362,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "22053072-4c22-49c4-8299-28e107ceeb98",
+     "text": "Forward Deployed Security Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/22053072-4c22-49c4-8299-28e107ceeb98",
+     "createdAt": 1773087816622,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "a194220b-684a-4b4e-b918-1f70154b464c",
+     "text": "Forward Deployed Site Reliability Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/a194220b-684a-4b4e-b918-1f70154b464c",
+     "createdAt": 1748558271671,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "1bb19522-3936-4adc-9ced-c3df8b5900b9",
+     "text": "Forward Deployed Software Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/1bb19522-3936-4adc-9ced-c3df8b5900b9",
+     "createdAt": 1650641499656,
+     "categories": {
+      "location": "Seoul, South Korea",
+      "allLocations": [
+       "Seoul, South Korea"
+      ]
+     }
+    },
+    {
+     "id": "5168e8fd-fec1-4fea-b7a1-81bdaea65850",
+     "text": "Forward Deployed Software Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/5168e8fd-fec1-4fea-b7a1-81bdaea65850",
+     "createdAt": 1259971200000,
+     "categories": {
+      "commitment": "Full-time",
+      "location": "London, United Kingdom",
+      "team": "Delta",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     },
+     "workplaceType": "hybrid",
+     "descriptionPlain": "A World-Changing Company\n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nThe Role\n \nThe Forward Deployed Engineer\n \nForward Deployed Engineering is a radical commitment to the outcome. This is Palantir’s operating ethos. We pioneered this unique position, embedding engineers directly with our customers to tackle their most pressing challenges head-on. As an FDE, you’ll be at the intersection of world-changing problems and impactful technology, shaping solutions where they matter most.\n\nFrom hospital beds to factory floors, Forward Deployed Engineers (FDEs) embed themselves in the customer’s reality until the problem is theirs. This requires walking many miles in a customer’s shoes, building past the perimeter of what the product currently offers, and deviating from every pre-existing formula to solve the problem. Whether that problem is “How do we predict and mitigate wildfire risks across a power grid?” or “How can we analyze and adapt a global supply chain to deliver critical parts on time?”, you’ll use your technical expertise, creativity, and problem-solving skills to drive real-world impact.\n \nCore Responsibilities \n \nTo solve mission-critical problems by deploying software and AI into the high stakes operations of the world’s leading institutions. This requires a ruthless commitment to truth-seeking and prioritizing real outcomes. \n\nThe work is difficult. The stakes are real. You will work in small, high-trust teams and own projects end-to-end, from the first conversation with a customer, to shipping the product that changes how they operate. You will embed with the customer, the chaos, and the consequences, and will be entrusted with real ownership to:\nCollaborate with engineers to make architecture and design decisions\nWrestle with data at a scale that breaks assumptions and demands invention\nBuild custom applications, LLM workflows, and production solutions engineered for a specific customer's reality\nOwn relationships with stakeholders from the users in the weeds to the executives making the calls\n",
+     "additionalPlain": "Life at Palantir\n \nWe want every Palantirian to achieve their best outcomes, that’s why we celebrate individuals’ strengths, skills, and interests, from your first interview to your longterm growth, rather than rely on traditional career ladders. Paying attention to the needs of our community enables us to optimize our opportunities to grow and helps ensure many pathways to success at Palantir. Promoting health and well-being across all areas of Palantirians’ lives is just one of the ways we’re investing in our community. Learn more at Life at Palantir and note that our offerings may vary by region.\n \nIn keeping consistent with Palantir’s values and culture, we believe employees are “better together” and in-person work affords the opportunity for more creative outcomes. Therefore, we encourage employees to work from our offices to foster connectivity and innovation. Many teams do offer hybrid options (WFH a day or two a week), allowing our employees to strike the right trade-off for their personal productivity. Based on business need, there are a few roles that allow for “Remote” work on an exceptional basis. If you are applying for one of these roles, you must work from the city and or country in which you are employed. If the posting is specified as Onsite, you are required to work from an office.\n \nIf you want to empower the world's most important institutions, you belong here. Palantir values excellence regardless of background. We are committed to making the application and hiring process accessible to everyone and will provide a reasonable accommodation for those living with a disability. If you need an accommodation for the application or hiring process, please reach out and let us know how we can help.\n \nPlease note that you will never be asked to submit a payment or share financial information to participate in our interview process. If you suspect that you've been contacted by a scammer, we recommend you cease all communication with the individual and consider reporting them to the relevant authorities, such as the US FBI Internet Crime Complaint Center (IC3).\n",
+     "lists": [
+      {
+       "text": "What We Value ",
+       "content": "<div>The drive to solve your customer’s problem. This can translate to:</div>\n\n<li><strong>Going where you’re needed most</strong> — Embed where and when it matters. Expect 25–50% travel, depending on team and location.</li>\n<li><strong>Agency</strong> — You learn continuously, make decisions with incomplete information, and don't wait to be told what to do next.</li>\n<li><strong>Embracing the ambiguity</strong> — You operate effectively in teams that mix technical and non-technical people, in environments where the objectives shift, the users push back, and the solution demands iteration.</li>\n<li><strong>Intrinsic motivations </strong>— You solve hard technical problems (data structures, storage systems, cloud infrastructure, front-end frameworks) not because you were assigned to, but because that's what it takes to achieve your outcomes.</li>\n<li><strong>Ruthless goal orientation</strong> — You do not operate within a product’s existing boundaries and limitations. You push past them, rewrite them, or discard them entirely.</li>\n"
+      },
+      {
+       "text": "What We Require ",
+       "content": "<div>\n\n<li>Engineering degree, preferred in fields such as Computer Science, Mathematics, Software Engineering, Physics, and Data Science.</li>\n<li>Proficiency with one or more programming languages, such as Python, Java, C++, TypeScript/JavaScript, or similar.</li>\n<li>6+ months of relevant, post-college work experience</li>\n<li>Experience developing secure applications, including applying secure coding practices, vulnerability management, access controls, permissions, and privacy considerations throughout the software development lifecycle.</li>\n\n</div>"
+      },
+      {
+       "text": "To apply,  submit the following:",
+       "content": "<div>\n\n<li>An updated resume / CV - please do so in PDF format.</li>\n<li>Thoughtful responses to our application questions.</li>\n\n</div>"
+      }
+     ]
+    },
+    {
+     "id": "7ea66860-ae93-4139-9388-b7284cb33f37",
+     "text": "Forward Deployed Software Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/7ea66860-ae93-4139-9388-b7284cb33f37",
+     "createdAt": 1781615979731,
+     "categories": {
+      "location": "Chicago, IL",
+      "allLocations": [
+       "Chicago, IL"
+      ]
+     }
+    },
+    {
+     "id": "98b81271-9e15-40b7-8dce-0c62f24702f9",
+     "text": "Forward Deployed Software Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/98b81271-9e15-40b7-8dce-0c62f24702f9",
+     "createdAt": 1643241332430,
+     "categories": {
+      "location": "Vilnius, Lithuania",
+      "allLocations": [
+       "Vilnius, Lithuania"
+      ]
+     }
+    },
+    {
+     "id": "a8eb96f4-e39b-4c0f-b42e-610165b88f34",
+     "text": "Forward Deployed Software Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/a8eb96f4-e39b-4c0f-b42e-610165b88f34",
+     "createdAt": 1613173160732,
+     "categories": {
+      "location": "Munich, Germany",
+      "allLocations": [
+       "Munich, Germany"
+      ]
+     }
+    },
+    {
+     "id": "bf718bd3-b2ef-451e-8033-cb4d2d9c094b",
+     "text": "Forward Deployed Software Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/bf718bd3-b2ef-451e-8033-cb4d2d9c094b",
+     "createdAt": 1626798861851,
+     "categories": {
+      "location": "Warsaw, Poland",
+      "allLocations": [
+       "Warsaw, Poland"
+      ]
+     }
+    },
+    {
+     "id": "dab396d4-2f14-4796-aac0-0d82883dccf0",
+     "text": "Forward Deployed Software Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0",
+     "createdAt": 1390435200000,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "27bf5707-96fa-460e-8a5b-53bc192ca87b",
+     "text": "Forward Deployed Software Engineer  - Edge Autonomous Systems",
+     "hostedUrl": "https://jobs.lever.co/palantir/27bf5707-96fa-460e-8a5b-53bc192ca87b",
+     "createdAt": 1759857318124,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "8f15d728-99cc-4003-9add-928bd72a7f30",
+     "text": "Forward Deployed Software Engineer - AUS Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/8f15d728-99cc-4003-9add-928bd72a7f30",
+     "createdAt": 1725458729183,
+     "categories": {
+      "location": "Canberra, Australia",
+      "allLocations": [
+       "Canberra, Australia"
+      ]
+     }
+    },
+    {
+     "id": "909875b4-1940-41bd-b08d-a269c7235100",
+     "text": "Forward Deployed Software Engineer - AUS Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/909875b4-1940-41bd-b08d-a269c7235100",
+     "createdAt": 1725533065056,
+     "categories": {
+      "location": "Sydney, Australia",
+      "allLocations": [
+       "Sydney, Australia"
+      ]
+     }
+    },
+    {
+     "id": "a20e5085-3a36-497e-bf09-11de7f3cb87e",
+     "text": "Forward Deployed Software Engineer - Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/a20e5085-3a36-497e-bf09-11de7f3cb87e",
+     "createdAt": 1797454828059,
+     "categories": {
+      "location": "Warsaw, Poland",
+      "allLocations": [
+       "Warsaw, Poland"
+      ]
+     }
+    },
+    {
+     "id": "491a0133-b580-45c3-9fd4-2314faf82fb9",
+     "text": "Forward Deployed Software Engineer - Germany Forward Deployed",
+     "hostedUrl": "https://jobs.lever.co/palantir/491a0133-b580-45c3-9fd4-2314faf82fb9",
+     "createdAt": 1793195763882,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "34b3a697-6e22-4751-befd-0b7921abbd5f",
+     "text": "Forward Deployed Software Engineer - Intel",
+     "hostedUrl": "https://jobs.lever.co/palantir/34b3a697-6e22-4751-befd-0b7921abbd5f",
+     "createdAt": 1634547820776,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "8aba5995-653d-4805-96e8-24488e6abf37",
+     "text": "Forward Deployed Software Engineer - Japan Forward Deployed",
+     "hostedUrl": "https://jobs.lever.co/palantir/8aba5995-653d-4805-96e8-24488e6abf37",
+     "createdAt": 1727962884157,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "12e94938-55cb-4ad9-9c05-405ebc9ef430",
+     "text": "Forward Deployed Software Engineer - Japan Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/12e94938-55cb-4ad9-9c05-405ebc9ef430",
+     "createdAt": 1741360608655,
+     "categories": {
+      "location": "Tokyo, Japan",
+      "allLocations": [
+       "Tokyo, Japan"
+      ]
+     }
+    },
+    {
+     "id": "a39bf84c-6648-4871-bd07-9b882d401c4c",
+     "text": "Forward Deployed Software Engineer - Korea Forward Deployed",
+     "hostedUrl": "https://jobs.lever.co/palantir/a39bf84c-6648-4871-bd07-9b882d401c4c",
+     "createdAt": 1727962377899,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "53fb4c05-f949-4146-a046-5c063c36a628",
+     "text": "Forward Deployed Software Engineer - Spain",
+     "hostedUrl": "https://jobs.lever.co/palantir/53fb4c05-f949-4146-a046-5c063c36a628",
+     "createdAt": 1782733139235,
+     "categories": {
+      "location": "Madrid, Spain",
+      "allLocations": [
+       "Madrid, Spain"
+      ]
+     }
+    },
+    {
+     "id": "3d0d9d92-0321-4459-a17d-fa1a76636a43",
+     "text": "Forward Deployed Software Engineer - Tactical Edge",
+     "hostedUrl": "https://jobs.lever.co/palantir/3d0d9d92-0321-4459-a17d-fa1a76636a43",
+     "createdAt": 1772482268859,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "57a3f928-e7d3-4037-8196-b38e2f867152",
+     "text": "Forward Deployed Software Engineer - UK Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/57a3f928-e7d3-4037-8196-b38e2f867152",
+     "createdAt": 1673459312149,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "289ad049-7b4e-41e3-8a39-146fbeb6fb64",
+     "text": "Forward Deployed Software Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/289ad049-7b4e-41e3-8a39-146fbeb6fb64",
+     "createdAt": 1586986069956,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "29630180-0f10-4826-801f-12e226d3c7f1",
+     "text": "Forward Deployed Software Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/29630180-0f10-4826-801f-12e226d3c7f1",
+     "createdAt": 1791909652753,
+     "categories": {
+      "location": "Laurel, MD",
+      "allLocations": [
+       "Laurel, MD"
+      ]
+     }
+    },
+    {
+     "id": "5b0f37e6-8569-4a62-9e38-c5a4edc67dcf",
+     "text": "Forward Deployed Software Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/5b0f37e6-8569-4a62-9e38-c5a4edc67dcf",
+     "createdAt": 1791840432616,
+     "categories": {
+      "location": "Norfolk, VA",
+      "allLocations": [
+       "Norfolk, VA"
+      ]
+     }
+    },
+    {
+     "id": "84131e3f-455e-47fc-9c11-898d95f09048",
+     "text": "Forward Deployed Software Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/84131e3f-455e-47fc-9c11-898d95f09048",
+     "createdAt": 1753817416882,
+     "categories": {
+      "location": "San Diego, CA",
+      "allLocations": [
+       "San Diego, CA"
+      ]
+     }
+    },
+    {
+     "id": "a2e9ab0f-4dd1-4744-92b9-edc7ae393c58",
+     "text": "Forward Deployed Software Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/a2e9ab0f-4dd1-4744-92b9-edc7ae393c58",
+     "createdAt": 1790261421850,
+     "categories": {
+      "location": "Kitsap, WA",
+      "allLocations": [
+       "Kitsap, WA"
+      ]
+     }
+    },
+    {
+     "id": "ce8ca664-60dc-4f9a-8986-3c96673bcfdf",
+     "text": "Forward Deployed Software Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/ce8ca664-60dc-4f9a-8986-3c96673bcfdf",
+     "createdAt": 1649367151098,
+     "categories": {
+      "location": "Honolulu, HI",
+      "allLocations": [
+       "Honolulu, HI"
+      ]
+     }
+    },
+    {
+     "id": "d83fac1c-353e-4b77-a586-3276b1090b6e",
+     "text": "Forward Deployed Software Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/d83fac1c-353e-4b77-a586-3276b1090b6e",
+     "createdAt": 1768257850743,
+     "categories": {
+      "location": "Fayetteville, NC",
+      "allLocations": [
+       "Fayetteville, NC"
+      ]
+     }
+    },
+    {
+     "id": "e82b696e-a085-4bbf-8bcb-6d2c4f8cf2f7",
+     "text": "Forward Deployed Software Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/e82b696e-a085-4bbf-8bcb-6d2c4f8cf2f7",
+     "createdAt": 1591127389658,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "be4ab5cb-9caa-4c2a-97b9-c73805fca4fc",
+     "text": "Forward Deployed Software Engineer - US Government - Federal Health and Civilian",
+     "hostedUrl": "https://jobs.lever.co/palantir/be4ab5cb-9caa-4c2a-97b9-c73805fca4fc",
+     "createdAt": 1778175685599,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "e7100322-be11-40c8-9dba-7a21b7302c08",
+     "text": "Forward Deployed Software Engineer - US Government - Federal Health and Civilian",
+     "hostedUrl": "https://jobs.lever.co/palantir/e7100322-be11-40c8-9dba-7a21b7302c08",
+     "createdAt": 1778175732869,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "13f99633-43b5-4459-8e84-25073f257c18",
+     "text": "Forward Deployed Software Engineer - Warp Speed",
+     "hostedUrl": "https://jobs.lever.co/palantir/13f99633-43b5-4459-8e84-25073f257c18",
+     "createdAt": 1738958262841,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a",
+     "text": "Forward Deployed Software Engineer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a",
+     "createdAt": 1778068078850,
+     "categories": {
+      "location": "Paris, France",
+      "allLocations": [
+       "Paris, France"
+      ]
+     }
+    },
+    {
+     "id": "2ad0ab10-34c3-410d-883b-8052864a95cd",
+     "text": "Forward Deployed Software Engineer, Internship - Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd",
+     "createdAt": 1786369767811,
+     "categories": {
+      "location": "Seoul, South Korea",
+      "allLocations": [
+       "Seoul, South Korea"
+      ]
+     }
+    },
+    {
+     "id": "ac0dc094-2480-43c2-8495-26ade227ff4f",
+     "text": "Forward Deployed Software Engineer, Internship - France",
+     "hostedUrl": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f",
+     "createdAt": 1773145615948,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "26e23f5d-083b-45aa-b223-1a6e43d960bf",
+     "text": "Forward Deployed Software Engineer, Internship - UK Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf",
+     "createdAt": 1625177879795,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "315f695d-04d1-4a9a-848e-cb2bec7a997e",
+     "text": "Forward Deployed Software Engineer, Internship - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
+     "createdAt": 1765491974632,
+     "categories": {
+      "location": "Honolulu, HI",
+      "allLocations": [
+       "Honolulu, HI"
+      ]
+     }
+    },
+    {
+     "id": "e0010393-c300-446f-bf67-fa2ef067f16f",
+     "text": "Forward Deployed Software Engineer, Internship - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f",
+     "createdAt": 1656624050237,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "e6ff8bf2-135e-474d-ad37-24f490ae1dd2",
+     "text": "Forward Deployed Software Engineer, Internship - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2",
+     "createdAt": 1625177563840,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "b3d81928-6c26-432f-8a0a-36602c2eefcb",
+     "text": "Forward Deployed Software Engineer, Internship - Warp Speed",
+     "hostedUrl": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
+     "createdAt": 1792705069924,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "2e6b0ac8-83e9-4be5-a3aa-cf319f751728",
+     "text": "Forward Deployed Software Engineer, New Grad - Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728",
+     "createdAt": 1749858306552,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "341d5cae-a473-4813-9a6c-0f67fcc1b253",
+     "text": "Forward Deployed Software Engineer, New Grad - Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/341d5cae-a473-4813-9a6c-0f67fcc1b253",
+     "createdAt": 1786370568146,
+     "categories": {
+      "location": "Seoul, South Korea",
+      "allLocations": [
+       "Seoul, South Korea"
+      ]
+     }
+    },
+    {
+     "id": "e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
+     "text": "Forward Deployed Software Engineer, New Grad - Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
+     "createdAt": 1782744260702,
+     "categories": {
+      "location": "Chicago, IL",
+      "allLocations": [
+       "Chicago, IL"
+      ]
+     }
+    },
+    {
+     "id": "f10a06c2-0589-4b4b-8a4d-04deac23c82d",
+     "text": "Forward Deployed Software Engineer, New Grad - Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d",
+     "createdAt": 1797638055941,
+     "categories": {
+      "commitment": "Full-time",
+      "location": "Warsaw, Poland",
+      "team": "Delta",
+      "allLocations": [
+       "Warsaw, Poland"
+      ]
+     },
+     "workplaceType": "hybrid",
+     "descriptionPlain": "A World-Changing Company\nAt Palantir, we’re passionate about building software that solves problems. We partner with the most important institutions in the world to transform how they use data and technology. Our software has been used to stop terrorist attacks, discover new medicines, gain an edge in global financial markets, and more. If these types of projects excite you, we'd love for you to join us.\nThe Role\nThe Forward Deployed Software Engineer \nForward Deployed Engineering is a radical commitment to the outcome. This is Palantir's operating ethos. We pioneered this unique position, embedding engineers directly with our customers to tackle their most pressing challenges head-on. As an FDE, you'll be at the intersection of world-changing problems and impactful technology, shaping solutions where they matter most.\n\nFrom hospital beds to factory floors, Forward Deployed Engineers (FDEs) embed themselves in the customer's reality until the problem is theirs. This requires walking many miles in a customer's shoes, building past the perimeter of what the product currently offers, and deviating from every pre-existing formula to solve the problem. Whether that problem is “How do we predict and mitigate wildfire risks across a power grid?” or “How can we analyze and adapt a global supply chain to deliver critical parts on time?” You'll use your technical expertise, creativity, and problem-solving skills to drive real-world impact.\nCore Responsibilities\nTo solve mission-critical problems by deploying software and AI into the high stakes operations of the world's leading institutions. This requires a ruthless commitment to truth-seeking and prioritizing real outcomes.\n\nThe work is difficult. The stakes are real. You will work in small, high-trust teams and own projects end-to-end, from the first conversation with a customer, to shipping the product that changes how they operate. You will embed with the customer, the chaos, and the consequences, and will be entrusted with real ownership to:\nCollaborate with engineers to make architecture and design decisions\nWrestle with data at a scale that breaks assumptions and demands invention\nBuild custom applications, LLM workflows, and production solutions engineered for a specific customer's reality\nOwn relationships with stakeholders from the users in the weeds to the executives making the calls\nAs a New Grad, you will be entrusted with responsibility on day 1. You will not be handed a ticket queue. You will not be shielded from the customer, the chaos, or the consequences. FDEs are entrusted with real ownership, operating with real autonomy, and held to a real standard, no matter their tenure.\nWhat We Value\nThe drive to solve your customer's problem. This can translate to:\nGoing where you're needed most — Embed where and when it matters. Expect 25–50% travel, depending on team and location.\nAgency — You learn continuously, make decisions with incomplete information, and don't wait to be told what to do next.\nEmbracing the ambiguity — You operate effectively in teams that mix technical and non-technical people, in environments where the objectives shift, the users push back, and the solution demands iteration.\nIntrinsic motivations — You solve hard technical problems (data structures, storage systems, cloud infrastructure, front-end frameworks) not because you were assigned to, but because that's what it takes to achieve your outcomes.\nRuthless goal orientation — You do not operate within a product’s existing boundaries and limitations. You push past them, rewrite them, or discard them entirely.\nWhat We Require\nEngineering degree, preferred in fields such as Computer Science, Electrical and Computer Engineering, Mathematics, Software Engineering, Physics, and Data Science.\nProficiency with one or more programming languages, such as Python, Java, C++, TypeScript/JavaScript, or similar.\nMust be graduating in 2027 or before.\nTo apply, please submit the following:\nAn updated resume / CV - please do so in PDF format.\nThoughtful responses to our application questions\nOffer Deadline\nIn an effort to build more transparency into our recruitment process, we'd like to share our offer deadline expectations. By applying to this position, you commit to confirming your decision within two weeks of receiving your written offer.\nLife at Palantir\nWe want every Palantirian to achieve their best outcomes, that’s why we celebrate individuals’ strengths, skills, and interests, from your first interview to your longterm growth, rather than rely on traditional career ladders. Paying attention to the needs of our community enables us to optimize our opportunities to grow and helps ensure many pathways to success at Palantir. Promoting health and well-being across all areas of Palantirians’ lives is just one of the ways we’re investing in our community. Learn more at Life at Palantir and note that our offerings may vary by region.\n \nIn keeping consistent with Palantir’s values and culture, we believe employees are “better together” and in-person work affords the opportunity for more creative outcomes. Therefore, we encourage employees to work from our offices to foster connectivity and innovation. Many teams do offer hybrid options (WFH a day or two a week), allowing our employees to strike the right trade-off for their personal productivity. Based on business need, there are a few roles that allow for “Remote” work on an exceptional basis. If you are applying for one of these roles, you must work from the city and or country in which you are employed. If the posting is specified as Onsite, you are required to work from an office.\n \nIf you want to empower the world's most important institutions, you belong here. Palantir values excellence regardless of background. We are committed to making the application and hiring process accessible to everyone and will provide a reasonable accommodation for those living with a disability. If you need an accommodation for the application or hiring process, please reach out and let us know how we can help.\n \nPlease note that you will never be asked to submit a payment or share financial information to participate in our interview process. If you suspect that you've been contacted by a scammer, we recommend you cease all communication with the individual and consider reporting them to the relevant authorities, such as the US FBI Internet Crime Complaint Center (IC3).\n",
+     "additionalPlain": "Firma, która zmienia świat\nW Palantirze pałamy pasją do rozwiązywania najistotniejszych i najbardziej wymagających problemów na świecie. Wierzymy, że tworzenie oprogramowania umożliwiającego podejmowanie decyzji przez ludzi jest najlepszym sposobem na osiągnięcie tego celu. Współpracujemy z najważniejszymi instytucjami na świecie, aby przeobrazić sposób, w jaki wykorzystują dane i technologię. Nasze oprogramowanie było wykorzystywane m.in. do powstrzymania ataków terrorystycznych, odkrywania nowych leków, zdobywania przewagi na globalnych rynkach finansowych.\nRola\nForward Deployed Software Engineer\nForward Deployed Engineering to bezkompromisowe zaangażowanie w osiąganie konkretnych rezultatów. To właśnie ta zasada wyznacza sposób działania Palantiru. Jako twórcy tego podejścia opracowaliśmy wyjątkową rolę: nasi inżynierowie pracują ramię w ramię z klientami, mierząc się z ich najważniejszymi wyzwaniami. Jako FDE będziesz rozwiązywać problemy o globalnym znaczeniu za pomocą technologii, która pozwala realnie zmieniać rzeczywistość — tworząc rozwiązania tam, gdzie mają największe znaczenie.\nOd oddziałów szpitalnych po hale produkcyjne — inżynierowie FDE poznają realia pracy klienta tak dogłębnie, aż jego problem staje się ich własnym. Wymaga to zrozumienia codziennych doświadczeń klienta poprzez postawienie się w jego sytuacji, tworzenia rozwiązań wykraczających poza obecne możliwości produktu oraz odejścia od gotowych schematów. Niezależnie od tego, czy problem to „ograniczanie ryzyka pożarów lasów w sieci energetycznej”, czy „usprawnienie globalnego łańcucha dostaw, by kluczowe części docierały na czas” – u nas wykorzystasz swoją wiedzę techniczną, kreatywność i umiejętność rozwiązywania problemów, aby osiągać realne efekty.\nPodstawowe obowiązki\nTwoim zadaniem będzie kluczowych problemów poprzez wdrażanie oprogramowania i AI w najważniejszych operacjach prowadzonych przez wiodące instytucje na świecie. Wymaga to bezkompromisowego dążenia do poznania faktów i stawiania rzeczywistych rezultatów na pierwszym miejscu.\nTo wymagająca praca, a jej konsekwencje są realne. Będziesz pracować w małych zespołach i odpowiadać za projekty od początku do końca — od pierwszej rozmowy z klientem po wdrożenie produktu, który zmieni sposób jego działania. Staniesz się częścią codziennej pracy klienta, z całym jej chaosem i konsekwencjami podejmowanych decyzji. Otrzymasz rzeczywistą samodzielność i odpowiedzialność. Twoim zadaniem będzie:\nPodejmowanie decyzji dotyczących architektury i projektowania rozwiązań we współpracy z innymi inżynierami.\nPraca z danymi w skali, która podważa dotychczasowe założenia i wymaga tworzenia nowych rozwiązań.\nTworzenie dedykowanych aplikacji, procesów wykorzystujących duże modele językowe (LLM) oraz rozwiązań produkcyjnych dostosowanych do konkretnych realiów pracy klienta.\nBudowanie i utrzymywanie relacji z zainteresowanymi stronami — od użytkowników zajmujących się codzienną pracą operacyjną po kadrę zarządzającą podejmującą kluczowe decyzje.\nJako osoba rozpoczynająca karierę tuż po studiach otrzymasz odpowiedzialne zadania już pierwszego dnia, zamiast kolejki poleceń do wykonania. Nie będziemy izolować Cię od klienta, chaosu ani konsekwencji twoich decyzji. Inżynierowie FDE mają realny wpływ, działają samodzielnie i są rozliczani z efektów — niezależnie od stażu pracy.\nCo cenimy\nDeterminację, by rozwiązać problem klienta. W praktyce oznacza to:\nGotowość do pracy tam, gdzie twoja obecność jest najbardziej potrzebna — bezpośrednio u klienta, wtedy i tam, gdzie ma to znaczenie. W zależności od zespołu i lokalizacji podróże służbowe mogą stanowić 25–50% czasu pracy.\nSamodzielność — stale się uczysz, podejmujesz decyzje na podstawie niepełnych informacji i nie czekasz, aż ktoś wskaże Ci kolejne zadanie.\nUmiejętność działania w niepewności — skutecznie pracujesz w zespołach łączących osoby techniczne i nietechniczne, w środowisku, w którym cele się zmieniają, użytkownicy kwestionują proponowane rozwiązania, a osiągnięcie odpowiedniego rezultatu wymaga iteracji.\nWewnętrzną motywację — rozwiązujesz trudne problemy techniczne związane ze strukturami danych, systemami przechowywania danych, infrastrukturą chmurową czy frameworkami frontendowymi nie dlatego, że ktoś Ci to zlecił, lecz dlatego, że jest to konieczne do osiągnięcia celu.\nBezwzględnej orientacji na cel — nie ograniczasz się do obecnych możliwości produktu. Przekraczasz jego granice, zmieniasz je lub całkowicie odrzucasz dotychczasowe założenia, jeśli tego wymaga rozwiązanie problemu.\nWymagania\nWykształcenie wyższe o profilu technicznym — preferowane kierunki to informatyka, elektrotechnika i inżynieria komputerowa, matematyka, inżynieria oprogramowania, fizyka, analiza danych (Data Science).\nBiegła znajomość co najmniej jednego języka programowania — Python, Java, C++, TypeScript/JavaScript, itp.\nUkończenie studiów w 2027 roku lub wcześniej.\nAby aplikować, prześlij następujące dokumenty:\nAktualne CV w formacie PDF;\nPrzemyślane odpowiedzi na nasze pytania rekrutacyjne.\nTermin oferty\nZależy nam, aby proces rekrutacji był przejrzysty, dlatego dzielimy się z tobą informacją o oczekiwanym terminie przyjęcia oferty. Aplikując na to stanowisko, zobowiązujesz się potwierdzić swoją decyzję w ciągu dwóch tygodni od otrzymania pisemnej oferty zatrudnienia.\nŻycie w Palantir\nChcemy, aby każdy z pracowników firmy Palantir osiągał najlepsze wyniki, dlatego doceniamy mocne strony, umiejętności i zainteresowania poszczególnych osób od pierwszej rozmowy kwalifikacyjnej po długoterminowy rozwój, zamiast polegać na tradycyjnych drabinach kariery. Zwracanie uwagi na potrzeby naszej społeczności umożliwia nam optymalizację naszych możliwości rozwoju i pomaga zapewnić wiele dróg do sukcesu w Palantir. Promowanie zdrowia i dobrego samopoczucia we wszystkich obszarach życia pracowników firmy Palantir to tylko jeden ze sposobów inwestowania w naszą społeczność. Dowiedz się więcej na stronie Życie w Palantir i pamiętaj, że nasza oferta może się różnić w zależności od regionu.\n\nWierzymy, że postępowanie zgodne z wartościami i kulturą firmy Palantir sprawia, iż pracownicy „lepiej współpracują ze sobą”, a praca osobista daje możliwość bardziej kreatywnych wyników. Dlatego zachęcamy pracowników do pracy w naszych biurach, aby wspierać powiązania i innowacje. Wiele zespołów oferuje opcje hybrydowe (dzień lub dwa dni w tygodniu pracy w domu), dzięki czemu nasi pracownicy mogą uzyskać odpowiedni kompromis dla swojej osobistej produktywności. W zależności od potrzeb biznesowych istnieje kilka ról, które pozwalają na „zdalną” pracę w wyjątkowych warunkach. Jeśli ubiegasz się o jedno z tych stanowisk, musisz pracować w mieście i kraju, w którym jesteś zatrudniony. Jeśli oferta w ogłoszeniu jest określona jako „na miejscu”, musisz pracować w biurze.\n\nJeśli chcesz wzmacniać najważniejsze instytucje świata, jest to miejsce dla Ciebie. Palantir ceni doskonałość niezależnie od pochodzenia. Dokładamy wszelkich starań, aby proces składania aplikacji i zatrudniania był dostępny dla wszystkich, oraz zapewnimy odpowiednie udogodnienia osobom z niepełnosprawnością. Jeśli potrzebujesz udogodnienia w procesie aplikacji lub zatrudnienia, skontaktuj się z nami i daj nam znać, jak możemy Ci pomóc.\n\nPamiętaj, że nigdy nie zostaniesz poproszony(-a) o przesłanie płatności lub udostępnienie informacji finansowych w celu wzięcia udziału w naszym procesie rekrutacyjnym. Jeśli podejrzewasz, że skontaktował się z Tobą oszust, zalecamy zaprzestanie wszelkiej komunikacji z taką osobą i rozważenie zgłoszenia jej odpowiednim organom, takim jak amerykańskie Centrum ds. Zgłaszania Przestępstw Internetowych (IC3) przy FBI (FBI Internet Crime Complaint Center (IC3).\n",
+     "lists": []
+    },
+    {
+     "id": "fbca0358-083a-4222-bdbb-3bd729b48382",
+     "text": "Forward Deployed Software Engineer, New Grad - Intel, US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382",
+     "createdAt": 1781539682343,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "b4aa51a2-bc43-4d67-bf55-12db7feefb3a",
+     "text": "Forward Deployed Software Engineer, New Grad - UK Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/b4aa51a2-bc43-4d67-bf55-12db7feefb3a",
+     "createdAt": 1625160948948,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "cbe90327-3e6e-451c-a54c-1d3cbcef5aeb",
+     "text": "Forward Deployed Software Engineer, New Grad - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb",
+     "createdAt": 1656629948115,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "d1ac83d0-e923-42a5-8e6d-58dd0cab25ca",
+     "text": "Forward Deployed Software Engineer, New Grad - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca",
+     "createdAt": 1656629416107,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "66b495eb-aaf9-4bf9-a759-41854534add7",
+     "text": "Forward Deployed Software Engineer, New Grad - Warp Speed",
+     "hostedUrl": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7",
+     "createdAt": 1792704868169,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "2da4be12-bc7a-4950-87db-e9d68d955ff7",
+     "text": "Full Stack Software Engineer - Application Development",
+     "hostedUrl": "https://jobs.lever.co/palantir/2da4be12-bc7a-4950-87db-e9d68d955ff7",
+     "createdAt": 1708130982056,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "c44510a1-9537-4c52-ae81-51546979fe47",
+     "text": "Full Stack Software Engineer - Application Development",
+     "hostedUrl": "https://jobs.lever.co/palantir/c44510a1-9537-4c52-ae81-51546979fe47",
+     "createdAt": 1708634286194,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "8ed92b23-7e85-4659-84fb-87229d35632c",
+     "text": "Full Stack Software Engineer - Sovereign AI Platform",
+     "hostedUrl": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
+     "createdAt": 1797292785134,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "ed33f634-71ca-47d4-89c0-9bb1eaea1878",
+     "text": "Full Stack Software Engineer - Sovereign AI Platform",
+     "hostedUrl": "https://jobs.lever.co/palantir/ed33f634-71ca-47d4-89c0-9bb1eaea1878",
+     "createdAt": 1797293020948,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "b72abc17-293d-47e0-a094-c1ab0016b794",
+     "text": "Incident Management Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/b72abc17-293d-47e0-a094-c1ab0016b794",
+     "createdAt": 1656408091395,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "320bc538-d707-4976-9ad1-44568c0a8ab9",
+     "text": "Industrial Security Specialist",
+     "hostedUrl": "https://jobs.lever.co/palantir/320bc538-d707-4976-9ad1-44568c0a8ab9",
+     "createdAt": 1710357960810,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "1e77a5e8-9843-4516-a186-7c24f0ff07a0",
+     "text": "Information Security Engineer - Infrastructure Security",
+     "hostedUrl": "https://jobs.lever.co/palantir/1e77a5e8-9843-4516-a186-7c24f0ff07a0",
+     "createdAt": 1776298577252,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "36b26f06-1e25-4c33-8548-c9e70add0784",
+     "text": "Information Security Engineer - Infrastructure Security",
+     "hostedUrl": "https://jobs.lever.co/palantir/36b26f06-1e25-4c33-8548-c9e70add0784",
+     "createdAt": 1794518457434,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "4bfef5e0-6689-4db8-9ffe-ab6df6836845",
+     "text": "Information Security Engineer - Infrastructure Security",
+     "hostedUrl": "https://jobs.lever.co/palantir/4bfef5e0-6689-4db8-9ffe-ab6df6836845",
+     "createdAt": 1776298551702,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "2127f3af-1fb3-4aa3-9aa1-eb06967e0166",
+     "text": "Information Security Engineer - Insider Risk",
+     "hostedUrl": "https://jobs.lever.co/palantir/2127f3af-1fb3-4aa3-9aa1-eb06967e0166",
+     "createdAt": 1776177079533,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "b0e1823a-fbe7-4c9d-a4d3-a1e738db2589",
+     "text": "Information Security Engineer - Insider Risk",
+     "hostedUrl": "https://jobs.lever.co/palantir/b0e1823a-fbe7-4c9d-a4d3-a1e738db2589",
+     "createdAt": 1776177139276,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
+     "text": "Information Security Engineer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
+     "createdAt": 1659554724044,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "e8bfc01c-620c-4b6a-b3f8-cd275228db06",
+     "text": "Information Systems Security Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/e8bfc01c-620c-4b6a-b3f8-cd275228db06",
+     "createdAt": 1795015575871,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "348befa6-dfc6-4838-8bbd-5bc93cb5bfdc",
+     "text": "Intellectual Property Counsel",
+     "hostedUrl": "https://jobs.lever.co/palantir/348befa6-dfc6-4838-8bbd-5bc93cb5bfdc",
+     "createdAt": 1793807452948,
+     "categories": {
+      "location": "Denver, CO",
+      "allLocations": [
+       "Denver, CO"
+      ]
+     }
+    },
+    {
+     "id": "51bafe1f-2e8e-4ba7-9692-880fcb4cbabe",
+     "text": "Intellectual Property Counsel",
+     "hostedUrl": "https://jobs.lever.co/palantir/51bafe1f-2e8e-4ba7-9692-880fcb4cbabe",
+     "createdAt": 1613002615967,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "6bfbb28e-f61d-4385-be0f-64d7d78d53cb",
+     "text": "Intellectual Property Counsel",
+     "hostedUrl": "https://jobs.lever.co/palantir/6bfbb28e-f61d-4385-be0f-64d7d78d53cb",
+     "createdAt": 1612971354751,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "83d6d24a-5f37-4094-9818-f8ed7ca4898c",
+     "text": "Intellectual Property Counsel",
+     "hostedUrl": "https://jobs.lever.co/palantir/83d6d24a-5f37-4094-9818-f8ed7ca4898c",
+     "createdAt": 1793807587624,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "b53ba9c4-6549-4884-b456-7f8ba507d387",
+     "text": "Intellectual Property Counsel",
+     "hostedUrl": "https://jobs.lever.co/palantir/b53ba9c4-6549-4884-b456-7f8ba507d387",
+     "createdAt": 1613002572680,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "58d70cd6-362a-42e8-bf89-3feb9025c0d3",
+     "text": "International Accounting Senior Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/58d70cd6-362a-42e8-bf89-3feb9025c0d3",
+     "createdAt": 1796155915469,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "834d0720-5de4-4b46-813b-34db3b751e5c",
+     "text": "International Accounting Senior Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/834d0720-5de4-4b46-813b-34db3b751e5c",
+     "createdAt": 1796155681315,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "9ba17f4a-9288-46ab-b89d-0fb1b863e2e1",
+     "text": "International Accounting Senior Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/9ba17f4a-9288-46ab-b89d-0fb1b863e2e1",
+     "createdAt": 1796155883615,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "ff2c33a1-f707-4fc2-b003-4ba878812edf",
+     "text": "International Tax Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/ff2c33a1-f707-4fc2-b003-4ba878812edf",
+     "createdAt": 1667598036438,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "b8816fd2-d12d-41dd-8467-88748903267f",
+     "text": "Legal Counsel - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/b8816fd2-d12d-41dd-8467-88748903267f",
+     "createdAt": 1783706549911,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "e72e00b7-7106-4974-8cb0-b6c150215b99",
+     "text": "Legal Counsel - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/e72e00b7-7106-4974-8cb0-b6c150215b99",
+     "createdAt": 1783706520235,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "18383723-04a2-44ae-ae58-1166a76f0859",
+     "text": "Legal Operations Specialist",
+     "hostedUrl": "https://jobs.lever.co/palantir/18383723-04a2-44ae-ae58-1166a76f0859",
+     "createdAt": 1740444329975,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "3c0c9552-f4ae-4467-b032-5809d2d62724",
+     "text": "Legal Operations Specialist",
+     "hostedUrl": "https://jobs.lever.co/palantir/3c0c9552-f4ae-4467-b032-5809d2d62724",
+     "createdAt": 1788456845614,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "bd500579-5e1c-441f-b42f-66822d07dbba",
+     "text": "Legal Operations Specialist",
+     "hostedUrl": "https://jobs.lever.co/palantir/bd500579-5e1c-441f-b42f-66822d07dbba",
+     "createdAt": 1788456902694,
+     "categories": {
+      "location": "Denver, CO",
+      "allLocations": [
+       "Denver, CO"
+      ]
+     }
+    },
+    {
+     "id": "7fa0ceca-c30e-48de-9b27-f98469c374f3",
+     "text": "Meritocracy Fellowship",
+     "hostedUrl": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3",
+     "createdAt": 1744203908597,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "74aed644-d963-4c5d-b7a0-149bc35f9c50",
+     "text": "Mixed Reality Developer",
+     "hostedUrl": "https://jobs.lever.co/palantir/74aed644-d963-4c5d-b7a0-149bc35f9c50",
+     "createdAt": 1686840311027,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "61eaa54c-e1b7-4064-afad-f7df3d48d652",
+     "text": "Neurodivergent Fellowship",
+     "hostedUrl": "https://jobs.lever.co/palantir/61eaa54c-e1b7-4064-afad-f7df3d48d652",
+     "createdAt": 1765147375766,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "fd952b52-7b9c-4056-a3dd-0bc41fcfe603",
+     "text": "Neurodivergent Fellowship",
+     "hostedUrl": "https://jobs.lever.co/palantir/fd952b52-7b9c-4056-a3dd-0bc41fcfe603",
+     "createdAt": 1765149435415,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "62d74def-2134-427d-baa0-4783f2187266",
+     "text": "Operations Analyst - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/62d74def-2134-427d-baa0-4783f2187266",
+     "createdAt": 1763408629789,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "b14585f4-9a68-49e8-97af-3f03f2a6c357",
+     "text": "Operations Analyst - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/b14585f4-9a68-49e8-97af-3f03f2a6c357",
+     "createdAt": 1660331365888,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "a468565d-8502-4baf-8788-b7ffe233b725",
+     "text": "Operations Analyst - US Government Security",
+     "hostedUrl": "https://jobs.lever.co/palantir/a468565d-8502-4baf-8788-b7ffe233b725",
+     "createdAt": 1792159676618,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "d73f352a-1449-4e33-9017-d76deb3a2c0b",
+     "text": "People Operations Specialist",
+     "hostedUrl": "https://jobs.lever.co/palantir/d73f352a-1449-4e33-9017-d76deb3a2c0b",
+     "createdAt": 1566425487411,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "99ab8dbd-fd69-4216-8c2a-09a202a1cb17",
+     "text": "People Partner",
+     "hostedUrl": "https://jobs.lever.co/palantir/99ab8dbd-fd69-4216-8c2a-09a202a1cb17",
+     "createdAt": 1596585173656,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "0492e9c4-9ba9-4da0-896f-75be5151bae9",
+     "text": "Physical Security Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/0492e9c4-9ba9-4da0-896f-75be5151bae9",
+     "createdAt": 1759274657470,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "721fe5ca-73b8-4223-826e-93a528194821",
+     "text": "Platform Engineer - Identity Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/721fe5ca-73b8-4223-826e-93a528194821",
+     "createdAt": 1785877674169,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "a80afc2b-2564-4a98-84c2-34cdcc0402df",
+     "text": "Platform Engineer - Identity Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/a80afc2b-2564-4a98-84c2-34cdcc0402df",
+     "createdAt": 1785877648301,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "cf08f44c-bf75-45ed-9fab-f4836e51013e",
+     "text": "Platform Engineer - Identity Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/cf08f44c-bf75-45ed-9fab-f4836e51013e",
+     "createdAt": 1785268366213,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "a753a9e7-a361-426b-9c25-3cf2488c1730",
+     "text": "Platform Intelligence Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/a753a9e7-a361-426b-9c25-3cf2488c1730",
+     "createdAt": 1765833087652,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "26032bad-d713-429d-8b04-2de7db93b5c3",
+     "text": "Procurement Operations Analyst",
+     "hostedUrl": "https://jobs.lever.co/palantir/26032bad-d713-429d-8b04-2de7db93b5c3",
+     "createdAt": 1628722612683,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "66955c3b-c530-4c4a-9d48-63b4aad61b9c",
+     "text": "Procurement Operations Analyst",
+     "hostedUrl": "https://jobs.lever.co/palantir/66955c3b-c530-4c4a-9d48-63b4aad61b9c",
+     "createdAt": 1638568248048,
+     "categories": {
+      "location": "Denver, CO",
+      "allLocations": [
+       "Denver, CO"
+      ]
+     }
+    },
+    {
+     "id": "2d8b7eaa-5c08-44ef-a0f0-5a96cee2794d",
+     "text": "Product Designer",
+     "hostedUrl": "https://jobs.lever.co/palantir/2d8b7eaa-5c08-44ef-a0f0-5a96cee2794d",
+     "createdAt": 1359590400000,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "c2d11af1-5b84-4be0-92ac-36113fb8f2b5",
+     "text": "Product Designer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/c2d11af1-5b84-4be0-92ac-36113fb8f2b5",
+     "createdAt": 1743704014536,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "dc02f308-bbcc-4163-b4fb-3f68efb2ce24",
+     "text": "Product Designer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/dc02f308-bbcc-4163-b4fb-3f68efb2ce24",
+     "createdAt": 1557873959021,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "1a935143-e857-480c-bc5a-ad625d754eb6",
+     "text": "Product Designer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6",
+     "createdAt": 1570669230544,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "44129013-01e0-4699-8fc1-7a189bb37b63",
+     "text": "Product Designer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63",
+     "createdAt": 1548784293349,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "8f7bbffa-92aa-4d25-9586-943b3322a27d",
+     "text": "Product Designer, Internship - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d",
+     "createdAt": 1755023487150,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "9db71277-3a9a-481b-a2a3-25c3125b0e8a",
+     "text": "Product Designer, Internship - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/9db71277-3a9a-481b-a2a3-25c3125b0e8a",
+     "createdAt": 1785533737281,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "fa060d94-f85d-4d02-be58-b81787fe57e5",
+     "text": "Product Designer, Internship - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/fa060d94-f85d-4d02-be58-b81787fe57e5",
+     "createdAt": 1724059335474,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "4c0fb3a1-8256-4d14-9a27-23727235752e",
+     "text": "Product Designer, New Grad",
+     "hostedUrl": "https://jobs.lever.co/palantir/4c0fb3a1-8256-4d14-9a27-23727235752e",
+     "createdAt": 1502393978910,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "76161763-bafa-4ebb-a2ce-2a25e315b7d7",
+     "text": "Product Designer, New Grad",
+     "hostedUrl": "https://jobs.lever.co/palantir/76161763-bafa-4ebb-a2ce-2a25e315b7d7",
+     "createdAt": 1755016736637,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "25378ba0-db78-4c70-8174-a05ce514fc65",
+     "text": "Product Designer, New Grad - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/25378ba0-db78-4c70-8174-a05ce514fc65",
+     "createdAt": 1704234060937,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "32295454-6629-4f47-b11e-bbd7f5d41acb",
+     "text": "Product Designer, New Grad - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/32295454-6629-4f47-b11e-bbd7f5d41acb",
+     "createdAt": 1723761819366,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "5f7a90e7-f927-47bf-90ed-52d17c58ae02",
+     "text": "Product Designer, New Grad - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/5f7a90e7-f927-47bf-90ed-52d17c58ae02",
+     "createdAt": 1732217373139,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "c80690ca-704b-46c2-9d95-e4f6e98ce4e2",
+     "text": "Production Engineer - Database Operations",
+     "hostedUrl": "https://jobs.lever.co/palantir/c80690ca-704b-46c2-9d95-e4f6e98ce4e2",
+     "createdAt": 1738876888355,
+     "categories": {
+      "location": "Singapore, Singapore",
+      "allLocations": [
+       "Singapore, Singapore"
+      ]
+     }
+    },
+    {
+     "id": "1198d36e-8163-4205-9492-effd3c86896c",
+     "text": "Regulatory Attorney",
+     "hostedUrl": "https://jobs.lever.co/palantir/1198d36e-8163-4205-9492-effd3c86896c",
+     "createdAt": 1662390099469,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "484908de-c32a-4259-be91-6b1f8738c14a",
+     "text": "Regulatory Attorney",
+     "hostedUrl": "https://jobs.lever.co/palantir/484908de-c32a-4259-be91-6b1f8738c14a",
+     "createdAt": 1649108890727,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "58367f3e-1be8-4452-9282-c0d0deb69afc",
+     "text": "Regulatory Attorney",
+     "hostedUrl": "https://jobs.lever.co/palantir/58367f3e-1be8-4452-9282-c0d0deb69afc",
+     "createdAt": 1657126363416,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "14dbdeb9-1537-4ccf-83ac-608287efa00f",
+     "text": "Revenue Accounting Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/14dbdeb9-1537-4ccf-83ac-608287efa00f",
+     "createdAt": 1777393153426,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "678d05bc-ea79-45ad-bdce-7a06a7cd9a54",
+     "text": "Revenue Accounting Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/678d05bc-ea79-45ad-bdce-7a06a7cd9a54",
+     "createdAt": 1777393043595,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "d770616f-1422-4420-972c-f95c31ca58e7",
+     "text": "Revenue Accounting Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/d770616f-1422-4420-972c-f95c31ca58e7",
+     "createdAt": 1777414451272,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "24060586-7ba8-47c0-bfc1-f1dd5b82d8bd",
+     "text": "Sales",
+     "hostedUrl": "https://jobs.lever.co/palantir/24060586-7ba8-47c0-bfc1-f1dd5b82d8bd",
+     "createdAt": 1767973800613,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "d505f854-d339-448b-bf7e-46e2f32cff78",
+     "text": "Sales Finance Operations Analyst",
+     "hostedUrl": "https://jobs.lever.co/palantir/d505f854-d339-448b-bf7e-46e2f32cff78",
+     "createdAt": 1793629501443,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "f5fd9dca-06c0-4268-ad40-82a02947e78c",
+     "text": "Sales Finance Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/f5fd9dca-06c0-4268-ad40-82a02947e78c",
+     "createdAt": 1797272812171,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "8704b8c0-80b3-48b1-a82c-939994a0316c",
+     "text": "Security Systems Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/8704b8c0-80b3-48b1-a82c-939994a0316c",
+     "createdAt": 1542137300988,
+     "categories": {
+      "location": "Denver, CO",
+      "allLocations": [
+       "Denver, CO"
+      ]
+     }
+    },
+    {
+     "id": "98c244fc-444b-43ba-b152-30227191170b",
+     "text": "Security Systems Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/98c244fc-444b-43ba-b152-30227191170b",
+     "createdAt": 1790194929272,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "a9788f77-d6d2-4ef9-9d57-7002d587b84f",
+     "text": "Security Systems Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/a9788f77-d6d2-4ef9-9d57-7002d587b84f",
+     "createdAt": 1481235509218,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "fdbc68df-8817-49dc-96f3-18a53f4fcd4c",
+     "text": "Security Systems Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/fdbc68df-8817-49dc-96f3-18a53f4fcd4c",
+     "createdAt": 1535048620164,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "7177acab-5c64-4005-9b28-93f33b3e172a",
+     "text": "Senior Backend Software Engineer - Application Development",
+     "hostedUrl": "https://jobs.lever.co/palantir/7177acab-5c64-4005-9b28-93f33b3e172a",
+     "createdAt": 1775485237051,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "a92b55d0-1d36-4884-8e65-f456450b3a74",
+     "text": "Senior Backend Software Engineer - Application Development",
+     "hostedUrl": "https://jobs.lever.co/palantir/a92b55d0-1d36-4884-8e65-f456450b3a74",
+     "createdAt": 1775485218943,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "2cd25c0b-088d-4a5c-9b96-1165a33fe652",
+     "text": "Senior Backend Software Engineer - Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/2cd25c0b-088d-4a5c-9b96-1165a33fe652",
+     "createdAt": 1775485329104,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "b5ad6660-8145-4be5-97e2-3799f2912f5b",
+     "text": "Senior Backend Software Engineer - Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/b5ad6660-8145-4be5-97e2-3799f2912f5b",
+     "createdAt": 1775485294395,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "4e7d0732-f477-4c7a-aac9-abd62f8c9987",
+     "text": "Senior Front End Software Engineer - Application Development",
+     "hostedUrl": "https://jobs.lever.co/palantir/4e7d0732-f477-4c7a-aac9-abd62f8c9987",
+     "createdAt": 1722996684764,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "d2a87a1d-63f4-4dcd-b0d0-f6be91fed4d3",
+     "text": "Senior Front End Software Engineer - Application Development",
+     "hostedUrl": "https://jobs.lever.co/palantir/d2a87a1d-63f4-4dcd-b0d0-f6be91fed4d3",
+     "createdAt": 1722971901655,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "ae1addd8-f7f2-4ff5-b963-7ffb63f496e0",
+     "text": "Senior Government Contracts Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/ae1addd8-f7f2-4ff5-b963-7ffb63f496e0",
+     "createdAt": 1719477990779,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "144f32bc-21e5-42bd-9710-7165a22d51e1",
+     "text": "Senior Identity Security Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/144f32bc-21e5-42bd-9710-7165a22d51e1",
+     "createdAt": 1780002908591,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "146aba99-2a9a-44ee-9fb3-42dd1e211221",
+     "text": "Senior Identity Security Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/146aba99-2a9a-44ee-9fb3-42dd1e211221",
+     "createdAt": 1780003082886,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "bb7af139-064c-4a59-a784-9ba8c4324d21",
+     "text": "Senior Identity Security Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/bb7af139-064c-4a59-a784-9ba8c4324d21",
+     "createdAt": 1780003022058,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "4c956604-f861-4140-a7d2-3e39fc834c1c",
+     "text": "Senior Manager, Corporate Accounting",
+     "hostedUrl": "https://jobs.lever.co/palantir/4c956604-f861-4140-a7d2-3e39fc834c1c",
+     "createdAt": 1642603339659,
+     "categories": {
+      "location": "Denver, CO",
+      "allLocations": [
+       "Denver, CO"
+      ]
+     }
+    },
+    {
+     "id": "b0ae5f2e-ef97-437b-b2e1-a3098ecc154f",
+     "text": "Senior Manager, Corporate Accounting",
+     "hostedUrl": "https://jobs.lever.co/palantir/b0ae5f2e-ef97-437b-b2e1-a3098ecc154f",
+     "createdAt": 1642602904515,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "5b4f55a5-e883-445e-853d-7e0d40eec055",
+     "text": "Senior Revenue Accountant",
+     "hostedUrl": "https://jobs.lever.co/palantir/5b4f55a5-e883-445e-853d-7e0d40eec055",
+     "createdAt": 1747431684385,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "ee898794-f9cc-45f1-8a40-9a49e7db62bd",
+     "text": "Senior Revenue Accountant",
+     "hostedUrl": "https://jobs.lever.co/palantir/ee898794-f9cc-45f1-8a40-9a49e7db62bd",
+     "createdAt": 1747431416689,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "88f8f593-af1f-4d27-9042-454c24a64d3f",
+     "text": "Senior Software Engineer - Autonomous Systems",
+     "hostedUrl": "https://jobs.lever.co/palantir/88f8f593-af1f-4d27-9042-454c24a64d3f",
+     "createdAt": 1759856752475,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "bba1ecbc-e56d-48b0-b33a-aefcbffbd655",
+     "text": "Senior Software Engineer - Autonomous Systems",
+     "hostedUrl": "https://jobs.lever.co/palantir/bba1ecbc-e56d-48b0-b33a-aefcbffbd655",
+     "createdAt": 1770140058389,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "d40d5d19-8f9e-4e6b-b4d3-b7457c90adec",
+     "text": "Senior Software Engineer - Autonomous Systems",
+     "hostedUrl": "https://jobs.lever.co/palantir/d40d5d19-8f9e-4e6b-b4d3-b7457c90adec",
+     "createdAt": 1784749557785,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "d7030550-f80f-422c-965f-3120db433dea",
+     "text": "Senior Software Engineer - Autonomous Systems",
+     "hostedUrl": "https://jobs.lever.co/palantir/d7030550-f80f-422c-965f-3120db433dea",
+     "createdAt": 1784749577199,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "8a95dba1-b814-4243-be14-eba1df340ceb",
+     "text": "Senior Software Engineer - Observability",
+     "hostedUrl": "https://jobs.lever.co/palantir/8a95dba1-b814-4243-be14-eba1df340ceb",
+     "createdAt": 1666025425306,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "39c57909-ae76-4c86-9290-9fb50c689c4f",
+     "text": "Senior Software Engineer, Network Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/39c57909-ae76-4c86-9290-9fb50c689c4f",
+     "createdAt": 1709061248961,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "55005ee7-4e06-4520-b569-f6e8f26745cb",
+     "text": "Senior Software Engineer, Network Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/55005ee7-4e06-4520-b569-f6e8f26745cb",
+     "createdAt": 1709061415305,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "89a77547-8b74-45b2-8590-f04b16e19a59",
+     "text": "Senior Software Engineer, Network Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/89a77547-8b74-45b2-8590-f04b16e19a59",
+     "createdAt": 1754688720231,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "26176860-7b27-412a-9959-d8b8705acf53",
+     "text": "Senior Software Engineer, Substrate",
+     "hostedUrl": "https://jobs.lever.co/palantir/26176860-7b27-412a-9959-d8b8705acf53",
+     "createdAt": 1754688750731,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "68d690cf-fc8a-4755-9b69-abe13f93d262",
+     "text": "Senior Software Engineer, Substrate",
+     "hostedUrl": "https://jobs.lever.co/palantir/68d690cf-fc8a-4755-9b69-abe13f93d262",
+     "createdAt": 1709061781146,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "b80d45be-7fe8-4a11-b159-65551320c61f",
+     "text": "Senior Software Engineer, Substrate",
+     "hostedUrl": "https://jobs.lever.co/palantir/b80d45be-7fe8-4a11-b159-65551320c61f",
+     "createdAt": 1709061901580,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "c38bb622-6f8e-43a1-8ae7-32291da328a8",
+     "text": "Senior Software Engineer, Substrate",
+     "hostedUrl": "https://jobs.lever.co/palantir/c38bb622-6f8e-43a1-8ae7-32291da328a8",
+     "createdAt": 1709061610325,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "b4d82318-0ad6-4730-9b6e-2c8676b2e768",
+     "text": "Senior Tax Analyst",
+     "hostedUrl": "https://jobs.lever.co/palantir/b4d82318-0ad6-4730-9b6e-2c8676b2e768",
+     "createdAt": 1738081019094,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "211f99dc-269e-4f25-84d3-d73dea782080",
+     "text": "Site Reliability Engineer - US Government",
+     "hostedUrl": "https://jobs.lever.co/palantir/211f99dc-269e-4f25-84d3-d73dea782080",
+     "createdAt": 1587583396436,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "2da72708-a7b0-4178-9cb2-6b009eb6e07f",
+     "text": "Site Reliability Operations Analyst",
+     "hostedUrl": "https://jobs.lever.co/palantir/2da72708-a7b0-4178-9cb2-6b009eb6e07f",
+     "createdAt": 1790949603948,
+     "categories": {
+      "location": "Warsaw, Poland",
+      "allLocations": [
+       "Warsaw, Poland"
+      ]
+     }
+    },
+    {
+     "id": "5174e95b-2e0a-46f8-8db7-e2c837a0ac94",
+     "text": "Site Reliability Operations Analyst - Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/5174e95b-2e0a-46f8-8db7-e2c837a0ac94",
+     "createdAt": 1701130896737,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "4a9e0649-a925-4b25-914d-1eea058a3e01",
+     "text": "Site Reliability Operations Analyst - Legal",
+     "hostedUrl": "https://jobs.lever.co/palantir/4a9e0649-a925-4b25-914d-1eea058a3e01",
+     "createdAt": 1795098201864,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "773bb739-f011-4202-88d7-362a562df0d3",
+     "text": "Site Reliability Operations Analyst - Legal",
+     "hostedUrl": "https://jobs.lever.co/palantir/773bb739-f011-4202-88d7-362a562df0d3",
+     "createdAt": 1795098147294,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "8f308f3e-43d2-49c9-accd-cc7af0f1565c",
+     "text": "Software Engineer - Apollo Platform",
+     "hostedUrl": "https://jobs.lever.co/palantir/8f308f3e-43d2-49c9-accd-cc7af0f1565c",
+     "createdAt": 1660172342022,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "afea07a8-2721-45e6-a9ca-6580f3f9783c",
+     "text": "Software Engineer - Apollo Platform",
+     "hostedUrl": "https://jobs.lever.co/palantir/afea07a8-2721-45e6-a9ca-6580f3f9783c",
+     "createdAt": 1660172280651,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "f75cb0d2-6608-450b-848e-0f27937c930d",
+     "text": "Software Engineer - Apollo Platform",
+     "hostedUrl": "https://jobs.lever.co/palantir/f75cb0d2-6608-450b-848e-0f27937c930d",
+     "createdAt": 1660583695157,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "832e4652-5088-4e5b-aeac-1e82ec3ebad4",
+     "text": "Software Engineer - Apollo Systems",
+     "hostedUrl": "https://jobs.lever.co/palantir/832e4652-5088-4e5b-aeac-1e82ec3ebad4",
+     "createdAt": 1762810038782,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "e47d4410-2542-47d8-b558-b5295fc28821",
+     "text": "Software Engineer - Apollo Systems",
+     "hostedUrl": "https://jobs.lever.co/palantir/e47d4410-2542-47d8-b558-b5295fc28821",
+     "createdAt": 1762810072009,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+     "text": "Software Engineer - Applied AI, Defense Applications",
+     "hostedUrl": "https://jobs.lever.co/palantir/6b4b087c-4fc6-476d-9e72-e1bc6ac6c62a",
+     "createdAt": 1793658040973,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
+     "text": "Software Engineer - Applied AI, Defense Applications",
+     "hostedUrl": "https://jobs.lever.co/palantir/ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
+     "createdAt": 1793658066185,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "3fad64c5-8560-483b-a73e-c34dec2fda7b",
+     "text": "Software Engineer - Connectivity Platform and Product",
+     "hostedUrl": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
+     "createdAt": 1797517913277,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+     "text": "Software Engineer - Core Interfaces",
+     "hostedUrl": "https://jobs.lever.co/palantir/3b4ae28e-c4f2-4654-83b4-64366bfe72fa",
+     "createdAt": 1781215491704,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "cf76738e-3030-42fa-92ac-a9446df956fc",
+     "text": "Software Engineer - Core Interfaces",
+     "hostedUrl": "https://jobs.lever.co/palantir/cf76738e-3030-42fa-92ac-a9446df956fc",
+     "createdAt": 1768339322388,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "c288bb43-3c63-4557-bd96-600ef0d1b7a6",
+     "text": "Software Engineer - Defense Applications",
+     "hostedUrl": "https://jobs.lever.co/palantir/c288bb43-3c63-4557-bd96-600ef0d1b7a6",
+     "createdAt": 1781216017398,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "f7dbfdf1-0bb1-4c11-ac15-6a139cee3410",
+     "text": "Software Engineer - Defense Applications",
+     "hostedUrl": "https://jobs.lever.co/palantir/f7dbfdf1-0bb1-4c11-ac15-6a139cee3410",
+     "createdAt": 1769469719341,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "3c84af24-b7aa-483e-b2c3-e1d83494fe15",
+     "text": "Software Engineer - Developer Productivity",
+     "hostedUrl": "https://jobs.lever.co/palantir/3c84af24-b7aa-483e-b2c3-e1d83494fe15",
+     "createdAt": 1667951904865,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "397fb983-47b7-4a53-a7df-f080f43f7720",
+     "text": "Software Engineer - Edge",
+     "hostedUrl": "https://jobs.lever.co/palantir/397fb983-47b7-4a53-a7df-f080f43f7720",
+     "createdAt": 1762289475959,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "67110929-adea-41c3-851a-8882e222d9e4",
+     "text": "Software Engineer - Edge AI Systems",
+     "hostedUrl": "https://jobs.lever.co/palantir/67110929-adea-41c3-851a-8882e222d9e4",
+     "createdAt": 1784758340264,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "cd2423c6-da68-430c-8be5-0ae7eea36497",
+     "text": "Software Engineer - Environment Platform",
+     "hostedUrl": "https://jobs.lever.co/palantir/cd2423c6-da68-430c-8be5-0ae7eea36497",
+     "createdAt": 1725544600614,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "d5d83a8f-cb96-41cc-9612-c7224fbb2fbc",
+     "text": "Software Engineer - Environment Platform",
+     "hostedUrl": "https://jobs.lever.co/palantir/d5d83a8f-cb96-41cc-9612-c7224fbb2fbc",
+     "createdAt": 1725544518430,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "71ed917e-850a-484b-9454-fa66bdf24540",
+     "text": "Software Engineer - Frontend Developer Productivity",
+     "hostedUrl": "https://jobs.lever.co/palantir/71ed917e-850a-484b-9454-fa66bdf24540",
+     "createdAt": 1708715985252,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "8aec0fba-0ac9-48a5-8f54-f2d8465d6698",
+     "text": "Software Engineer - Mission Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/8aec0fba-0ac9-48a5-8f54-f2d8465d6698",
+     "createdAt": 1754688774101,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "c0b60d64-1244-4270-9d55-14115c97c24b",
+     "text": "Software Engineer - Mission Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/c0b60d64-1244-4270-9d55-14115c97c24b",
+     "createdAt": 1743118536410,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "e168a922-a2f0-45d0-912c-678d66e15118",
+     "text": "Software Engineer - Mission Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/e168a922-a2f0-45d0-912c-678d66e15118",
+     "createdAt": 1743118509685,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "4056c8f6-0e6a-43f7-b387-4a97bd3dbb19",
+     "text": "Software Engineer – Query Engines",
+     "hostedUrl": "https://jobs.lever.co/palantir/4056c8f6-0e6a-43f7-b387-4a97bd3dbb19",
+     "createdAt": 1790075194937,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "a576c5ef-2a51-4522-9c98-bca5ac2abbb3",
+     "text": "Software Engineer – Query Engines",
+     "hostedUrl": "https://jobs.lever.co/palantir/a576c5ef-2a51-4522-9c98-bca5ac2abbb3",
+     "createdAt": 1790332087251,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "3531977a-9b2f-40a0-a486-4eeb38e75fc1",
+     "text": "Software Engineer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1",
+     "createdAt": 1768404524400,
+     "categories": {
+      "location": "Singapore, Singapore",
+      "allLocations": [
+       "Singapore, Singapore"
+      ]
+     }
+    },
+    {
+     "id": "373eb939-6f57-4836-8479-be79a5e07249",
+     "text": "Software Engineer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249",
+     "createdAt": 1724906088941,
+     "categories": {
+      "location": "Denver, CO",
+      "allLocations": [
+       "Denver, CO"
+      ]
+     }
+    },
+    {
+     "id": "76a60923-bb49-40f5-b061-7c7eb1299602",
+     "text": "Software Engineer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/76a60923-bb49-40f5-b061-7c7eb1299602",
+     "createdAt": 1625177031312,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "7d69cf8a-06fd-4f05-bd84-27149db29c4d",
+     "text": "Software Engineer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d",
+     "createdAt": 1656623940945,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "bdcfb29f-4f27-42de-933f-7f83a359b9f0",
+     "text": "Software Engineer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0",
+     "createdAt": 1625176840124,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
+     "text": "Software Engineer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
+     "createdAt": 1625176335503,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "130ee501-bd22-4d44-b651-39581ef97743",
+     "text": "Software Engineer, Internship - Connectivity Platform and Product",
+     "hostedUrl": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743",
+     "createdAt": 1793824890986,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "eb496d6a-a960-43d3-a09b-e3843052f54e",
+     "text": "Software Engineer, Internship - Connectivity Platform and Product",
+     "hostedUrl": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e",
+     "createdAt": 1794328840747,
+     "categories": {
+      "location": "Denver, CO",
+      "allLocations": [
+       "Denver, CO"
+      ]
+     }
+    },
+    {
+     "id": "45e4617d-d658-4b30-8dc9-378ca84a027a",
+     "text": "Software Engineer, Internship - Data Connectors",
+     "hostedUrl": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
+     "createdAt": 1793824715114,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
+     "text": "Software Engineer, Internship - Defense Tech",
+     "hostedUrl": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
+     "createdAt": 1722900428111,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
+     "text": "Software Engineer, Internship - Defense Tech",
+     "hostedUrl": "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
+     "createdAt": 1722900402003,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
+     "text": "Software Engineer, Internship - Defense Tech",
+     "hostedUrl": "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7",
+     "createdAt": 1722900376668,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "b229baac-494b-4a0d-9a13-2e38806e06f3",
+     "text": "Software Engineer, Internship - Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3",
+     "createdAt": 1750950062839,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "f221738b-e97c-4ce3-a12a-17ada2b855e4",
+     "text": "Software Engineer, Internship - Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4",
+     "createdAt": 1755596923334,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "fd3603a9-7016-45c6-9c8d-04c9279ab85e",
+     "text": "Software Engineer, Internship - Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/fd3603a9-7016-45c6-9c8d-04c9279ab85e",
+     "createdAt": 1750950908299,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "09846827-b931-4a9f-bd64-c3bb8860187b",
+     "text": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
+     "hostedUrl": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b",
+     "createdAt": 1475793251878,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "373367a9-3160-49d8-b7af-2efec062fad1",
+     "text": "Software Engineer, Internship - Production Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
+     "createdAt": 1750968313023,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "37964982-9b4c-471e-a1d8-fb8f45d7f116",
+     "text": "Software Engineer, Internship - Production Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116",
+     "createdAt": 1750968274819,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
+     "text": "Software Engineer, Internship - Production Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
+     "createdAt": 1755596487314,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "3e59369e-1392-42f2-8d03-86648e87e963",
+     "text": "Software Engineer, Internship - Query Engines",
+     "hostedUrl": "https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963",
+     "createdAt": 1792453813100,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "da774f81-c98c-4dcf-9b9c-949fd7d90a13",
+     "text": "Software Engineer, Internship - Query Engines",
+     "hostedUrl": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
+     "createdAt": 1792453658809,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "40840cef-bbd7-4557-bb21-cbdcf4be616e",
+     "text": "Software Engineer, Internship - Sovereign AI Systems",
+     "hostedUrl": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e",
+     "createdAt": 1793903644843,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
+     "text": "Software Engineer, Internship - Sovereign AI Systems",
+     "hostedUrl": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
+     "createdAt": 1793903375363,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "2458ba08-de79-4e8f-b553-060f9568727e",
+     "text": "Software Engineer, New Grad",
+     "hostedUrl": "https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e",
+     "createdAt": 1727211444233,
+     "categories": {
+      "location": "Singapore, Singapore",
+      "allLocations": [
+       "Singapore, Singapore"
+      ]
+     }
+    },
+    {
+     "id": "94984771-0704-446c-88c6-91ce748f6d92",
+     "text": "Software Engineer, New Grad",
+     "hostedUrl": "https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92",
+     "createdAt": 1625171097701,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "c34b424e-caf2-455a-b104-ae1096ccca29",
+     "text": "Software Engineer, New Grad",
+     "hostedUrl": "https://jobs.lever.co/palantir/c34b424e-caf2-455a-b104-ae1096ccca29",
+     "createdAt": 1603823560993,
+     "categories": {
+      "location": "Denver, CO",
+      "allLocations": [
+       "Denver, CO"
+      ]
+     }
+    },
+    {
+     "id": "d372c805-d0cd-4a10-9522-fbecc78d6f3e",
+     "text": "Software Engineer, New Grad",
+     "hostedUrl": "https://jobs.lever.co/palantir/d372c805-d0cd-4a10-9522-fbecc78d6f3e",
+     "createdAt": 1625171414997,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+     "text": "Software Engineer, New Grad - Defense",
+     "hostedUrl": "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+     "createdAt": 1750296862911,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "18d901fc-93bb-4d18-9f04-c72031e20d79",
+     "text": "Software Engineer, New Grad - Defense",
+     "hostedUrl": "https://jobs.lever.co/palantir/18d901fc-93bb-4d18-9f04-c72031e20d79",
+     "createdAt": 1750297066017,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "f362d7aa-360d-4059-ab38-f482742693b3",
+     "text": "Software Engineer, New Grad - Defense",
+     "hostedUrl": "https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3",
+     "createdAt": 1750296980878,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "4abf26b4-795c-420a-bf22-1ab98db268b4",
+     "text": "Software Engineer, New Grad - Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4",
+     "createdAt": 1750899669277,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "7d75bed5-45d8-4876-840a-2d92ea79c98d",
+     "text": "Software Engineer, New Grad - Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d",
+     "createdAt": 1755596738032,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "9265acce-12cd-4179-8c50-55d15963532b",
+     "text": "Software Engineer, New Grad - Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/9265acce-12cd-4179-8c50-55d15963532b",
+     "createdAt": 1750900434912,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "95e0d2b0-437a-4096-a5c6-0f247f426c90",
+     "text": "Software Engineer, New Grad - Privacy & Civil Liberties Engineering",
+     "hostedUrl": "https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90",
+     "createdAt": 1782414058129,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "15844944-fb69-4b57-9531-e988650b20c6",
+     "text": "Software Engineer, New Grad - Production Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/15844944-fb69-4b57-9531-e988650b20c6",
+     "createdAt": 1755596238891,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "4d5a144e-87ea-45e2-a68c-3fad590629af",
+     "text": "Software Engineer, New Grad - Production Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af",
+     "createdAt": 1750967689498,
+     "categories": {
+      "location": "Seattle, WA",
+      "allLocations": [
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+     "text": "Software Engineer, New Grad - Production Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/palantir/e1a6c138-98bf-45e2-97f7-2c70371cc38a",
+     "createdAt": 1750967619925,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "0f7d1e01-1f74-4786-944d-910208d390fa",
+     "text": "Software Engineer, New Grad - Query Engines",
+     "hostedUrl": "https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa",
+     "createdAt": 1792453774147,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "90329118-d9b7-4b96-acdf-13377e3196ac",
+     "text": "Software Engineer, New Grad - Query Engines",
+     "hostedUrl": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac",
+     "createdAt": 1792453522249,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "26c63e91-64bb-4a9d-8b24-f51754bffb83",
+     "text": "Supply Chain Security Analyst",
+     "hostedUrl": "https://jobs.lever.co/palantir/26c63e91-64bb-4a9d-8b24-f51754bffb83",
+     "createdAt": 1634717143736,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "7600fb76-e25e-418c-bf83-d2b1444f2dc6",
+     "text": "Supply Chain Security Analyst",
+     "hostedUrl": "https://jobs.lever.co/palantir/7600fb76-e25e-418c-bf83-d2b1444f2dc6",
+     "createdAt": 1634717123911,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "6f1680dc-3b2e-4ce5-aeb3-dacc159a874a",
+     "text": "Support Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/6f1680dc-3b2e-4ce5-aeb3-dacc159a874a",
+     "createdAt": 1796747797545,
+     "categories": {
+      "location": "Miami, FL",
+      "allLocations": [
+       "Miami, FL"
+      ]
+     }
+    },
+    {
+     "id": "838bce97-415d-4cdc-95ea-904005feb131",
+     "text": "Support Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/838bce97-415d-4cdc-95ea-904005feb131",
+     "createdAt": 1779215152699,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "b02b34a8-5453-441e-8236-d47c2799a634",
+     "text": "Support Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/b02b34a8-5453-441e-8236-d47c2799a634",
+     "createdAt": 1796748315127,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "242321ea-cd7a-4240-bf23-2f995975ab5a",
+     "text": "Support Specialist",
+     "hostedUrl": "https://jobs.lever.co/palantir/242321ea-cd7a-4240-bf23-2f995975ab5a",
+     "createdAt": 1662502076306,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "4186c7e2-1fc4-4049-81fb-fa98efb9d1de",
+     "text": "Talent Coordinator",
+     "hostedUrl": "https://jobs.lever.co/palantir/4186c7e2-1fc4-4049-81fb-fa98efb9d1de",
+     "createdAt": 1734375327964,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "a114f925-b5cb-4076-bf68-c77310754aec",
+     "text": "Talent Coordinator",
+     "hostedUrl": "https://jobs.lever.co/palantir/a114f925-b5cb-4076-bf68-c77310754aec",
+     "createdAt": 1734486081949,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "133e2f49-685b-4234-b118-8d8e6851fb2e",
+     "text": "Talent Program and Events Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/133e2f49-685b-4234-b118-8d8e6851fb2e",
+     "createdAt": 1793742163774,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "ac42f0dd-c4df-44c9-895a-773f698a5c49",
+     "text": "Talent Program Manager",
+     "hostedUrl": "https://jobs.lever.co/palantir/ac42f0dd-c4df-44c9-895a-773f698a5c49",
+     "createdAt": 1738079673654,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "484658a9-d6da-4d5f-9ab3-7c9f6ae3cd71",
+     "text": "Talent Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/484658a9-d6da-4d5f-9ab3-7c9f6ae3cd71",
+     "createdAt": 1753214335570,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "ef824a5d-0932-4f96-9347-2e66cd5a7b83",
+     "text": "Talent Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/ef824a5d-0932-4f96-9347-2e66cd5a7b83",
+     "createdAt": 1730810210990,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "fef637bd-60f6-4603-b749-14e609c473a5",
+     "text": "Talent Strategist",
+     "hostedUrl": "https://jobs.lever.co/palantir/fef637bd-60f6-4603-b749-14e609c473a5",
+     "createdAt": 1730809936448,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "b5362bc1-8a07-44e2-9ddc-cb4236aa0f20",
+     "text": "Technical Program Manager - Security",
+     "hostedUrl": "https://jobs.lever.co/palantir/b5362bc1-8a07-44e2-9ddc-cb4236aa0f20",
+     "createdAt": 1784559036292,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "b908b3e4-81f9-47b3-9088-ee8dd3932003",
+     "text": "Technical Program Manager - Security",
+     "hostedUrl": "https://jobs.lever.co/palantir/b908b3e4-81f9-47b3-9088-ee8dd3932003",
+     "createdAt": 1784559684870,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "7eb0dedb-37ee-4175-b29f-10a9e4340076",
+     "text": "Technical Program Manager (TPM)",
+     "hostedUrl": "https://jobs.lever.co/palantir/7eb0dedb-37ee-4175-b29f-10a9e4340076",
+     "createdAt": 1620422447869,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "bd16f7ad-3bee-48fd-9902-b3ee9698b608",
+     "text": "Technical Program Manager (TPM) - Defense",
+     "hostedUrl": "https://jobs.lever.co/palantir/bd16f7ad-3bee-48fd-9902-b3ee9698b608",
+     "createdAt": 1741593749813,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "95a76f41-97a4-4696-ade3-9c5a47a569c7",
+     "text": "Technical Writer",
+     "hostedUrl": "https://jobs.lever.co/palantir/95a76f41-97a4-4696-ade3-9c5a47a569c7",
+     "createdAt": 1628730481683,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "b11a97bd-ac86-4cf8-a008-ffe1772a190a",
+     "text": "Technical Writer",
+     "hostedUrl": "https://jobs.lever.co/palantir/b11a97bd-ac86-4cf8-a008-ffe1772a190a",
+     "createdAt": 1628730525962,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "c9426c38-9c6f-44bc-acad-bb2e6ed315f6",
+     "text": "Technical Writer",
+     "hostedUrl": "https://jobs.lever.co/palantir/c9426c38-9c6f-44bc-acad-bb2e6ed315f6",
+     "createdAt": 1628730569319,
+     "categories": {
+      "location": "London, United Kingdom",
+      "allLocations": [
+       "London, United Kingdom"
+      ]
+     }
+    },
+    {
+     "id": "4255e21c-d0f2-4f57-b5db-1f65830d6425",
+     "text": "Web Application Developer - Defense",
+     "hostedUrl": "https://jobs.lever.co/palantir/4255e21c-d0f2-4f57-b5db-1f65830d6425",
+     "createdAt": 1706642793232,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "6a82fd06-5754-46c2-8214-9ca4cd89fb9d",
+     "text": "Web Application Developer - Defense",
+     "hostedUrl": "https://jobs.lever.co/palantir/6a82fd06-5754-46c2-8214-9ca4cd89fb9d",
+     "createdAt": 1709663687259,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "96e4295f-3af7-48e5-a2c8-74622eaf5587",
+     "text": "Web Application Developer - Defense",
+     "hostedUrl": "https://jobs.lever.co/palantir/96e4295f-3af7-48e5-a2c8-74622eaf5587",
+     "createdAt": 1709663782144,
+     "categories": {
+      "location": "Palo Alto, CA",
+      "allLocations": [
+       "Palo Alto, CA"
+      ]
+     }
+    },
+    {
+     "id": "a3eaa0ef-3378-495f-8308-edbd9a93d26c",
+     "text": "Web Design Engineer",
+     "hostedUrl": "https://jobs.lever.co/palantir/a3eaa0ef-3378-495f-8308-edbd9a93d26c",
+     "createdAt": 1782247530367,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "808cd495-76c2-4c64-b4e1-53d3681a6dfd",
+     "text": "Workplace Operations Lead",
+     "hostedUrl": "https://jobs.lever.co/palantir/808cd495-76c2-4c64-b4e1-53d3681a6dfd",
+     "createdAt": 1796832802364,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
+     "text": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
+     "createdAt": 1782328394474,
+     "categories": {
+      "location": "Chicago, IL",
+      "allLocations": [
+       "Chicago, IL"
+      ]
+     }
+    },
+    {
+     "id": "e6789b17-62fb-4226-a079-f8c17ff19e2d",
+     "text": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+     "hostedUrl": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d",
+     "createdAt": 1774033367514,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "5c4c65c5-77da-4d36-856c-4ade87631019",
+     "text": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
+     "hostedUrl": "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019",
+     "createdAt": 1776979025046,
+     "categories": {
+      "location": "Washington, D.C.",
+      "allLocations": [
+       "Washington, D.C."
+      ]
+     }
+    },
+    {
+     "id": "5c7bb70c-83ea-43e7-8055-0c8f319f4333",
+     "text": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
+     "hostedUrl": "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333",
+     "createdAt": 1774033522216,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    },
+    {
+     "id": "655f9937-a4ce-4e7d-80e2-a6659af07329",
+     "text": "Year at Palantir - Software Engineer, Internship",
+     "hostedUrl": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329",
+     "createdAt": 1774033655933,
+     "categories": {
+      "location": "New York, NY",
+      "allLocations": [
+       "New York, NY"
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

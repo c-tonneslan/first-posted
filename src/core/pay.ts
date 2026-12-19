@@ -114,7 +114,9 @@ const NOT_PAY_AFTER = /^\s*(?:\+|plus)?\s*(?:million|billion|mm\b|bn\b|m\b|b\b|i
 const AMOUNT = String.raw`(\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?|\d+(?:\.\d{1,2})?)\s?([kK])?`;
 const SEP = String.raw`\s*(?:-|–|—|to|and)\s*`;
 /** "$150,000 - $200,000", "$150K–$200K", "$150,000 to 200,000", "USD $45 - $55". */
-const RANGE_RE = new RegExp(String.raw`(?:(USD|CAD|AUD|US)\s?)?\$\s?${AMOUNT}${SEP}(?:(?:USD|CAD|AUD|US)\s?)?\$?\s?${AMOUNT}`, 'g');
+/** "$28/hour to $47/hour": a unit after the first amount too. */
+const FIRST_UNIT = String.raw`(?:\s?(\/\s?(?:hour|hr|year|yr|month|mo)\b))?`;
+const RANGE_RE = new RegExp(String.raw`(?:(USD|CAD|AUD|US)\s?)?\$\s?${AMOUNT}${FIRST_UNIT}${SEP}(?:(?:USD|CAD|AUD|US)\s?)?\$?\s?${AMOUNT}`, 'g');
 
 const HOURLY = /^[\s,.]*(?:usd|cad|aud)?\s*(?:\/\s?(?:hr|hour)\b|per\s+hour|an\s+hour|hourly|p\/h)/i;
 const YEARLY = /^[\s,.]*(?:usd|cad|aud)?\s*(?:\/\s?(?:yr|year|annum)\b|per\s+(?:year|annum)|a\s+year|annually|annual)/i;
@@ -144,7 +146,7 @@ function toNumber(digits: string, k: string | undefined): number {
 export function extractPayFromText(text: string): PayInfo | null {
   const found: PayRange[] = [];
   for (const m of text.matchAll(RANGE_RE)) {
-    const [whole, cur1, a, ak, b, bk] = m;
+    const [whole, cur1, a, ak, firstUnit, b, bk] = m;
     const start = m.index;
     const end = start + whole.length;
     const after = text.slice(end, end + 60);
@@ -158,10 +160,11 @@ export function extractPayFromText(text: string): PayInfo | null {
     const max = toNumber(b!, bk);
     if (!(min > 0 && max >= min && max <= min * 4)) continue;
 
+    const unitText = firstUnit ? `${firstUnit} ` : after;
     let interval: PayInterval;
-    if (HOURLY.test(after)) interval = 'hour';
-    else if (MONTHLY.test(after)) interval = 'month';
-    else if (YEARLY.test(after)) interval = 'year';
+    if (HOURLY.test(unitText) || (firstUnit && HOURLY.test(after))) interval = 'hour';
+    else if (MONTHLY.test(unitText)) interval = 'month';
+    else if (YEARLY.test(unitText)) interval = 'year';
     else interval = min >= 15_000 ? 'year' : 'unknown';
 
     if (interval === 'year' && (min < 15_000 || max > 2_000_000)) continue;
@@ -190,8 +193,7 @@ function dedupe(ranges: PayRange[]): PayRange[] {
 
 const INTERVAL_SUFFIX: Record<PayInterval, string> = { year: '/ year', month: '/ month', week: '/ week', hour: '/ hour', unknown: '' };
 
-function money(n: number, currency: string): string {
-  const digits = n % 1 === 0 ? 0 : 2;
+function money(n: number, currency: string, digits: number): string {
   const num = n.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
   switch (currency) {
     case 'USD':
@@ -213,8 +215,11 @@ function money(n: number, currency: string): string {
 
 /** "$222,800 – $290,000 USD / year", "$47 / hour". */
 export function formatPayRange(r: PayRange): string {
-  const amount = r.min === r.max ? money(r.min, r.currency) : `${money(r.min, r.currency)} – ${money(r.max, r.currency)}`;
-  const code = r.currency === 'USD' || r.currency === 'CAD' || r.currency === 'AUD' ? ` ${r.currency}` : '';
+  // Cents on one end mean cents on both: "$53.00 – $62.50".
+  const digits = r.min % 1 === 0 && r.max % 1 === 0 ? 0 : 2;
+  const amount = r.min === r.max ? money(r.min, r.currency, digits) : `${money(r.min, r.currency, digits)} – ${money(r.max, r.currency, digits)}`;
+  // "$" alone is ambiguous, so USD is spelled out; CA$, A$, £ and € already say which currency.
+  const code = r.currency === 'USD' ? ' USD' : '';
   const suffix = INTERVAL_SUFFIX[r.interval];
   return `${amount}${code}${suffix ? ` ${suffix}` : ''}`;
 }

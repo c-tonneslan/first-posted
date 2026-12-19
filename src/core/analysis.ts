@@ -9,9 +9,18 @@ export const FRESH_MAX_DAYS = 30; // age < 30: Fresh
 export const LONG_OPEN_DAYS = 90; // age >= 90: Long-open; in between: Open a while
 /** An update at least this long after first posting is called out (Greenhouse only). */
 export const REFRESH_MIN_DAYS = 30;
-/** An update shared, within an hour, by at least this share of the board is a board-wide edit. */
+/**
+ * An update is a batch edit when at least this many postings on the board
+ * (including this one) were updated within an hour of it: 10% of the board,
+ * but never fewer than 3 or more than 10.
+ */
 export const BULK_SHARE = 0.1;
 export const BULK_MIN_COUNT = 3;
+export const BULK_MAX_COUNT = 10;
+
+export function bulkThreshold(boardSize: number): number {
+  return Math.min(BULK_MAX_COUNT, Math.max(BULK_MIN_COUNT, Math.ceil(BULK_SHARE * boardSize)));
+}
 
 export function ageInDays(iso: string | null, now: number): number | null {
   if (!iso) return null;
@@ -23,9 +32,9 @@ export function ageInDays(iso: string | null, now: number): number | null {
 /**
  * Other postings on the same board that look like the same job:
  *
- * - `same-opening`: Greenhouse postings with the same `internal_job_id` (one
- *   job opening posted several times, usually per location).
  * - `same-title`: the same `titleKey` (see titles.ts).
+ * - `same-opening`: a different title, but the same Greenhouse
+ *   `internal_job_id`: one job in Greenhouse published as several postings.
  * - `other-level`: the same role at another seniority (`roleKey` matches,
  *   `titleKey` doesn't).
  *
@@ -37,13 +46,14 @@ export function findDuplicates(target: Posting, board: Posting[]): DuplicatePost
   const out: DuplicatePosting[] = [];
   for (const p of board) {
     if (p.id === target.id) continue;
+    const sameOpening = target.internalJobId !== undefined && p.internalJobId === target.internalJobId;
     let reason: DuplicatePosting['reason'] | null = null;
-    if (target.internalJobId !== undefined && p.internalJobId === target.internalJobId) reason = 'same-opening';
-    else if (titleKey(p.title, p.location) === tKey) reason = 'same-title';
+    if (titleKey(p.title, p.location) === tKey) reason = 'same-title';
+    else if (sameOpening) reason = 'same-opening';
     else if (roleKey(p.title, p.location) === rKey) reason = 'other-level';
-    if (reason) out.push({ id: p.id, title: p.title, url: p.url, location: p.location, postedAt: p.postedAt, reason });
+    if (reason) out.push({ id: p.id, title: p.title, url: p.url, location: p.location, postedAt: p.postedAt, reason, sameOpening });
   }
-  const order = { 'same-opening': 0, 'same-title': 1, 'other-level': 2 } as const;
+  const order = { 'same-title': 0, 'same-opening': 1, 'other-level': 2 } as const;
   return out.sort((a, b) => order[a.reason] - order[b.reason] || (Date.parse(a.postedAt ?? '') || Infinity) - (Date.parse(b.postedAt ?? '') || Infinity));
 }
 
@@ -61,9 +71,9 @@ export function companyStats(board: Posting[], now: number): CompanyStats {
 /**
  * Greenhouse's `updated_at` changes whenever anything about a posting is
  * saved, including board-wide edits that touch every job at once (on the
- * recorded Anthropic board, 568 of 727 postings share one timestamp). So an
- * update only counts as `refreshed` when it is at least REFRESH_MIN_DAYS after
- * first posting and was not shared by a large part of the board.
+ * recorded Anthropic board, 570 of 727 postings were updated within the same
+ * hour). So an update only counts as `refreshed` when it is at least
+ * REFRESH_MIN_DAYS after first posting and was not part of a batch edit.
  */
 export function updateInfo(target: Posting, board: Posting[]): UpdateInfo | null {
   if (!target.updatedAt || !target.postedAt) return null;
@@ -72,8 +82,7 @@ export function updateInfo(target: Posting, board: Posting[]): UpdateInfo | null
   if (!Number.isFinite(updated) || !Number.isFinite(posted)) return null;
   const others = board.filter((p) => p.id !== target.id && p.updatedAt && Math.abs(Date.parse(p.updatedAt) - updated) <= HOUR_MS).length;
   const sameHourCount = others + 1;
-  const boardSize = Math.max(board.length, 1);
-  const bulk = others >= BULK_MIN_COUNT - 1 && sameHourCount >= BULK_SHARE * boardSize;
+  const bulk = sameHourCount >= bulkThreshold(board.length);
   const daysAfterPosted = Math.max(0, Math.floor((updated - posted) / DAY_MS));
   return { updatedAt: target.updatedAt, daysAfterPosted, sameHourCount, bulk, refreshed: !bulk && daysAfterPosted >= REFRESH_MIN_DAYS };
 }
@@ -89,9 +98,12 @@ export function verdictFor(ats: Ats, ageDays: number | null, duplicates: Duplica
     return { kind: 'unknown', label: 'Age unknown', summary: 'The API returned no posting date for this job.' };
   }
   const sentences = [`${postedPhrase(ats, ageDays)}.`];
-  const sameTitle = duplicates.filter((d) => d.reason !== 'other-level').length;
+  const sameTitle = duplicates.filter((d) => d.reason === 'same-title').length;
+  const sameOpening = duplicates.filter((d) => d.reason === 'same-opening').length;
   if (sameTitle === 1) sentences.push('1 other open posting has the same title.');
   else if (sameTitle > 1) sentences.push(`${sameTitle.toLocaleString('en-US')} other open postings have the same title.`);
+  if (sameOpening === 1) sentences.push('1 posting under another title is the same Greenhouse job.');
+  else if (sameOpening > 1) sentences.push(`${sameOpening} postings under other titles are the same Greenhouse job.`);
   if (update?.refreshed) sentences.push(`Updated ${update.daysAfterPosted.toLocaleString('en-US')} days after it was first posted.`);
   const summary = sentences.join(' ');
 

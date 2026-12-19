@@ -46,7 +46,8 @@ async function orNotListed<T>(ref: JobRef, p: Promise<T>): Promise<T> {
 }
 
 function stripDetail(d: PostingDetail): IndexedPosting {
-  const { descriptionText: _text, ...rest } = d;
+  const rest: IndexedPosting & { descriptionText?: string } = { ...d };
+  delete rest.descriptionText;
   return rest;
 }
 

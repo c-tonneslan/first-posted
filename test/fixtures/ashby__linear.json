@@ -1,0 +1,391 @@
+{
+ "recordedAt": "2026-12-19T22:01:48.003Z",
+ "ats": "ashby",
+ "board": "linear",
+ "targets": [
+  {
+   "id": "d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+   "why": "oldest"
+  },
+  {
+   "id": "b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
+   "why": "structured-pay"
+  },
+  {
+   "id": "a8041e0e-350e-47d0-9190-454089216fb8",
+   "why": "newest"
+  }
+ ],
+ "responses": {
+  "https://api.ashbyhq.com/posting-api/job-board/linear?includeCompensation=true": {
+   "status": 200,
+   "body": {
+    "jobs": [
+     {
+      "id": "d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+      "title": "Senior / Staff Fullstack Engineer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+      "publishedAt": "2021-04-27T20:13:45.158+00:00",
+      "location": "Europe",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "shouldDisplayCompensationOnJobPostings": false,
+      "compensation": {
+       "compensationTierSummary": null,
+       "scrapeableCompensationSalarySummary": null,
+       "compensationTiers": [],
+       "summaryComponents": []
+      },
+      "descriptionPlain": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requires.\n\nFounded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North America, Europe, and Australia, and we’re continuing to grow internationally. What unites us is relentless focus, fast execution, and a deep care for software craftsmanship.\n\nAs a small team, we’re all generalists and constantly picking up new challenges. When it comes to code, we’re looking to work with experienced people who can pick a problem and solve it.  We use TypeScript and build scalable systems so we can continuously make progress on a solid foundation. We don’t expect you to have a background in everything we use, but we do expect strong JavaScript fundamentals and a background working with React and TypeScript.\n\nLocation & work mode\n\nLinear is a remote-first company, with optional co-working offices in San Francisco, New York, and London. This role is open to candidates based in North America and Europe. You can work from most timezones within these regions. We value deep focus and async collaboration, with intentional moments to connect in person through team off-sites, optional co-working, and occasional travel.\n\nWhat you'll do\n\n - Build new user-facing features with everything from database models to GraphQL resolvers and UI components\n\n - Optimize our data synchronization stack by applying better serialization protocols\n\n - Add real-time collaborative editing to our content editor\n\n - Improve performance by profiling and tweaking virtualized list rendering\n\n - Add analytics, monitoring, and alerts to our service so that we can better respond to operational incidents\n\n - Open-source any non-trivial innovations that come out of our work on the product\n\n - Redefine best-in-class software development processes so that we can build a purpose-built product.\n\nWhat we're looking for\n\n - 5+ years of experience building customer-facing products at a high-quality software company\n\n - Strong React and TypeScript fundamentals, with experience across the full stack (Browser technologies, Node, GraphQL, PostgreSQL)\n\n - Track record of driving complex, end-to-end features (not just incremental improvements and refactors) with visible impact on the product\n\n - Product sensibility: you care about UX, speed, and polish, and you push back when something doesn't feel right\n\n - Comfortable working without heavy PM overhead; you can help to shape the problem, not just implement a solution\n\n - High ownership mentality: self-directed, full-lifecycle builder who takes a feature from idea to shipped\n\n - Thrives in a remote, async-first environment with a lean, high-output team\n\n - Experience at a startup or a company with a genuinely high engineering bar\n\nOur tech\n\nThis stack reflects the systems we build and operate. You’re not expected to have experience with everything listed, but you should be excited to work close to product, performance, and real-world scale.\n\n - Agentic workload system utilizing temporal, operating at production scale\n\n - Proprietary websocket data sync framework built for speed and offline support\n\n - React, MobX, styled-components on the frontend\n\n - Extensive, widely used, GraphQL API and SDK\n\n - Node, Postgres, Temporal, and Redis in the backend\n\n - Hosted on Google Cloud with k8s\n\n - GitHub, Slack, Notion\n\nWhat we offer\n\nWe're a small, focused team that cares deeply about the quality of our work and the people we do it with. Here's what you can expect:\n\n - Competitive salary and equity\n\n - Employee-friendly equity terms including early exercise in the US and extended exercise windows\n\n - Daily meal and coffee stipend on every workday\n\n - Paid co-working space or desk\n\n - Health coverage (based on country requirements)\n\n - Flexible paid time off, plus local statutory holidays\n\n - 16 weeks of paid parental leave\n\n - Four weeks of paid Recharge Leave after four years, & every two years thereafter\n\n - Regular team events and off-sites\n\n - Remote-first with no required commute\n\nLearn how we think and work\n\n - Read Me https://linear.app/readme  a story about our mission\n\n - Our hiring process: How we hire at Linear https://linear.app/now/how-we-hire-at-linear\n\n - How we work: Designing remote work at Linear https://linear.app/now/designing-remote-work-at-linear\n\n - Why and how we do work trials https://linear.app/blog/why-and-how-we-do-work-trials-at-linear  Linear blog post\n\n - How we use AI in design https://designerfund.substack.com/p/ai-design-linear feature of Linear's design team\n\n - Scaling our real-time sync engine https://linear.app/blog/scaling-the-linear-sync-engine  talk by our cofounder, Tuomas Artman, at Linear's 2023 offsite\n\n - Our recent tender offer: Sharing Linear’s growth with the people building it https://linear.app/now/sharing-growth-with-the-people-building-linear\n\nA note on recruitment fraud: all official Linear hiring communication comes from an @linear.app http://linear.app email address, and all open roles are listed at linear.app/careers http://linear.app/careers. We never ask candidates for payment or financial information. Suspicious messages can be reported to security@linear.app.\n\nLinear is an equal opportunity employer. We do not discriminate based on race, color, religion, gender identity or expression, sexual orientation, national origin, age, disability, veteran status, or any other protected characteristic under applicable law."
+     },
+     {
+      "id": "cd5ae036-0223-427a-b038-ba16ef9dcb32",
+      "title": "Senior / Staff Fullstack Engineer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/cd5ae036-0223-427a-b038-ba16ef9dcb32",
+      "publishedAt": "2021-08-18T20:48:26.891+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "069c4628-88d7-4e4d-b393-c996fc7f3076",
+      "title": "Senior / Staff Product Engineer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/069c4628-88d7-4e4d-b393-c996fc7f3076",
+      "publishedAt": "2022-01-22T08:49:37.626+00:00",
+      "location": "Europe",
+      "isListed": true
+     },
+     {
+      "id": "12f8f208-0b9c-4569-bb3d-41c8a197029e",
+      "title": "Senior / Staff Product Engineer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/12f8f208-0b9c-4569-bb3d-41c8a197029e",
+      "publishedAt": "2026-03-04T02:08:44.483+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "0c7c2e26-0a98-42cf-a47c-9a3999fb513b",
+      "title": "Product Engineer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b",
+      "publishedAt": "2026-06-09T18:45:53.014+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
+      "title": "Product Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
+      "publishedAt": "2026-01-21T22:22:21.799+00:00",
+      "location": "North America",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "compensation": {
+       "compensationTierSummary": "$204K – $252K • Offers Equity",
+       "scrapeableCompensationSalarySummary": "$204K - $252K",
+       "compensationTiers": [
+        {
+         "id": "8d5fcc5b-bc0e-42f1-bfba-f844c44aff8f",
+         "tierSummary": "$204K – $252K • Offers Equity",
+         "title": "US Remote",
+         "additionalInformation": null,
+         "components": [
+          {
+           "id": "830ec085-2118-448d-9e8f-549656b8e5d9",
+           "summary": "$204K – $252K",
+           "compensationType": "Salary",
+           "interval": "1 YEAR",
+           "currencyCode": "USD",
+           "minValue": 204000,
+           "maxValue": 252000
+          },
+          {
+           "id": "fdb873a8-3744-4c85-8566-68316c54afcb",
+           "summary": "Offers Equity",
+           "compensationType": "EquityCashValue",
+           "interval": "1 YEAR",
+           "currencyCode": "USD",
+           "minValue": null,
+           "maxValue": null
+          }
+         ]
+        }
+       ],
+       "summaryComponents": [
+        {
+         "compensationType": "Salary",
+         "interval": "1 YEAR",
+         "currencyCode": "USD",
+         "minValue": 204000,
+         "maxValue": 252000
+        },
+        {
+         "compensationType": "EquityCashValue",
+         "interval": "1 YEAR",
+         "currencyCode": "USD",
+         "minValue": null,
+         "maxValue": null
+        }
+       ]
+      },
+      "descriptionPlain": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requires.\n\nFounded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North America, Europe, and Australia, and we’re continuing to grow internationally. What unites us is relentless focus, fast execution, and a deep care for software craftsmanship.\n\nWe're looking for a senior to staff level Product Manager to join the team.\n\nIn this role, you'll be responsible for leading the development of products end-to-end, from conception through development and rollout. If you're excited to have a lot of ownership while remaining in the details day to day, this might be a great fit for you.\n\nLinear is a product-led company that focuses on both building and selling. It's up to you to bring together the building and selling sides of the company in order to create something that our customers will love.\n\nLocation & work mode\n\nLinear is a remote-first company, with optional co-working offices in San Francisco, New York, and London. This role is open to candidates based in North America or Europe time zones. You can work from anywhere within those regions. We value deep focus and async collaboration, with intentional moments to connect in person through team off-sites, optional co-working, and occasional travel.\n\nWhat you'll do\n\n - Perform up-front discovery through user interviews, competitive research, data analysis, etc. and present findings to the team with conviction and rigor\n\n - Help engineers and designers deeply understand user needs, empowering them to make great product decisions\n\n - Craft messaging around upcoming features that resonates with users\n\n - Enable sales and marketing teams to effectively communicate with and win with customers\n\nWhat we’re looking for\n\n - 6+ years experience in the software industry\n\n - Previous experience in engineering and/or design roles\n\n - Exceptional product and operational judgement\n\n - World-class design & product taste\n\n - Shameless curiosity, a propensity to question things deeply\n\n - Extreme speed and clarity\n\nWhat we offer\n\nWe're a small, focused team that cares deeply about the quality of our work and the people we do it with. Here's what you can expect:\n\n - Competitive salary and equity\n\n - Employee-friendly equity terms including early exercise in the US and extended exercise windows\n\n - Daily meal and coffee stipend on every workday\n\n - Paid co-working space or desk\n\n - Health coverage (based on country requirements)\n\n - Flexible paid time off, plus local statutory holidays\n\n - 16 weeks of paid parental leave\n\n - Four weeks of paid Recharge Leave after four years, & every two years thereafter\n\n - Regular team events and off-sites\n\n - Remote-first with no required commute\n\nCompensation\n\nFor US-based candidates, the expected cash compensation range for this role is $204,000–$252,000. For sales roles, this range represents on-target earnings (OTE), including base salary and variable compensation; for all other roles, it represents base salary. Final compensation is determined based on job-related knowledge, skills, and experience. For sales roles, actual earnings vary based on sales performance. Equity is a meaningful part of all offers at Linear.\n\nLearn how we think and work\n\n - A story about our mission: Read Me https://linear.app/readme\n\n - Our hiring process: How we hire at Linear https://linear.app/now/how-we-hire-at-linear\n\n - How we work: Designing remote work at Linear https://linear.app/now/designing-remote-work-at-linear\n\n - How Linear uses Linear: How our Customer Experience team works in Linear https://linear.app/now/cx-in-linear\n\n - A video series: Conversations on Quality https://linear.app/quality\n\n - Building our teams: Why and how we do work trials at Linear https://linear.app/blog/why-and-how-we-do-work-trials-at-linear\n\n - Our recent tender offer: Sharing Linear’s growth with the people building it https://linear.app/now/sharing-growth-with-the-people-building-linear\n\nA note on recruitment fraud: all official Linear hiring communication comes from an @linear.app http://linear.app email address, and all open roles are listed at linear.app/careers http://linear.app/careers. We never ask candidates for payment or financial information. Suspicious messages can be reported to security@linear.app.\n\nLinear is an equal opportunity employer. We do not discriminate based on race, color, religion, gender identity or expression, sexual orientation, national origin, age, disability, veteran status, or any other protected characteristic under applicable law."
+     },
+     {
+      "id": "86abcce0-04b2-405c-9a8e-e0ca84813914",
+      "title": "Product Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/86abcce0-04b2-405c-9a8e-e0ca84813914",
+      "publishedAt": "2026-01-21T22:22:24.412+00:00",
+      "location": "Europe",
+      "isListed": true
+     },
+     {
+      "id": "d062065e-05bb-42ce-a430-ec205695cc2e",
+      "title": "Product Support Specialist, Pacific/Mountain Time",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/d062065e-05bb-42ce-a430-ec205695cc2e",
+      "publishedAt": "2026-05-28T20:46:41.811+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "b4a7764e-c680-4bdf-9956-dc78f2ca94d5",
+      "title": "Senior / Staff Product Engineer, Applied AI",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/b4a7764e-c680-4bdf-9956-dc78f2ca94d5",
+      "publishedAt": "2025-07-10T19:17:43.653+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "f16dd5e9-ed10-4b8e-b5d7-1b8b5e3f002f",
+      "title": "Creative Producer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/f16dd5e9-ed10-4b8e-b5d7-1b8b5e3f002f",
+      "publishedAt": "2026-10-21T23:20:54.426+00:00",
+      "location": "North America",
+      "secondaryLocations": [
+       {
+        "location": "Europe"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "a264869e-f058-487c-ab7f-9b77dffa427c",
+      "title": "Senior / Staff Product Designer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/a264869e-f058-487c-ab7f-9b77dffa427c",
+      "publishedAt": "2026-04-23T21:39:39.618+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "1d652292-04d9-405c-8101-578efd020e94",
+      "title": "Developer Relations",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/1d652292-04d9-405c-8101-578efd020e94",
+      "publishedAt": "2026-04-24T03:30:24.628+00:00",
+      "location": "North America",
+      "secondaryLocations": [
+       {
+        "location": "Europe"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "62a4524c-75da-499e-b150-7f68ce9f2da3",
+      "title": "Developer Relations",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/62a4524c-75da-499e-b150-7f68ce9f2da3",
+      "publishedAt": "2026-04-24T17:19:09.037+00:00",
+      "location": "Europe",
+      "isListed": true
+     },
+     {
+      "id": "c0abc97e-b4d7-4ad7-bd13-bc40f4023227",
+      "title": "Product Marketing Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/c0abc97e-b4d7-4ad7-bd13-bc40f4023227",
+      "publishedAt": "2026-06-30T20:17:43.790+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "b3346acf-44be-4565-b1c0-10d482d3ad4e",
+      "title": "Product Marketing Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/b3346acf-44be-4565-b1c0-10d482d3ad4e",
+      "publishedAt": "2026-07-01T19:02:18.122+00:00",
+      "location": "London",
+      "isListed": true
+     },
+     {
+      "id": "eac7f181-d658-4943-9430-51bae2bcd110",
+      "title": "Mobile Product Designer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/eac7f181-d658-4943-9430-51bae2bcd110",
+      "publishedAt": "2026-08-03T19:57:33.020+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "aa0673c5-9e06-42f8-a720-6c2e43930c5a",
+      "title": "Product Support Specialist, APAC",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/aa0673c5-9e06-42f8-a720-6c2e43930c5a",
+      "publishedAt": "2026-10-21T23:23:40.829+00:00",
+      "location": "Australia",
+      "secondaryLocations": [
+       {
+        "location": "Singapore"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "c97e034e-19a8-4ec7-89a5-c81987451da8",
+      "title": "Creative Producer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/c97e034e-19a8-4ec7-89a5-c81987451da8",
+      "publishedAt": "2026-10-21T23:21:02.828+00:00",
+      "location": "Europe",
+      "isListed": true
+     },
+     {
+      "id": "5b9997fd-7507-4437-8fd7-14178c99ab5d",
+      "title": "Production Designer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/5b9997fd-7507-4437-8fd7-14178c99ab5d",
+      "publishedAt": "2026-08-06T19:59:06.175+00:00",
+      "location": "Europe",
+      "isListed": true
+     },
+     {
+      "id": "b32de590-06ce-47d4-8994-66b936df908d",
+      "title": "Production Designer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/b32de590-06ce-47d4-8994-66b936df908d",
+      "publishedAt": "2026-08-06T19:59:03.067+00:00",
+      "location": "North America",
+      "secondaryLocations": [
+       {
+        "location": "Europe"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "1aa6f672-5917-49aa-b015-70ebff901923",
+      "title": "Deal Desk",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/1aa6f672-5917-49aa-b015-70ebff901923",
+      "publishedAt": "2026-12-08T20:58:03.172+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "d8890a6d-ce76-4c3d-aacc-34c1ed150d91",
+      "title": "Solutions Engineer, APAC",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/d8890a6d-ce76-4c3d-aacc-34c1ed150d91",
+      "publishedAt": "2026-10-21T00:50:15.661+00:00",
+      "location": "Singapore",
+      "secondaryLocations": [
+       {
+        "location": "Australia"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "41b3ed5c-f7a0-40b7-8a77-4952868c3d47",
+      "title": "Product Support Specialist, APAC",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/41b3ed5c-f7a0-40b7-8a77-4952868c3d47",
+      "publishedAt": "2026-10-21T23:27:33.281+00:00",
+      "location": "Singapore",
+      "secondaryLocations": [
+       {
+        "location": "Australia"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "cb8e77a6-4316-45c6-ac8d-7ade980cd65e",
+      "title": "Account Executive, Growth ",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/cb8e77a6-4316-45c6-ac8d-7ade980cd65e",
+      "publishedAt": "2026-10-06T00:26:55.003+00:00",
+      "location": "Singapore",
+      "isListed": true
+     },
+     {
+      "id": "6dd5500a-4bd4-4f57-ba09-7b07acefecf4",
+      "title": "Account Executive, Enterprise",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/6dd5500a-4bd4-4f57-ba09-7b07acefecf4",
+      "publishedAt": "2026-10-06T00:55:56.942+00:00",
+      "location": "Singapore",
+      "isListed": true
+     },
+     {
+      "id": "0dbd1790-2652-49fc-861f-7451ae4eb1cf",
+      "title": "Customer Success Manager, APAC",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/0dbd1790-2652-49fc-861f-7451ae4eb1cf",
+      "publishedAt": "2026-10-21T01:03:50.975+00:00",
+      "location": "Singapore",
+      "secondaryLocations": [
+       {
+        "location": "Australia"
+       }
+      ],
+      "isListed": true
+     },
+     {
+      "id": "4c4f5bf5-0628-4145-b211-eb533edab8d1",
+      "title": "Field Marketing Manager",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/4c4f5bf5-0628-4145-b211-eb533edab8d1",
+      "publishedAt": "2026-10-21T22:06:41.911+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "ba8a41d2-4198-481a-a7f4-e09c5364ff7f",
+      "title": "Senior / Staff Product Designer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/ba8a41d2-4198-481a-a7f4-e09c5364ff7f",
+      "publishedAt": "2026-12-05T00:49:36.634+00:00",
+      "location": "Europe",
+      "isListed": true
+     },
+     {
+      "id": "af8d37e8-624a-4f2c-af53-c599b97192a3",
+      "title": "Field Marketing Manager, Europe",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/af8d37e8-624a-4f2c-af53-c599b97192a3",
+      "publishedAt": "2026-11-10T18:14:08.778+00:00",
+      "location": "Europe",
+      "isListed": true
+     },
+     {
+      "id": "fd11f7df-e689-466b-ba02-4634075b3db8",
+      "title": "Sales Enablement",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/fd11f7df-e689-466b-ba02-4634075b3db8",
+      "publishedAt": "2026-12-01T21:46:26.841+00:00",
+      "location": "North America",
+      "isListed": true
+     },
+     {
+      "id": "a8041e0e-350e-47d0-9190-454089216fb8",
+      "title": "Solutions Engineer",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/a8041e0e-350e-47d0-9190-454089216fb8",
+      "publishedAt": "2026-12-15T22:12:25.737+00:00",
+      "location": "North America",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "shouldDisplayCompensationOnJobPostings": false,
+      "compensation": {
+       "compensationTierSummary": null,
+       "scrapeableCompensationSalarySummary": null,
+       "compensationTiers": [],
+       "summaryComponents": []
+      },
+      "descriptionPlain": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we’re shaping the tools this new era requires.\n\nFounded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North America, Europe, and Australia, and we’re continuing to grow internationally. What unites us is relentless focus, fast execution, and a deep care for software craftsmanship.\n\nIn this role, you will serve as the primary technical partner for our most strategic prospects and customers. You’ll play a dual role: driving complex technical engagements through end-to-end demos, migrations, and integrations, and accelerating ramp for new sales hires by codifying best practices. You will showcase our product’s value to prospects, uncover challenges and architect tailored solutions, drive successful sales evaluations, and champion customer needs internally.\n\nLocation & work mode\n\nLinear is a remote-first company, with optional co-working offices in San Francisco, New York, and London. This role is open to candidates based in North America. You can work from anywhere within this region. We value deep focus and async collaboration, with intentional moments to connect in person through team off-sites, optional co-working, and occasional travel.\n\nWhat you’ll do\n\n - Articulate Linear’s architecture, data model, and integration patterns to engineering and product teams; deliver tailored technical presentations and deep-dive demos for key stakeholders.\n\n - Design, plan, and execute large-scale migrations, custom configurations, and API integrations; troubleshoot proactively to ensure seamless onboarding.\n\n - Build and maintain realistic demo instances that mirror enterprise workflows, scale tests, and feature toggles—enabling sales reps to showcase Linear’s capabilities in context.\n\n - Collaborate with Sales Enablement to develop technical training materials, run “train-the-trainer” sessions for new hires, and curate a library of exemplar solution playbooks.\n\n - Act as the go-to technical resource for high-priority accounts; work alongside Customer Success to resolve post-sale technical issues and drive adoption.\n\nWhat we’re looking for\n\n - 2+ years in a Solutions Engineering, Pre-Sales, or similar role at a high-growth SaaS company, with experience supporting enterprise-scale deals.\n\n - Strong hands-on experience with OAuth2 and GraphQL, data migrations, and product integrations\n\n - Excellent communication skills—able to present complex technical concepts clearly to both engineers and executives\n\n - Experience with Github and git; Linear and/or Jira strongly preferred\n\n - Proven ability to build realistic, scalable demo environments and troubleshoot production issues\n\n - CS degree or engineering background strongly preferred\n\n - Collaborative mindset with experience partnering across Sales, Product, and Customer Success teams\n\n - Comfort with SQL and scripting (e.g., Python or JavaScript)\n\nWhat we offer\n\nWe're a small, focused team that cares deeply about the quality of our work and the people we do it with. Here's what you can expect:\n\n - Competitive salary and equity\n\n - Employee-friendly equity terms including early exercise in the US and extended exercise windows\n\n - Daily meal and coffee stipend on every workday\n\n - Paid co-working space or desk\n\n - Health coverage (based on country requirements)\n\n - Flexible paid time off, plus local statutory holidays\n\n - 16 weeks of paid parental leave\n\n - Four weeks of paid Recharge Leave after four years, & every two years thereafter\n\n - Regular team events and off-sites\n\n - Remote-first with no required commute\n\nLearn how we think and work\n\n - A story about our mission: Read Me https://linear.app/readme\n\n - Our hiring process: How we hire at Linear https://linear.app/now/how-we-hire-at-linear\n\n - A video series: Conversations on Quality https://linear.app/quality\n\n - How we work: Designing remote work at Linear https://linear.app/now/designing-remote-work-at-linear\n\n - Our recent tender offer: Sharing Linear’s growth with the people building it https://linear.app/now/sharing-growth-with-the-people-building-linear\n\n - Building our teams: Why and how we do work trials at Linear https://linear.app/blog/why-and-how-we-do-work-trials-at-linear\n\n - Our CEO and co-founder, Karri at 20VC: How to Grow Capital Efficiently in a World of BS Growth https://www.youtube.com/watch?v=4vqDYkuzbSM\n\n\n\nLinear is an equal opportunity employer. We do not discriminate based on race, color, religion, gender identity or expression, sexual orientation, national origin, age, disability, veteran status, or any other protected characteristic under applicable law.\n\nA note on recruitment fraud: all official Linear hiring communication comes from an @linear.app http://linear.app email address, and all open roles are listed at linear.app/careers http://linear.app/careers. We never ask candidates for payment or financial information. Suspicious messages can be reported to security@linear.app.\n\nA note on recruitment fraud: all official Linear hiring communication comes from an @linear.app http://linear.app email address, and all open roles are listed at linear.app/careers http://linear.app/careers. We never ask candidates for payment or financial information. Suspicious messages can be reported to security@linear.app.\n\nLinear is an equal opportunity employer. We do not discriminate based on race, color, religion, gender identity or expression, sexual orientation, national origin, age, disability, veteran status, or any other protected characteristic under applicable law."
+     },
+     {
+      "id": "1bae004d-d353-483d-8615-49b6ee5a6701",
+      "title": "Communications",
+      "jobUrl": "https://jobs.ashbyhq.com/linear/1bae004d-d353-483d-8615-49b6ee5a6701",
+      "publishedAt": "2026-12-14T15:57:10.408+00:00",
+      "location": "North America",
+      "isListed": true
+     }
+    ]
+   }
+  }
+ }
+}

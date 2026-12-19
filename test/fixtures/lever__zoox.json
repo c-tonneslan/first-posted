@@ -1,0 +1,3418 @@
+{
+ "recordedAt": "2026-12-19T22:01:31.823Z",
+ "ats": "lever",
+ "board": "zoox",
+ "targets": [
+  {
+   "id": "7dd45151-9d8a-45a4-bb33-86fb88c1995d",
+   "why": "structured-pay"
+  },
+  {
+   "id": "714021f6-b6fe-48c6-bd0c-cc579ee938b9",
+   "why": "hourly-pay"
+  },
+  {
+   "id": "af04aa80-f65b-4a76-9cc8-cd5b8a4a75ef",
+   "why": "newest"
+  }
+ ],
+ "responses": {
+  "https://api.lever.co/v0/postings/zoox?mode=json": {
+   "status": 200,
+   "body": [
+    {
+     "id": "0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+     "text": "AI Engineering Intern, Operational Safety [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
+     "createdAt": 1794011275431,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "1825c7df-ea96-4a2d-b57b-609a61300382",
+     "text": "Automation Engineer - Compute Software Performance",
+     "hostedUrl": "https://jobs.lever.co/zoox/1825c7df-ea96-4a2d-b57b-609a61300382",
+     "createdAt": 1794607795192,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "7980e9a3-99f3-4988-ae6d-355c9199d8fb",
+     "text": "Body Structures Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/7980e9a3-99f3-4988-ae6d-355c9199d8fb",
+     "createdAt": 1789072867958,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "5569d46e-0af8-4f07-93ea-b635c7403f7d",
+     "text": "CAE Engineer - Safety occupant",
+     "hostedUrl": "https://jobs.lever.co/zoox/5569d46e-0af8-4f07-93ea-b635c7403f7d",
+     "createdAt": 1791308667290,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "7e395094-feb1-49c1-bc74-009a2074d686",
+     "text": "Calibration, Localization and Mapping System Safety Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/7e395094-feb1-49c1-bc74-009a2074d686",
+     "createdAt": 1795026549816,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "341859c7-6449-482b-a6ef-1717bd97ea78",
+     "text": "Chassis Controls Engineer, Brakes & Steering",
+     "hostedUrl": "https://jobs.lever.co/zoox/341859c7-6449-482b-a6ef-1717bd97ea78",
+     "createdAt": 1786987754747,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "41551642-a9ed-40d3-b537-9751f2038153",
+     "text": "Chassis Structures Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/41551642-a9ed-40d3-b537-9751f2038153",
+     "createdAt": 1797624186704,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "85ac55ee-0fdf-4b17-b57f-b09ce0defebe",
+     "text": "Commercial Operations Analyst",
+     "hostedUrl": "https://jobs.lever.co/zoox/85ac55ee-0fdf-4b17-b57f-b09ce0defebe",
+     "createdAt": 1782939557640,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "54be0f19-9a45-466d-89bc-bc72dd3f9d68",
+     "text": "Contract Student Worker  – Firmware Engineer (FW Core System Services)",
+     "hostedUrl": "https://jobs.lever.co/zoox/54be0f19-9a45-466d-89bc-bc72dd3f9d68",
+     "createdAt": 1794434011162,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "San Diego, CA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "c6d372ce-1203-4d34-bd3e-f637e7d23483",
+     "text": "Contract Student Worker - Data Scientist (20 hrs wk)",
+     "hostedUrl": "https://jobs.lever.co/zoox/c6d372ce-1203-4d34-bd3e-f637e7d23483",
+     "createdAt": 1795036868997,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "116fa648-0397-47b5-a7ab-08d7f96594b3",
+     "text": "Contract Student Worker - Software Engineer (20/hrs week)",
+     "hostedUrl": "https://jobs.lever.co/zoox/116fa648-0397-47b5-a7ab-08d7f96594b3",
+     "createdAt": 1794433713716,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "839d987e-2236-4efe-8753-ee208b8d4e29",
+     "text": "Contract Student Worker - Software Engineer (40hrs/wk)",
+     "hostedUrl": "https://jobs.lever.co/zoox/839d987e-2236-4efe-8753-ee208b8d4e29",
+     "createdAt": 1794599928210,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
+     "text": "Contract Student Worker- Software Engineer Mobile Developer Experience",
+     "hostedUrl": "https://jobs.lever.co/zoox/895ed1fe-9547-40d1-aec5-ffed2a2f82e3",
+     "createdAt": 1794600729341,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "3e06c948-94f4-4c16-bc2f-a84465868e3e",
+     "text": "Crash Safety Test and Validation Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/3e06c948-94f4-4c16-bc2f-a84465868e3e",
+     "createdAt": 1790288908394,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "85c6aec7-8da2-445d-9c4d-812365dbce97",
+     "text": "Data Science Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97",
+     "createdAt": 1794006857184,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "acaafc9a-486d-4045-80d7-12b09e39330e",
+     "text": "Data Scientist - Behavior Evaluation",
+     "hostedUrl": "https://jobs.lever.co/zoox/acaafc9a-486d-4045-80d7-12b09e39330e",
+     "createdAt": 1651686201256,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "87877cf4-3ac8-45d5-90fb-2ef7f223c068",
+     "text": "Data Scientist - Perception Verification and Validation",
+     "hostedUrl": "https://jobs.lever.co/zoox/87877cf4-3ac8-45d5-90fb-2ef7f223c068",
+     "createdAt": 1788981004091,
+     "categories": {
+      "location": "Boston, MA",
+      "allLocations": [
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "0f42ac76-3821-4805-8b59-446477d1e1db",
+     "text": "Data Scientist Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
+     "createdAt": 1794516348041,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "254559af-8372-403b-8220-9b49af400361",
+     "text": "Data Scientist, Fleet Orchestration Algorithms",
+     "hostedUrl": "https://jobs.lever.co/zoox/254559af-8372-403b-8220-9b49af400361",
+     "createdAt": 1792601016098,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "6a06c4b3-a7f3-4726-a64f-6696c25bb45a",
+     "text": "Director, Advanced Hardware Manufacturing",
+     "hostedUrl": "https://jobs.lever.co/zoox/6a06c4b3-a7f3-4726-a64f-6696c25bb45a",
+     "createdAt": 1795539772684,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "8af192a0-9ee4-45de-a241-f373cb2ef71c",
+     "text": "Director, Corporate Security",
+     "hostedUrl": "https://jobs.lever.co/zoox/8af192a0-9ee4-45de-a241-f373cb2ef71c",
+     "createdAt": 1771359122548,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "fc12408e-d0e0-4838-adba-f9fccb67442d",
+     "text": "Director, Go-To-Market Strategy",
+     "hostedUrl": "https://jobs.lever.co/zoox/fc12408e-d0e0-4838-adba-f9fccb67442d",
+     "createdAt": 1779484268854,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "d4f98411-c289-4ada-993a-e4686ec11852",
+     "text": "Director, Product Management",
+     "hostedUrl": "https://jobs.lever.co/zoox/d4f98411-c289-4ada-993a-e4686ec11852",
+     "createdAt": 1787595880554,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "1a8361c4-350b-404e-9205-c1400ed3f2d9",
+     "text": "Director, Supplier Quality and Industrialization",
+     "hostedUrl": "https://jobs.lever.co/zoox/1a8361c4-350b-404e-9205-c1400ed3f2d9",
+     "createdAt": 1797556432691,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "6af17e3a-65d2-41ba-8cb6-2c1a8e4d92d3",
+     "text": "EHS Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/6af17e3a-65d2-41ba-8cb6-2c1a8e4d92d3",
+     "createdAt": 1796431916761,
+     "categories": {
+      "location": "Atlanta, GA",
+      "allLocations": [
+       "Atlanta, GA"
+      ]
+     }
+    },
+    {
+     "id": "bac3e86c-051e-4bbe-a301-d49f8429a76c",
+     "text": "EHS Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/bac3e86c-051e-4bbe-a301-d49f8429a76c",
+     "createdAt": 1796940272008,
+     "categories": {
+      "location": "Austin, TX",
+      "allLocations": [
+       "Austin, TX"
+      ]
+     }
+    },
+    {
+     "id": "ea3fbfaf-588b-434a-9a5a-c61edc731a40",
+     "text": "Embedded Software Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/ea3fbfaf-588b-434a-9a5a-c61edc731a40",
+     "createdAt": 1788208899879,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "082ed20c-b8e1-4b1c-9c22-4738ad94055d",
+     "text": "Embedded Software Engineer - Battery Management Systems",
+     "hostedUrl": "https://jobs.lever.co/zoox/082ed20c-b8e1-4b1c-9c22-4738ad94055d",
+     "createdAt": 1786047832435,
+     "categories": {
+      "location": "San Diego, CA",
+      "allLocations": [
+       "San Diego, CA",
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "46c23963-2be1-4037-8f1a-ce87bdccde6d",
+     "text": "Embedded Software Engineer - Body Systems",
+     "hostedUrl": "https://jobs.lever.co/zoox/46c23963-2be1-4037-8f1a-ce87bdccde6d",
+     "createdAt": 1786049471664,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "052c2c4d-13ca-4475-a46e-df8faf3e5ce5",
+     "text": "Employment Counsel",
+     "hostedUrl": "https://jobs.lever.co/zoox/052c2c4d-13ca-4475-a46e-df8faf3e5ce5",
+     "createdAt": 1796858022507,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "222978c8-80d6-4a55-aa40-3bb6eb15671c",
+     "text": "Engineering Manager, ML Performance Optimization",
+     "hostedUrl": "https://jobs.lever.co/zoox/222978c8-80d6-4a55-aa40-3bb6eb15671c",
+     "createdAt": 1791319191681,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "29d141cb-1289-4954-8fe6-d9e6053cbf8c",
+     "text": "Engineering Manager, Robot Data Visualization",
+     "hostedUrl": "https://jobs.lever.co/zoox/29d141cb-1289-4954-8fe6-d9e6053cbf8c",
+     "createdAt": 1791330949382,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "2a5ffe65-9b0a-4f0e-a2d4-d7875b5c6f24",
+     "text": "Engineering Manager, Software Core Connectivity",
+     "hostedUrl": "https://jobs.lever.co/zoox/2a5ffe65-9b0a-4f0e-a2d4-d7875b5c6f24",
+     "createdAt": 1790031701624,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "32bfa91f-c139-4c19-aa38-53f57eb53d74",
+     "text": "Executive Sourcer",
+     "hostedUrl": "https://jobs.lever.co/zoox/32bfa91f-c139-4c19-aa38-53f57eb53d74",
+     "createdAt": 1786991944545,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "eacbb34f-e823-4827-90bf-bc8044b660b1",
+     "text": "Financial Analyst, Marketing and Commercial",
+     "hostedUrl": "https://jobs.lever.co/zoox/eacbb34f-e823-4827-90bf-bc8044b660b1",
+     "createdAt": 1793831805129,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "b8eefee3-f699-4cc6-881c-0a4b739b50d0",
+     "text": "Financial Operations Analyst",
+     "hostedUrl": "https://jobs.lever.co/zoox/b8eefee3-f699-4cc6-881c-0a4b739b50d0",
+     "createdAt": 1791322278201,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "4b00bf61-6547-4c50-be83-5d659176090b",
+     "text": "Firmware Validation Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/4b00bf61-6547-4c50-be83-5d659176090b",
+     "createdAt": 1755029716530,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "53f5297a-fe30-4e1e-ab1c-96db5b23eded",
+     "text": "Hardware Engineer Intern, Manufacturing Operations [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded",
+     "createdAt": 1793643456628,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "0accbf9e-9b09-4733-b495-fb6dce13ba62",
+     "text": "Hardware Engineer Intern, Vehicle Development [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62",
+     "createdAt": 1793643768579,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+     "text": "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
+     "createdAt": 1793644115650,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "40a0ff29-6701-4c82-a5eb-afb69682b6c6",
+     "text": "Head of Contingent Workforce & Travel",
+     "hostedUrl": "https://jobs.lever.co/zoox/40a0ff29-6701-4c82-a5eb-afb69682b6c6",
+     "createdAt": 1793230286955,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "c7ae5688-4bee-4378-b4de-6c9ad0c186ec",
+     "text": "Head of Executive Recruiting",
+     "hostedUrl": "https://jobs.lever.co/zoox/c7ae5688-4bee-4378-b4de-6c9ad0c186ec",
+     "createdAt": 1690921896120,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "008c7252-edd0-4e72-a79b-0dc021f212d5",
+     "text": "Human Resources Generalist",
+     "hostedUrl": "https://jobs.lever.co/zoox/008c7252-edd0-4e72-a79b-0dc021f212d5",
+     "createdAt": 1793641311849,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "23867c45-d2df-4f87-86ff-244c864614cd",
+     "text": "Industrial Design Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd",
+     "createdAt": 1794528579265,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "f35b2447-360f-4945-8ae8-16870e8d7558",
+     "text": "Information Technology & Applications Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
+     "createdAt": 1793648792764,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "48a7c3a9-3d0a-4b15-8a18-5ed786298316",
+     "text": "Infrastructure Development Manager",
+     "hostedUrl": "https://jobs.lever.co/zoox/48a7c3a9-3d0a-4b15-8a18-5ed786298316",
+     "createdAt": 1791484261613,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "17b2714f-5454-48a4-bb76-d14157575498",
+     "text": "Lead Analytics Engineer – Enterprise Data (Finance)",
+     "hostedUrl": "https://jobs.lever.co/zoox/17b2714f-5454-48a4-bb76-d14157575498",
+     "createdAt": 1783725024813,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "a51588ec-48ef-4e12-8966-5dd37a808762",
+     "text": "Lead Analytics Engineer – Enterprise Data (Manufacturing and Supply Chain)",
+     "hostedUrl": "https://jobs.lever.co/zoox/a51588ec-48ef-4e12-8966-5dd37a808762",
+     "createdAt": 1796851787757,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "7339161e-38c3-4102-b76f-afe2f917dc5f",
+     "text": "Lead Engineer, Electrical Engineering - High Performance Compute and Control Systems",
+     "hostedUrl": "https://jobs.lever.co/zoox/7339161e-38c3-4102-b76f-afe2f917dc5f",
+     "createdAt": 1794954562994,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "cb334597-ba6b-4d39-ba50-035c3a359c8e",
+     "text": "Logistics & Operations Planning Manager (Sales and Operations Planning / S&OP)",
+     "hostedUrl": "https://jobs.lever.co/zoox/cb334597-ba6b-4d39-ba50-035c3a359c8e",
+     "createdAt": 1777407197449,
+     "categories": {
+      "location": "Hayward, CA",
+      "allLocations": [
+       "Hayward, CA"
+      ]
+     }
+    },
+    {
+     "id": "9b088854-b5e0-49e2-a368-e82220c0b375",
+     "text": "Logistics MRO Associate",
+     "hostedUrl": "https://jobs.lever.co/zoox/9b088854-b5e0-49e2-a368-e82220c0b375",
+     "createdAt": 1794595803108,
+     "categories": {
+      "location": "Hayward, CA",
+      "allLocations": [
+       "Hayward, CA"
+      ]
+     }
+    },
+    {
+     "id": "2347453a-f11f-4dc2-ad14-572bc1f6247f",
+     "text": "Machine Learning Engineer - 3D Sensor Simulation",
+     "hostedUrl": "https://jobs.lever.co/zoox/2347453a-f11f-4dc2-ad14-572bc1f6247f",
+     "createdAt": 1791842385194,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
+     "text": "Machine Learning Engineer - Behavior Integration",
+     "hostedUrl": "https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
+     "createdAt": 1796169109790,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "d6b1e528-9f98-4058-933c-5db49ccccb08",
+     "text": "Machine Learning Engineer - Planning",
+     "hostedUrl": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
+     "createdAt": 1796257756546,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA",
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "06f146c2-25f6-40fd-8393-4f92ce518929",
+     "text": "Machine Learning Engineer - Vision Foundation Models",
+     "hostedUrl": "https://jobs.lever.co/zoox/06f146c2-25f6-40fd-8393-4f92ce518929",
+     "createdAt": 1793141408569,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Boston, MA",
+       "Seattle, WA",
+       "San Diego, CA"
+      ]
+     }
+    },
+    {
+     "id": "2d73563c-8039-4d1b-844c-3953259ba6b1",
+     "text": "Machine Learning Engineer, 3D Simulation",
+     "hostedUrl": "https://jobs.lever.co/zoox/2d73563c-8039-4d1b-844c-3953259ba6b1",
+     "createdAt": 1718060433720,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "8714ca37-74ad-4cf5-8f08-c80cd3df7215",
+     "text": "Manager - Model Evaluation",
+     "hostedUrl": "https://jobs.lever.co/zoox/8714ca37-74ad-4cf5-8f08-c80cd3df7215",
+     "createdAt": 1789411384237,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "fc0e28a6-99ba-4298-80b4-a62986363dae",
+     "text": "Manager, Enterprise Applications",
+     "hostedUrl": "https://jobs.lever.co/zoox/fc0e28a6-99ba-4298-80b4-a62986363dae",
+     "createdAt": 1769619338202,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "af04aa80-f65b-4a76-9cc8-cd5b8a4a75ef",
+     "text": "Manager, Ground Operations Training",
+     "hostedUrl": "https://jobs.lever.co/zoox/af04aa80-f65b-4a76-9cc8-cd5b8a4a75ef",
+     "createdAt": 1797634070031,
+     "categories": {
+      "commitment": "Full-time",
+      "department": "Fleet Operations",
+      "location": "Foster City, CA",
+      "team": "Fleet Operations Program Management",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     },
+     "workplaceType": "hybrid",
+     "salaryRange": {
+      "min": 165000,
+      "max": 200000,
+      "currency": "USD",
+      "interval": "per-year-salary"
+     },
+     "descriptionPlain": "You will own training and qualification for the ground operators of our live fleet. These are the people who keep vehicles ready and recover them when something goes wrong: Base Operations technicians, Rapid Response Team (RRT) members, and Field Service Specialists (FSS), including at new launch sites. You will lead the Ground Operations training program team and, as we expand, the training deployment team that stands up and runs training at each new site.\nYou will decide what gets built and when, with the Ground Operations line-of-business leads. You will also be accountable for whether people are demonstrably competent in safety-critical work, not just whether they finished a course.\n",
+     "additionalPlain": "",
+     "salaryDescriptionPlain": "Base Salary Range\n \nThere are three major components to compensation for this position: salary, Amazon Restricted Stock Units (RSUs), and Zoox Stock Appreciation Rights. A sign-on bonus may be offered as part of the compensation package. The listed range applies only to the base salary. Compensation will vary based on geographic location and level. Leveling, as well as positioning within a level, is determined by a range of factors, including, but not limited to, a candidate's relevant years of experience, domain knowledge, and interview performance. The salary range listed in this posting is representative of the range of levels Zoox is considering for this position.\n \nZoox also offers a comprehensive package of benefits, including paid time off (e.g. sick leave, vacation, bereavement), unpaid time off, Zoox Stock Appreciation Rights, Amazon RSUs, health insurance, long-term care insurance, long-term and short-term disability insurance, and life insurance.\n",
+     "lists": [
+      {
+       "text": "In this role, you will:",
+       "content": "\n<li>Own the training portfolio\n\n</li><li>Set the strategy, roadmap, and priorities for Ground Operations training across Base Ops, RRT, and FSS, working with the line-of-business leads on what gets built and when.</li>\n<li>Manage the Training Program Managers who own build methodology (instructor-led, web-based, on-the-job) for each role family, and the instructional designers and delivery coordinators in their pods.</li>\n<li>Turn SOPs, service procedures, and vehicle or software releases into training, and keep content current as the product and procedures change.</li>\n\n\n<li>Build qualification, not just completion\n\n</li><li>Define role-based qualification pathways, knowledge assessments, and practical sign-offs for each role, and set the standard for who is cleared to work unsupervised.</li>\n<li>Partner with Safety, Engineering, and Product on safety-critical content, incident response, and first-responder procedures.</li>\n<li>Extend readiness to third-party and contract workforce partners who service, recover, or handle our vehicles.</li>\n\n\n<li>Lead training deployment\n\n</li><li>Lead the training deployment team: instructors, regional trainers, and delivery coordinators, plus the playbook for opening training at a new site.</li>\n<li>Plan instructor capacity against hiring forecasts, new-site ramps, and attrition backfill, working with the Training Delivery</li>\n<li>Manager on scheduling, LMS, and reporting.</li>\n<li>Build role-specific train-the-trainer and practitioner-instructor models so experienced technicians can teach without leaving the line for long.</li>\n\n\n<li>Measure what works\n\n</li><li>Set KPIs for time to proficiency, qualification pass rates, safety and quality outcomes, and ramp time at new sites. Work with the</li>\n<li>Training Effectiveness function on standards and impact reviews.</li>\n<li>Use root-cause analysis on performance gaps to decide whether training, tooling, or process is the fix.</li>\n\n\n<li>Lead the team and the organization\n\n</li><li>Hire, develop, and coach managers and individual contributors; set clear career paths.</li>\n<li>Lead contract trainers and vendors, including quality, and consistency across sites.</li>\n<li>Represent training in planning with Operations, Fusion Center, R&amp;D, and Finance. Help shape the training org as it scales.</li>\n\n\n"
+      },
+      {
+       "text": "Qualifications",
+       "content": "\n<li>8+ years in operations, technical training, or workforce readiness, including 4+ years leading managers or multi-disciplinary teams.</li>\n<li>Experience building or scaling a training organization across multiple sites, including headcount planning, hiring, and governance.</li>\n<li>Track record of qualification or certification programs for hands-on, safety-critical, or technical-trades roles.</li>\n<li>Experience turning SOPs and engineering changes into training and keeping it current through frequent releases.</li>\n<li>Experience managing instructors, contractors, or vendors, and training third-party or partner workforces.</li>\n<li>Strong measurement habits: you can show training’s effect on safety, quality, and ramp time.</li>\n<li>Comfort working with Operations, Safety, Engineering, and executive stakeholders in a fast-changing environment.</li>\n<li>Bachelor’s degree or equivalent experience.</li>\n"
+      },
+      {
+       "text": "Bonus Qualifications",
+       "content": "\n<li>Experience in autonomous vehicles, robotics, automotive service, fleet, or field operations.</li>\n<li>Experience building skilled-trades pathways, apprenticeships, or internal trade schools.</li>\n<li>Lean, Six Sigma, or root-cause problem-solving training.</li>\n<li>OSHA or other safety certification.</li>\n<li>Experience with LMS administration and learning analytics.</li>\n<li>Training management certification (for example, CPTM) or similar.</li>\n"
+      }
+     ]
+    },
+    {
+     "id": "a0ffbca7-3613-498a-9f7b-c8dc13858184",
+     "text": "Manager, Manufacturing Systems",
+     "hostedUrl": "https://jobs.lever.co/zoox/a0ffbca7-3613-498a-9f7b-c8dc13858184",
+     "createdAt": 1761244330444,
+     "categories": {
+      "location": "Hayward, CA",
+      "allLocations": [
+       "Hayward, CA"
+      ]
+     }
+    },
+    {
+     "id": "7c0ef41e-d323-499a-b8a4-980c92b00425",
+     "text": "Manager, Market Operations",
+     "hostedUrl": "https://jobs.lever.co/zoox/7c0ef41e-d323-499a-b8a4-980c92b00425",
+     "createdAt": 1796868232979,
+     "categories": {
+      "location": "Phoenix, AZ",
+      "allLocations": [
+       "Phoenix, AZ"
+      ]
+     }
+    },
+    {
+     "id": "5c4c99c4-087a-4e19-8ae3-d9c25d10dc98",
+     "text": "Manager, New Market Launch",
+     "hostedUrl": "https://jobs.lever.co/zoox/5c4c99c4-087a-4e19-8ae3-d9c25d10dc98",
+     "createdAt": 1796750923403,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "78853f19-4a0b-49c8-8423-738b51b6b5a5",
+     "text": "Manager, Onboard Behavior Encoder",
+     "hostedUrl": "https://jobs.lever.co/zoox/78853f19-4a0b-49c8-8423-738b51b6b5a5",
+     "createdAt": 1782885999279,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "d4cd1583-c376-4a80-ad4c-5521316febff",
+     "text": "Manager, Release Management",
+     "hostedUrl": "https://jobs.lever.co/zoox/d4cd1583-c376-4a80-ad4c-5521316febff",
+     "createdAt": 1744133948420,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "03263034-e792-4ac1-8f79-b8b3068ccc2c",
+     "text": "Manager, Service Operations Systems",
+     "hostedUrl": "https://jobs.lever.co/zoox/03263034-e792-4ac1-8f79-b8b3068ccc2c",
+     "createdAt": 1787345924907,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "4fcf2e08-0703-4246-a8f7-064cc221be3f",
+     "text": "Manager, Technical Product Management – Autonomy Integration",
+     "hostedUrl": "https://jobs.lever.co/zoox/4fcf2e08-0703-4246-a8f7-064cc221be3f",
+     "createdAt": 1790972961193,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "adf2fdd1-d5ca-46f6-aa97-16e4bedf2423",
+     "text": "Manager, Technical Program Management - Artificial Intelligence",
+     "hostedUrl": "https://jobs.lever.co/zoox/adf2fdd1-d5ca-46f6-aa97-16e4bedf2423",
+     "createdAt": 1771609652054,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "d181ce5a-a906-4656-a748-f4128a43dd48",
+     "text": "Manager, Technical Program Management (Advanced Hardware Manufacturing)",
+     "hostedUrl": "https://jobs.lever.co/zoox/d181ce5a-a906-4656-a748-f4128a43dd48",
+     "createdAt": 1790708685924,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "05762fb8-07fa-43a3-aa30-e079bb31018e",
+     "text": "Manager, Technical Recruiting",
+     "hostedUrl": "https://jobs.lever.co/zoox/05762fb8-07fa-43a3-aa30-e079bb31018e",
+     "createdAt": 1768240261432,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "6da01a1b-2917-478d-8955-d1d1494944a3",
+     "text": "Manager/Technical Lead, System Safety (Ops & Cloud SW)",
+     "hostedUrl": "https://jobs.lever.co/zoox/6da01a1b-2917-478d-8955-d1d1494944a3",
+     "createdAt": 1795559882731,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "cbdd3e67-ad02-431c-a852-3eb586e96628",
+     "text": "Manufacturing Equipment Engineer - General Assembly",
+     "hostedUrl": "https://jobs.lever.co/zoox/cbdd3e67-ad02-431c-a852-3eb586e96628",
+     "createdAt": 1797387150004,
+     "categories": {
+      "location": "Hayward, CA",
+      "allLocations": [
+       "Hayward, CA"
+      ]
+     }
+    },
+    {
+     "id": "e0d46302-6fa2-45a7-927d-cd11ccf1843e",
+     "text": "Manufacturing Test Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/e0d46302-6fa2-45a7-927d-cd11ccf1843e",
+     "createdAt": 1777074680343,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "6320b978-abf4-483b-a09f-bfba0c44c485",
+     "text": "Manufacturing Test Infrastructure Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/6320b978-abf4-483b-a09f-bfba0c44c485",
+     "createdAt": 1793397330572,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "d53c9355-98ca-4d28-a769-cd54e85ff025",
+     "text": "Mechanical Engineer - Sensor Cleaning",
+     "hostedUrl": "https://jobs.lever.co/zoox/d53c9355-98ca-4d28-a769-cd54e85ff025",
+     "createdAt": 1794358182385,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "e6a4bbe1-20ab-4f1f-af07-f06fabedeabd",
+     "text": "Mechatronics Engineer - Closures",
+     "hostedUrl": "https://jobs.lever.co/zoox/e6a4bbe1-20ab-4f1f-af07-f06fabedeabd",
+     "createdAt": 1793221874819,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "8aa27b7f-76b2-4760-9ebb-70a47e7cbbf6",
+     "text": "Operational Strength Attribute Lead, Vehicle Integration",
+     "hostedUrl": "https://jobs.lever.co/zoox/8aa27b7f-76b2-4760-9ebb-70a47e7cbbf6",
+     "createdAt": 1793747486611,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "51af47c0-7243-4f27-b13b-dbcde4c06781",
+     "text": "Operations Program Manager, Advanced Hardware Manufacturing",
+     "hostedUrl": "https://jobs.lever.co/zoox/51af47c0-7243-4f27-b13b-dbcde4c06781",
+     "createdAt": 1791933019594,
+     "categories": {
+      "location": "Fremont, CA",
+      "allLocations": [
+       "Fremont, CA"
+      ]
+     }
+    },
+    {
+     "id": "9794061d-dde9-42d1-996a-8e21d5ac2433",
+     "text": "Operations Program Manager, Manufacturing Operations",
+     "hostedUrl": "https://jobs.lever.co/zoox/9794061d-dde9-42d1-996a-8e21d5ac2433",
+     "createdAt": 1795534258140,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+     "text": "PhD Data Scientist Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d",
+     "createdAt": 1796074275604,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "7b20b929-d9a4-4995-a472-16cd4925a877",
+     "text": "PhD Software Engineer Intern, Autonomy Software [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/7b20b929-d9a4-4995-a472-16cd4925a877",
+     "createdAt": 1793399815529,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "7ff6f68a-52bd-48ab-87d4-029bcc43fa9f",
+     "text": "Process Improvement - Customer Support [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f",
+     "createdAt": 1795040834579,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
+     "text": "Process Improvement Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
+     "createdAt": 1794010836768,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "68996f74-85e8-435d-9369-906438670794",
+     "text": "Procurement Operations Manager",
+     "hostedUrl": "https://jobs.lever.co/zoox/68996f74-85e8-435d-9369-906438670794",
+     "createdAt": 1784587567194,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "aee9fb25-2129-4bf8-9d59-65e71ecba5cb",
+     "text": "Program Manager, Fleet Support Specialists",
+     "hostedUrl": "https://jobs.lever.co/zoox/aee9fb25-2129-4bf8-9d59-65e71ecba5cb",
+     "createdAt": 1791310027901,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "7bf2a9b3-8aa5-4950-b8b8-14306ef1069f",
+     "text": "Program Tooling & Analytics Developer",
+     "hostedUrl": "https://jobs.lever.co/zoox/7bf2a9b3-8aa5-4950-b8b8-14306ef1069f",
+     "createdAt": 1769047796726,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "dcd6b906-b64b-4806-a81f-eedf1279459c",
+     "text": "Recruiting Coordinator",
+     "hostedUrl": "https://jobs.lever.co/zoox/dcd6b906-b64b-4806-a81f-eedf1279459c",
+     "createdAt": 1794947607278,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "614f35d6-a415-4f44-be38-cb38877df1db",
+     "text": "Safety Reporting Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/614f35d6-a415-4f44-be38-cb38877df1db",
+     "createdAt": 1794010403740,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "04ccd0b8-2a8c-49b7-9468-2046f8b51ad5",
+     "text": "Seating and Passive Safety HW Validation Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/04ccd0b8-2a8c-49b7-9468-2046f8b51ad5",
+     "createdAt": 1791572995269,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "1f58ca3f-fedd-4156-baff-5fc2c1825112",
+     "text": "Second Shift Lead, Senior Logistics Operations Associate",
+     "hostedUrl": "https://jobs.lever.co/zoox/1f58ca3f-fedd-4156-baff-5fc2c1825112",
+     "createdAt": 1793832503499,
+     "categories": {
+      "location": "Hayward, CA",
+      "allLocations": [
+       "Hayward, CA"
+      ]
+     }
+    },
+    {
+     "id": "eff843b6-7fe1-441c-9407-d8d9344a7bf0",
+     "text": "Security Program Manager",
+     "hostedUrl": "https://jobs.lever.co/zoox/eff843b6-7fe1-441c-9407-d8d9344a7bf0",
+     "createdAt": 1796751837276,
+     "categories": {
+      "location": "Austin, TX",
+      "allLocations": [
+       "Austin, TX"
+      ]
+     }
+    },
+    {
+     "id": "36be565f-6ee7-4fcc-bc81-3c61e0dc2469",
+     "text": "Senior / Staff Connectivity Integration Lead",
+     "hostedUrl": "https://jobs.lever.co/zoox/36be565f-6ee7-4fcc-bc81-3c61e0dc2469",
+     "createdAt": 1781825247631,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "San Diego, CA"
+      ]
+     }
+    },
+    {
+     "id": "d6748d5e-b0ee-424b-b303-c5688713662a",
+     "text": "Senior / Staff Machine Learning Engineer - 3D Sensor Simulation",
+     "hostedUrl": "https://jobs.lever.co/zoox/d6748d5e-b0ee-424b-b303-c5688713662a",
+     "createdAt": 1791842764512,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "170c22c2-24f8-4163-a007-45dec5bdb902",
+     "text": "Senior / Staff Machine Learning Engineer - Behavior Models for Road Users",
+     "hostedUrl": "https://jobs.lever.co/zoox/170c22c2-24f8-4163-a007-45dec5bdb902",
+     "createdAt": 1765994317024,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "1394e247-f0fe-47eb-bafd-f2e26ac50138",
+     "text": "Senior / Staff Machine Learning Engineer - Planning",
+     "hostedUrl": "https://jobs.lever.co/zoox/1394e247-f0fe-47eb-bafd-f2e26ac50138",
+     "createdAt": 1796258114860,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA",
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "24acfe86-aa1b-4aa6-903b-99b4596e42cf",
+     "text": "Senior / Staff Software Engineer - Learned Trajectory Machine Learning Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/24acfe86-aa1b-4aa6-903b-99b4596e42cf",
+     "createdAt": 1730965187257,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "00bede24-f74d-4447-ace1-48638965382e",
+     "text": "Senior / Staff Software Engineer - Motion Planning",
+     "hostedUrl": "https://jobs.lever.co/zoox/00bede24-f74d-4447-ace1-48638965382e",
+     "createdAt": 1762375304687,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "916715e4-4cab-47bc-acdd-9ecbc31f25b8",
+     "text": "Senior / Staff Technical Program Manager, Fleet Optimization",
+     "hostedUrl": "https://jobs.lever.co/zoox/916715e4-4cab-47bc-acdd-9ecbc31f25b8",
+     "createdAt": 1783981585203,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "2479aa32-51ed-411c-b91d-2239eb7e050b",
+     "text": "Senior / Staff Vehicle Program Manager",
+     "hostedUrl": "https://jobs.lever.co/zoox/2479aa32-51ed-411c-b91d-2239eb7e050b",
+     "createdAt": 1777664548350,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "9e0751cd-f651-4cc7-bea7-f21663f082c0",
+     "text": "Senior AI Developer Productivity Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/9e0751cd-f651-4cc7-bea7-f21663f082c0",
+     "createdAt": 1739218914450,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "7dbf86d0-074b-4bce-8b0a-2112e7e4357d",
+     "text": "Senior Body Structures Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/7dbf86d0-074b-4bce-8b0a-2112e7e4357d",
+     "createdAt": 1796239860056,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "8da03765-1087-49e7-922b-09c69c436633",
+     "text": "Senior Brake Performance Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/8da03765-1087-49e7-922b-09c69c436633",
+     "createdAt": 1796941626238,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "e20dd4bf-cceb-490c-90b6-53518c695b6f",
+     "text": "Senior Clay Modeling Lead, Robot Industrial Design",
+     "hostedUrl": "https://jobs.lever.co/zoox/e20dd4bf-cceb-490c-90b6-53518c695b6f",
+     "createdAt": 1795029752019,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "29ab6640-f7dc-4c10-a4e9-0a12d1e3bcd8",
+     "text": "Senior Commercial Product Manager",
+     "hostedUrl": "https://jobs.lever.co/zoox/29ab6640-f7dc-4c10-a4e9-0a12d1e3bcd8",
+     "createdAt": 1792432761675,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "62ba74a7-862e-4561-904b-075f3b4c8a7b",
+     "text": "Senior Data Scientist",
+     "hostedUrl": "https://jobs.lever.co/zoox/62ba74a7-862e-4561-904b-075f3b4c8a7b",
+     "createdAt": 1793195422870,
+     "categories": {
+      "location": "Boston, MA",
+      "allLocations": [
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "b2b98b5f-e2c9-47b4-9683-a14c102a83bd",
+     "text": "Senior Digital Modeler, Robot Industrial Design",
+     "hostedUrl": "https://jobs.lever.co/zoox/b2b98b5f-e2c9-47b4-9683-a14c102a83bd",
+     "createdAt": 1795028068630,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "6e83599a-480e-4fe8-bac7-3b9da512558d",
+     "text": "Senior Director of Engineering, Product Software",
+     "hostedUrl": "https://jobs.lever.co/zoox/6e83599a-480e-4fe8-bac7-3b9da512558d",
+     "createdAt": 1726761270950,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "48639085-6179-4a14-94c5-5b5ba027879c",
+     "text": "Senior Director, Head of Talent Acquisition",
+     "hostedUrl": "https://jobs.lever.co/zoox/48639085-6179-4a14-94c5-5b5ba027879c",
+     "createdAt": 1777421078690,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "cf38cf65-d821-402d-819b-cb9c89194513",
+     "text": "Senior Electrical Harness Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/cf38cf65-d821-402d-819b-cb9c89194513",
+     "createdAt": 1793989925852,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "36d2a9b9-bb21-4150-87fd-35a387f27855",
+     "text": "Senior Employee Relations Business Partner",
+     "hostedUrl": "https://jobs.lever.co/zoox/36d2a9b9-bb21-4150-87fd-35a387f27855",
+     "createdAt": 1791498957461,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "587518db-01e7-4408-8a1f-683846567483",
+     "text": "Senior Exterior Designer, Robot Industrial Design",
+     "hostedUrl": "https://jobs.lever.co/zoox/587518db-01e7-4408-8a1f-683846567483",
+     "createdAt": 1794257465774,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "2aa94106-52ac-4f67-871b-1140f8644ea4",
+     "text": "Senior Infrastructure Engineer - Internal Agentic AI Platform",
+     "hostedUrl": "https://jobs.lever.co/zoox/2aa94106-52ac-4f67-871b-1140f8644ea4",
+     "createdAt": 1778010538146,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "San Diego, CA"
+      ]
+     }
+    },
+    {
+     "id": "a6f42eba-b4cf-4fc3-8c3a-775b5e7173fb",
+     "text": "Senior Interior Designer, Robot Industrial Design",
+     "hostedUrl": "https://jobs.lever.co/zoox/a6f42eba-b4cf-4fc3-8c3a-775b5e7173fb",
+     "createdAt": 1795028716781,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "8c5a323a-42be-4ec0-982d-cf72d7d0efee",
+     "text": "Senior Land Use & Entitlements Manager",
+     "hostedUrl": "https://jobs.lever.co/zoox/8c5a323a-42be-4ec0-982d-cf72d7d0efee",
+     "createdAt": 1797366887852,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "240ae92f-51ec-4d32-a0a4-3d4669508e3d",
+     "text": "Senior Machine Learning  Engineer - Perception 3D Segmentation",
+     "hostedUrl": "https://jobs.lever.co/zoox/240ae92f-51ec-4d32-a0a4-3d4669508e3d",
+     "createdAt": 1784306465164,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "2f65fc0e-16f1-48a9-b34d-5ca5dcf76800",
+     "text": "Senior Machine Learning Engineer - Perception",
+     "hostedUrl": "https://jobs.lever.co/zoox/2f65fc0e-16f1-48a9-b34d-5ca5dcf76800",
+     "createdAt": 1747704244397,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "354121d1-018e-43fa-87a3-f29baf107d6f",
+     "text": "Senior Manager, Perception Data",
+     "hostedUrl": "https://jobs.lever.co/zoox/354121d1-018e-43fa-87a3-f29baf107d6f",
+     "createdAt": 1790129791281,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "05935821-98c8-4882-8b53-6f00c48e0b64",
+     "text": "Senior Manager, R&D Vehicle Production",
+     "hostedUrl": "https://jobs.lever.co/zoox/05935821-98c8-4882-8b53-6f00c48e0b64",
+     "createdAt": 1794419337442,
+     "categories": {
+      "location": "Fremont, CA",
+      "allLocations": [
+       "Fremont, CA"
+      ]
+     }
+    },
+    {
+     "id": "35437364-ebbe-4fab-abcf-895771b6e697",
+     "text": "Senior Manager, Software Tools Development",
+     "hostedUrl": "https://jobs.lever.co/zoox/35437364-ebbe-4fab-abcf-895771b6e697",
+     "createdAt": 1785184406452,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "d68c5944-5ae5-4371-945f-aecad726c1c7",
+     "text": "Senior Manager/Director, Cartography",
+     "hostedUrl": "https://jobs.lever.co/zoox/d68c5944-5ae5-4371-945f-aecad726c1c7",
+     "createdAt": 1793649391198,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "99113e00-d810-47e5-bb31-997eb6d9afaa",
+     "text": "Senior Manufacturing Test Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/99113e00-d810-47e5-bb31-997eb6d9afaa",
+     "createdAt": 1785427121105,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "0da91b55-fd12-4d1f-8f35-e11804f591ab",
+     "text": "Senior Mechanical Engineer - Closures",
+     "hostedUrl": "https://jobs.lever.co/zoox/0da91b55-fd12-4d1f-8f35-e11804f591ab",
+     "createdAt": 1790114929038,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "cfa4b2c7-0364-48a8-9c00-afc7ded98daf",
+     "text": "Senior Operational Safety Data Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/cfa4b2c7-0364-48a8-9c00-afc7ded98daf",
+     "createdAt": 1794008636710,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "8356bb90-10cf-4c91-ba81-11acff1bdf60",
+     "text": "Senior Optical & Mechanical Engineer (Interior lighting)",
+     "hostedUrl": "https://jobs.lever.co/zoox/8356bb90-10cf-4c91-ba81-11acff1bdf60",
+     "createdAt": 1795039628167,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "f42608dc-b331-4bd1-86bc-371ac3285d75",
+     "text": "Senior People Partner",
+     "hostedUrl": "https://jobs.lever.co/zoox/f42608dc-b331-4bd1-86bc-371ac3285d75",
+     "createdAt": 1793126300790,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "18f1de8e-0f9f-48a5-aca6-406e1206dc47",
+     "text": "Senior Plant Issue Resolution Engineer - Electrical Systems",
+     "hostedUrl": "https://jobs.lever.co/zoox/18f1de8e-0f9f-48a5-aca6-406e1206dc47",
+     "createdAt": 1778274080155,
+     "categories": {
+      "location": "Hayward, CA",
+      "allLocations": [
+       "Hayward, CA"
+      ]
+     }
+    },
+    {
+     "id": "ffb6c8ea-a939-4440-819c-c737737ae6de",
+     "text": "Senior Platform System Vehicle Test Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/ffb6c8ea-a939-4440-819c-c737737ae6de",
+     "createdAt": 1779301575401,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "96440f8d-7e55-463d-887b-5a6d83051e56",
+     "text": "Senior Program Engineering Manager",
+     "hostedUrl": "https://jobs.lever.co/zoox/96440f8d-7e55-463d-887b-5a6d83051e56",
+     "createdAt": 1796176546171,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "23ee90f0-2b28-492b-95ad-91b58d7f3c8c",
+     "text": "Senior Program Manager, Contingent Workforce",
+     "hostedUrl": "https://jobs.lever.co/zoox/23ee90f0-2b28-492b-95ad-91b58d7f3c8c",
+     "createdAt": 1785881981093,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "09924dfa-16b4-415a-828e-4ae7d903ecc2",
+     "text": "Senior Radar Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/09924dfa-16b4-415a-828e-4ae7d903ecc2",
+     "createdAt": 1792700121833,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "eb0e60e7-cafb-4bd5-a93f-6184dc0dffec",
+     "text": "Senior Real Estate Transaction Manager",
+     "hostedUrl": "https://jobs.lever.co/zoox/eb0e60e7-cafb-4bd5-a93f-6184dc0dffec",
+     "createdAt": 1797629251286,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "5de4079e-3365-479b-99ca-4bc0371cb63c",
+     "text": "Senior Signal Integrity and EMC Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/5de4079e-3365-479b-99ca-4bc0371cb63c",
+     "createdAt": 1780525016754,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "83bbaa62-c523-4972-9eb9-bfdc8a04c0f5",
+     "text": "Senior Software Development Engineer in Test",
+     "hostedUrl": "https://jobs.lever.co/zoox/83bbaa62-c523-4972-9eb9-bfdc8a04c0f5",
+     "createdAt": 1792014046183,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "ef2fe77d-9b7b-4fdf-a98d-93e46f7ed272",
+     "text": "Senior Software Engineer -  Mapping Web",
+     "hostedUrl": "https://jobs.lever.co/zoox/ef2fe77d-9b7b-4fdf-a98d-93e46f7ed272",
+     "createdAt": 1787932219884,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "536c5019-daa9-45c2-985e-32ba0ef32289",
+     "text": "Senior Software Engineer - Autonomy Safety Metric",
+     "hostedUrl": "https://jobs.lever.co/zoox/536c5019-daa9-45c2-985e-32ba0ef32289",
+     "createdAt": 1794504491025,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "2ff4b934-b823-4d33-a0c2-3372389aeef7",
+     "text": "Senior Software Engineer - Pipeline Infrastructure & Integration",
+     "hostedUrl": "https://jobs.lever.co/zoox/2ff4b934-b823-4d33-a0c2-3372389aeef7",
+     "createdAt": 1788884109821,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "ac1e86dd-aaea-4e5e-a9bb-1b95909da846",
+     "text": "Senior Software Engineer - Planner GPU Compute",
+     "hostedUrl": "https://jobs.lever.co/zoox/ac1e86dd-aaea-4e5e-a9bb-1b95909da846",
+     "createdAt": 1790354358737,
+     "categories": {
+      "location": "Boston, MA",
+      "allLocations": [
+       "Boston, MA",
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "f62f1083-acff-4862-984e-4d16d2a827a6",
+     "text": "Senior Software Engineer - Robot Software Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/zoox/f62f1083-acff-4862-984e-4d16d2a827a6",
+     "createdAt": 1788887722621,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "17553007-7510-462d-b51f-be00606f7265",
+     "text": "Senior Software Engineer - Simulation Data Platform",
+     "hostedUrl": "https://jobs.lever.co/zoox/17553007-7510-462d-b51f-be00606f7265",
+     "createdAt": 1796332788734,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "894881b8-3b4d-405b-bb77-d11fd0ce4583",
+     "text": "Senior Software Engineer - Software Core Tools",
+     "hostedUrl": "https://jobs.lever.co/zoox/894881b8-3b4d-405b-bb77-d11fd0ce4583",
+     "createdAt": 1796334587456,
+     "categories": {
+      "location": "San Diego, CA",
+      "allLocations": [
+       "San Diego, CA",
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "909ee174-0c55-4bcb-9891-48569bcd7651",
+     "text": "Senior Software Engineer, Build Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/zoox/909ee174-0c55-4bcb-9891-48569bcd7651",
+     "createdAt": 1783702398052,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "1de7207d-2d77-44c8-b875-06b78b98e69c",
+     "text": "Senior Software Engineer, Continuous Deployment",
+     "hostedUrl": "https://jobs.lever.co/zoox/1de7207d-2d77-44c8-b875-06b78b98e69c",
+     "createdAt": 1790710354823,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "83ad368b-0815-40b8-bed1-bdeb80342874",
+     "text": "Senior Software Engineer, Continuous Integration",
+     "hostedUrl": "https://jobs.lever.co/zoox/83ad368b-0815-40b8-bed1-bdeb80342874",
+     "createdAt": 1790111246541,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "6d975a67-c0ec-4eb5-99b5-5ba4a455e5bd",
+     "text": "Senior Software Engineer, Vehicle Deployment",
+     "hostedUrl": "https://jobs.lever.co/zoox/6d975a67-c0ec-4eb5-99b5-5ba4a455e5bd",
+     "createdAt": 1783547153327,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "f8150234-1695-4ed9-a820-c81e66ca693a",
+     "text": "Senior Software Systems Engineer - Security",
+     "hostedUrl": "https://jobs.lever.co/zoox/f8150234-1695-4ed9-a820-c81e66ca693a",
+     "createdAt": 1785958370510,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "b30b28b0-fea9-4420-a61e-10309c3f7c52",
+     "text": "Senior Staff / Principal Machine Learning Engineer - Autonomy Behaviors",
+     "hostedUrl": "https://jobs.lever.co/zoox/b30b28b0-fea9-4420-a61e-10309c3f7c52",
+     "createdAt": 1762290065589,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "bea6c1d0-09dc-47db-9fff-ed2f33151763",
+     "text": "Senior Staff / Principal Software Engineer - Freeway Autonomy",
+     "hostedUrl": "https://jobs.lever.co/zoox/bea6c1d0-09dc-47db-9fff-ed2f33151763",
+     "createdAt": 1788207190748,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "1ff0f89b-77ec-4e86-927e-7098c377581f",
+     "text": "Senior Staff Machine Learning Engineer - Perception",
+     "hostedUrl": "https://jobs.lever.co/zoox/1ff0f89b-77ec-4e86-927e-7098c377581f",
+     "createdAt": 1731438141660,
+     "categories": {
+      "location": "Boston, MA",
+      "allLocations": [
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "36377a76-8c8d-495c-abe4-82ebae3d6581",
+     "text": "Senior Staff Software Engineer - Perception & Sensing",
+     "hostedUrl": "https://jobs.lever.co/zoox/36377a76-8c8d-495c-abe4-82ebae3d6581",
+     "createdAt": 1683143740978,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "a30574c9-8ef3-408f-bc85-39aad54ad115",
+     "text": "Senior Staff/Principal Software Engineer - GPU System Software, Onboard Execution",
+     "hostedUrl": "https://jobs.lever.co/zoox/a30574c9-8ef3-408f-bc85-39aad54ad115",
+     "createdAt": 1792692862814,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA",
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "408784a4-36c2-4d4c-ad50-d2952e2e64cc",
+     "text": "Senior Staff/Principal Systems Engineer, Safety",
+     "hostedUrl": "https://jobs.lever.co/zoox/408784a4-36c2-4d4c-ad50-d2952e2e64cc",
+     "createdAt": 1758303719996,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "c3877eb0-56d7-44a9-9a6d-88f87c1fc309",
+     "text": "Senior Strategic Sourcing Manager, CapEx",
+     "hostedUrl": "https://jobs.lever.co/zoox/c3877eb0-56d7-44a9-9a6d-88f87c1fc309",
+     "createdAt": 1747934500282,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "a799dc16-3204-48e5-a2ab-98c8a94e8486",
+     "text": "Senior Strategic Sourcing Manager, Enterprise Software & SaaS",
+     "hostedUrl": "https://jobs.lever.co/zoox/a799dc16-3204-48e5-a2ab-98c8a94e8486",
+     "createdAt": 1796783803241,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "4f5ce2df-d9ef-4fac-98a6-a80e0cf54252",
+     "text": "Senior Strategic Sourcing Manager, IT Software & Services",
+     "hostedUrl": "https://jobs.lever.co/zoox/4f5ce2df-d9ef-4fac-98a6-a80e0cf54252",
+     "createdAt": 1792528252602,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "972635b6-713a-44cf-b82f-87a504bcdf3f",
+     "text": "Senior Supplier Quality Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/972635b6-713a-44cf-b82f-87a504bcdf3f",
+     "createdAt": 1788200233460,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "8e0180cd-9002-4b0a-a3e4-b5edcebe58a8",
+     "text": "Senior Systems Engineer, Fail Operational Safety Strategy",
+     "hostedUrl": "https://jobs.lever.co/zoox/8e0180cd-9002-4b0a-a3e4-b5edcebe58a8",
+     "createdAt": 1796237682985,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "013b341d-8019-431d-bfda-8be411a14d84",
+     "text": "Senior Systems Integration Engineer  - Diagnostics",
+     "hostedUrl": "https://jobs.lever.co/zoox/013b341d-8019-431d-bfda-8be411a14d84",
+     "createdAt": 1790289759976,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "90a74197-43d9-4098-bc53-2f273d8481f5",
+     "text": "Senior Team Lead, Readiness & Response (2nd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/90a74197-43d9-4098-bc53-2f273d8481f5",
+     "createdAt": 1797527113610,
+     "categories": {
+      "location": "San Diego, CA",
+      "allLocations": [
+       "San Diego, CA"
+      ]
+     }
+    },
+    {
+     "id": "336cf454-6cd2-4ebe-9bac-993c970dc6eb",
+     "text": "Senior Team Lead, Vehicle Technicians (1st Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/336cf454-6cd2-4ebe-9bac-993c970dc6eb",
+     "createdAt": 1797527400542,
+     "categories": {
+      "location": "San Diego, CA",
+      "allLocations": [
+       "San Diego, CA"
+      ]
+     }
+    },
+    {
+     "id": "631d12c7-b8fb-403d-9f5b-c2690a1c6a01",
+     "text": "Senior Team Lead, Vehicle Technicians (1st Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/631d12c7-b8fb-403d-9f5b-c2690a1c6a01",
+     "createdAt": 1797020814247,
+     "categories": {
+      "location": "Houston, TX",
+      "allLocations": [
+       "Houston, TX"
+      ]
+     }
+    },
+    {
+     "id": "82349ccb-1e23-4124-866b-bb235a702513",
+     "text": "Senior Technical Product Manager - Vehicle Experience",
+     "hostedUrl": "https://jobs.lever.co/zoox/82349ccb-1e23-4124-866b-bb235a702513",
+     "createdAt": 1790353530306,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "11a8089e-0c7b-473a-bda5-810b8ba8acc7",
+     "text": "Senior Technical Program Manager - Guidance & Routing",
+     "hostedUrl": "https://jobs.lever.co/zoox/11a8089e-0c7b-473a-bda5-810b8ba8acc7",
+     "createdAt": 1794598768861,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "a83974b3-444c-40f2-9551-12c3414be6a7",
+     "text": "Senior Technical Program Manager - Verification and Validation",
+     "hostedUrl": "https://jobs.lever.co/zoox/a83974b3-444c-40f2-9551-12c3414be6a7",
+     "createdAt": 1791332667915,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "d82e1f4a-a2db-4374-957b-95c5c4cf7826",
+     "text": "Senior Technical Program Manager, Advanced Hardware Manufacturing",
+     "hostedUrl": "https://jobs.lever.co/zoox/d82e1f4a-a2db-4374-957b-95c5c4cf7826",
+     "createdAt": 1791933331298,
+     "categories": {
+      "location": "Fremont, CA",
+      "allLocations": [
+       "Fremont, CA",
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "d8ea8136-b256-4705-9ad5-ea6ff020aeaf",
+     "text": "Senior Technical Program Manager, Manufacturing Integration",
+     "hostedUrl": "https://jobs.lever.co/zoox/d8ea8136-b256-4705-9ad5-ea6ff020aeaf",
+     "createdAt": 1797473936930,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "e7752a49-0a9f-42e0-a657-78e1c8c455f0",
+     "text": "Senior Technical Program Manager, Manufacturing Operations",
+     "hostedUrl": "https://jobs.lever.co/zoox/e7752a49-0a9f-42e0-a657-78e1c8c455f0",
+     "createdAt": 1797543493140,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "75cbaeec-967a-45e8-ba50-cb18bcb56afd",
+     "text": "Senior Trim & Lighting Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/75cbaeec-967a-45e8-ba50-cb18bcb56afd",
+     "createdAt": 1788897718128,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "65ffe656-2b91-46d3-9223-cb6c88441b45",
+     "text": "Senior Vehicle Attributes Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/65ffe656-2b91-46d3-9223-cb6c88441b45",
+     "createdAt": 1761588518241,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "1eb508c2-2ffb-4b75-8d22-6232f1f02d2b",
+     "text": "Senior Vehicle Test Technician",
+     "hostedUrl": "https://jobs.lever.co/zoox/1eb508c2-2ffb-4b75-8d22-6232f1f02d2b",
+     "createdAt": 1796142494412,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "aa14b0e1-2089-4ce8-b711-c737b8e980f4",
+     "text": "Senior/Staff Embedded Software Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4",
+     "createdAt": 1797531705253,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "c84c90b4-22f2-4d2e-9034-afee385dd0d2",
+     "text": "Senior/Staff Hardware Test Automation Engineer, Robot Platform",
+     "hostedUrl": "https://jobs.lever.co/zoox/c84c90b4-22f2-4d2e-9034-afee385dd0d2",
+     "createdAt": 1795018020696,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "1dc3a72e-1461-4c66-b424-252f057809ed",
+     "text": "Senior/Staff Machine Learning Engineer, 3D Simulation",
+     "hostedUrl": "https://jobs.lever.co/zoox/1dc3a72e-1461-4c66-b424-252f057809ed",
+     "createdAt": 1718058641686,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "b237c9f7-cab4-441b-9fe5-13325016aba5",
+     "text": "Senior/Staff Machine Learning Engineer, Generative AI",
+     "hostedUrl": "https://jobs.lever.co/zoox/b237c9f7-cab4-441b-9fe5-13325016aba5",
+     "createdAt": 1795629503332,
+     "categories": {
+      "location": "Tel Aviv, IL",
+      "allLocations": [
+       "Tel Aviv, IL"
+      ]
+     }
+    },
+    {
+     "id": "83e431ee-15d4-4f3f-b884-e96242829689",
+     "text": "Senior/Staff Manufacturing Equipment Engineer - Body-in-White (BIW)",
+     "hostedUrl": "https://jobs.lever.co/zoox/83e431ee-15d4-4f3f-b884-e96242829689",
+     "createdAt": 1797386851184,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "36c2b019-b454-42e2-a6df-577ae3cdc22f",
+     "text": "Senior/Staff Manufacturing Equipment Engineer - High Voltage Battery",
+     "hostedUrl": "https://jobs.lever.co/zoox/36c2b019-b454-42e2-a6df-577ae3cdc22f",
+     "createdAt": 1797386536102,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "2d23cf58-a117-4f40-ac98-7c6a691eb273",
+     "text": "Senior/Staff Software Engineer - Behavior Capabilities",
+     "hostedUrl": "https://jobs.lever.co/zoox/2d23cf58-a117-4f40-ac98-7c6a691eb273",
+     "createdAt": 1721065025691,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "4d58c75b-57a0-43f9-860c-2d4b146b299e",
+     "text": "Senior/Staff Software Engineer - Embedded Linux Operating Systems",
+     "hostedUrl": "https://jobs.lever.co/zoox/4d58c75b-57a0-43f9-860c-2d4b146b299e",
+     "createdAt": 1785786890267,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "e1e3ddc4-b6cc-4873-87cf-bff2295109fb",
+     "text": "Senior/Staff Software Engineer - Machine Learning & System Optimization",
+     "hostedUrl": "https://jobs.lever.co/zoox/e1e3ddc4-b6cc-4873-87cf-bff2295109fb",
+     "createdAt": 1782855957955,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Boston, MA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "c03ac4b4-ad7b-4407-aaea-66ebc09ca579",
+     "text": "Senior/Staff Software Engineer - Ride and Fleet Services",
+     "hostedUrl": "https://jobs.lever.co/zoox/c03ac4b4-ad7b-4407-aaea-66ebc09ca579",
+     "createdAt": 1768237626737,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA",
+       "San Diego, CA"
+      ]
+     }
+    },
+    {
+     "id": "5ab0cc36-0d91-4acd-9cf3-c38a273293cb",
+     "text": "Senior/Staff Software Engineer - SRE, GitHub & CI/CD Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/zoox/5ab0cc36-0d91-4acd-9cf3-c38a273293cb",
+     "createdAt": 1780523437502,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA",
+       "San Diego, CA",
+       "Boston, MA"
+      ]
+     }
+    },
+    {
+     "id": "beeb6f55-0d41-4481-a5d8-18b1f9b6657b",
+     "text": "Senior/Staff Software Engineer, Core Connectivity",
+     "hostedUrl": "https://jobs.lever.co/zoox/beeb6f55-0d41-4481-a5d8-18b1f9b6657b",
+     "createdAt": 1794261533139,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "de43fa7a-1cf2-41b9-ba99-244f699e3870",
+     "text": "Senior/Staff Software Engineer, HPC",
+     "hostedUrl": "https://jobs.lever.co/zoox/de43fa7a-1cf2-41b9-ba99-244f699e3870",
+     "createdAt": 1786387833986,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Boston, MA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "d94592cf-cbc6-4966-9761-e7e07b40da3b",
+     "text": "Senior/Staff Software Engineer, ML Performance Optimization",
+     "hostedUrl": "https://jobs.lever.co/zoox/d94592cf-cbc6-4966-9761-e7e07b40da3b",
+     "createdAt": 1796764380218,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "2ae1f38f-1b7e-4ec1-8a20-cc3816f96878",
+     "text": "Senior/Staff Software Engineer, ML Training Optimization",
+     "hostedUrl": "https://jobs.lever.co/zoox/2ae1f38f-1b7e-4ec1-8a20-cc3816f96878",
+     "createdAt": 1792179944731,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "33225e1d-dd21-4ffe-b2bd-164d5a602457",
+     "text": "Senior/Staff Software-Hardware Integration Technical Program Manager - Autonomy",
+     "hostedUrl": "https://jobs.lever.co/zoox/33225e1d-dd21-4ffe-b2bd-164d5a602457",
+     "createdAt": 1792517156494,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "3557050a-a45c-4cf4-8c9b-0e4156e72626",
+     "text": "Senior/Staff Systems Engineer - System Safety Engineering and Analysis",
+     "hostedUrl": "https://jobs.lever.co/zoox/3557050a-a45c-4cf4-8c9b-0e4156e72626",
+     "createdAt": 1795463888805,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "94942f6a-46a9-43c3-8584-840158ec8cd6",
+     "text": "Senior/Staff Technical Product Manager, Agentic AI Transformation",
+     "hostedUrl": "https://jobs.lever.co/zoox/94942f6a-46a9-43c3-8584-840158ec8cd6",
+     "createdAt": 1794519341315,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "0d678716-71bd-496e-8188-470df42c22b7",
+     "text": "Senior/Staff Technical Product Manager, Operational Design Domain (ODD) Tools",
+     "hostedUrl": "https://jobs.lever.co/zoox/0d678716-71bd-496e-8188-470df42c22b7",
+     "createdAt": 1793297247471,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "4e861d9a-5ebc-4bc1-96df-b7ae1f41780e",
+     "text": "Senior/Staff Technical Program Manager -  Live Service Operations",
+     "hostedUrl": "https://jobs.lever.co/zoox/4e861d9a-5ebc-4bc1-96df-b7ae1f41780e",
+     "createdAt": 1783459896685,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "f93c451d-b9b0-4480-ad7e-4c4d410e4100",
+     "text": "Senior/Staff Technical Program Manager - Artificial Intelligence",
+     "hostedUrl": "https://jobs.lever.co/zoox/f93c451d-b9b0-4480-ad7e-4c4d410e4100",
+     "createdAt": 1761080529846,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "9e5326f4-d879-465f-8118-4584b1ba6018",
+     "text": "Senior/Staff Technical Program Manager - Automation & Scaling",
+     "hostedUrl": "https://jobs.lever.co/zoox/9e5326f4-d879-465f-8118-4584b1ba6018",
+     "createdAt": 1793995408869,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "c8894e25-83b0-4200-a2ab-9f5764bab7ae",
+     "text": "Senior/Staff Technical Program Manager - Autonomy Behaviors",
+     "hostedUrl": "https://jobs.lever.co/zoox/c8894e25-83b0-4200-a2ab-9f5764bab7ae",
+     "createdAt": 1787604630796,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "d5926930-cbe2-4cfc-b0a1-d2e8ea54e398",
+     "text": "Senior/Staff Technical Program Manager - City Launch & Growth",
+     "hostedUrl": "https://jobs.lever.co/zoox/d5926930-cbe2-4cfc-b0a1-d2e8ea54e398",
+     "createdAt": 1795454020689,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "84b7c9c7-1307-4f0c-a0f2-aab0c9b72335",
+     "text": "Senior/Staff Technical Program Manager - Core Autonomy Capabilities",
+     "hostedUrl": "https://jobs.lever.co/zoox/84b7c9c7-1307-4f0c-a0f2-aab0c9b72335",
+     "createdAt": 1774301806896,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "a5483274-c09e-4338-b2e4-cf0b373655d1",
+     "text": "Senior/Staff Technical Program Manager - Process and Tools",
+     "hostedUrl": "https://jobs.lever.co/zoox/a5483274-c09e-4338-b2e4-cf0b373655d1",
+     "createdAt": 1793913169356,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "edd3a8ae-bc78-49ac-a536-2033d7c02dd6",
+     "text": "Senior/Staff Technical Program Manager - Robot Platform",
+     "hostedUrl": "https://jobs.lever.co/zoox/edd3a8ae-bc78-49ac-a536-2033d7c02dd6",
+     "createdAt": 1779138963843,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "fa7b53e5-b6f4-4912-943c-d20155435180",
+     "text": "Senior/Staff Technical Program Manager - System Safety for Cross Functional Initiatives",
+     "hostedUrl": "https://jobs.lever.co/zoox/fa7b53e5-b6f4-4912-943c-d20155435180",
+     "createdAt": 1769797706799,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "20289d99-c867-4022-85a3-0c5a69a04faf",
+     "text": "Senior/Staff Technical Program Manager, Change Governance",
+     "hostedUrl": "https://jobs.lever.co/zoox/20289d99-c867-4022-85a3-0c5a69a04faf",
+     "createdAt": 1789405063073,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Hayward, CA"
+      ]
+     }
+    },
+    {
+     "id": "81acae8d-80ac-42ae-a60b-15a9efadd002",
+     "text": "Senior/Staff Wireless Systems Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/81acae8d-80ac-42ae-a60b-15a9efadd002",
+     "createdAt": 1796858569786,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "887c7590-e98d-4997-b85d-e3956381fd57",
+     "text": "Sensing and Perception System Safety Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/887c7590-e98d-4997-b85d-e3956381fd57",
+     "createdAt": 1788540967375,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "9fdd6600-099c-45e3-beab-f0ec7dbc296a",
+     "text": "Service Designer Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a",
+     "createdAt": 1794509934443,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "2f859d8b-3723-4d46-9517-24470f0a1c6c",
+     "text": "Shift / Team Lead, Fusion Center Operations (3rd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/2f859d8b-3723-4d46-9517-24470f0a1c6c",
+     "createdAt": 1791502764576,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "70df1de6-787b-4aed-834e-897addaddfea",
+     "text": "Shift / Team Lead, Fusion Center Operations (3rd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/70df1de6-787b-4aed-834e-897addaddfea",
+     "createdAt": 1795562305806,
+     "categories": {
+      "location": "Scottsdale, AZ",
+      "allLocations": [
+       "Scottsdale, AZ"
+      ]
+     }
+    },
+    {
+     "id": "55637d24-5d0a-4fd5-8c1d-95340e92ac5e",
+     "text": "Shift / Team Lead, Vehicle Deployment",
+     "hostedUrl": "https://jobs.lever.co/zoox/55637d24-5d0a-4fd5-8c1d-95340e92ac5e",
+     "createdAt": 1796878715468,
+     "categories": {
+      "location": "San Francisco, CA",
+      "allLocations": [
+       "San Francisco, CA",
+       "Las Vegas, NV"
+      ]
+     }
+    },
+    {
+     "id": "480a59de-7db7-47df-834b-240ea8833cca",
+     "text": "Shift / Team Lead, Vehicle Operations (3rd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/480a59de-7db7-47df-834b-240ea8833cca",
+     "createdAt": 1797020280805,
+     "categories": {
+      "location": "Houston, TX",
+      "allLocations": [
+       "Houston, TX"
+      ]
+     }
+    },
+    {
+     "id": "71070011-0edd-4911-af8f-feec6a8a8f2d",
+     "text": "Shift / Team Lead, Vehicle Operations (3rd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/71070011-0edd-4911-af8f-feec6a8a8f2d",
+     "createdAt": 1797272555401,
+     "categories": {
+      "location": "Atlanta, GA",
+      "allLocations": [
+       "Atlanta, GA"
+      ]
+     }
+    },
+    {
+     "id": "d3a7605d-7e6e-4361-bc00-04db50418c1e",
+     "text": "Software Development Engineer in Test",
+     "hostedUrl": "https://jobs.lever.co/zoox/d3a7605d-7e6e-4361-bc00-04db50418c1e",
+     "createdAt": 1791916945783,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "b7c1a78f-43b9-4142-bd71-97022a760750",
+     "text": "Software Engineer - Behavior Capabilities",
+     "hostedUrl": "https://jobs.lever.co/zoox/b7c1a78f-43b9-4142-bd71-97022a760750",
+     "createdAt": 1733174431764,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "c2abc555-0105-4eda-b9c9-5c9ee28703e7",
+     "text": "Software Engineer - C++ On-Vehicle Data",
+     "hostedUrl": "https://jobs.lever.co/zoox/c2abc555-0105-4eda-b9c9-5c9ee28703e7",
+     "createdAt": 1787700102533,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "71a2b465-11fb-49fa-b5f8-29757bc6bba6",
+     "text": "Software Engineer - Driving Behavior",
+     "hostedUrl": "https://jobs.lever.co/zoox/71a2b465-11fb-49fa-b5f8-29757bc6bba6",
+     "createdAt": 1778545199281,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "9176aa65-14e3-4f9d-98f9-e755e9777d67",
+     "text": "Software Engineer - Learned Trajectory Machine Learning Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/9176aa65-14e3-4f9d-98f9-e755e9777d67",
+     "createdAt": 1731003197878,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "8102c816-7ce1-49c8-8093-f46c8074652c",
+     "text": "Software Engineer - Mapping Data Software",
+     "hostedUrl": "https://jobs.lever.co/zoox/8102c816-7ce1-49c8-8093-f46c8074652c",
+     "createdAt": 1781816916176,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "6efb15a8-ebe0-4ffc-bcc6-1d8f8375dbee",
+     "text": "Software Engineer - Mission Planning",
+     "hostedUrl": "https://jobs.lever.co/zoox/6efb15a8-ebe0-4ffc-bcc6-1d8f8375dbee",
+     "createdAt": 1767996407836,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "7dd45151-9d8a-45a4-bb33-86fb88c1995d",
+     "text": "Software Engineer - Motion Planning",
+     "hostedUrl": "https://jobs.lever.co/zoox/7dd45151-9d8a-45a4-bb33-86fb88c1995d",
+     "createdAt": 1454958133535,
+     "categories": {
+      "commitment": "Full-time",
+      "department": "Software",
+      "location": "Foster City, CA",
+      "team": "Autonomy Software",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     },
+     "workplaceType": "hybrid",
+     "salaryRange": {
+      "currency": "USD",
+      "interval": "per-year-salary",
+      "min": 168000,
+      "max": 270000
+     },
+     "descriptionPlain": "On the Motion Planning team at Zoox, you’ll be dedicated to improving the driving behaviors of the robot on public roads. The Planner's job is to figure out where the robot is going and how to get there safely in situations as complex as those found in Downtown San Francisco or on the Las Vegas Strip.\n \nThis is a cutting-edge problem, which requires teamwork and collaboration across a broad set of experts spanning Planner, Perception, Prediction, Operations, and more. Together, you will create the next generation of algorithmic improvements to expand our robot’s ability to drive in some of the most complex situations found on public roads.\n \nSafety is foundational at Zoox, so you will take a measured approach – develop a principled modification to the Planner, test in simulation and on closed courses, and team up with our safety drivers for on-road testing. \n",
+     "additionalPlain": "About Zoox\nZoox is developing the first ground-up, fully autonomous vehicle fleet and the supporting ecosystem required to bring this technology to market. Sitting at the intersection of robotics, machine learning, and design, Zoox aims to provide the next generation of mobility-as-a-service in urban environments. We’re looking for top talent that shares our passion and wants to be part of a fast-moving and highly execution-oriented team.\n\nFollow us on LinkedIn\n\nAccommodations\nIf you need an accommodation to participate in the application or interview process please reach out to accommodations@zoox.com or your assigned recruiter.\n\nA Final Note:\nYou do not need to match every listed expectation to apply for this position. Here at Zoox, we know that diverse perspectives foster the innovation we need to be successful, and we are committed to building a team that encompasses a variety of backgrounds, experiences, and skills.\n",
+     "salaryDescriptionPlain": "Base Salary Range\n \nThere are three major components to compensation for this position: salary, Amazon Restricted Stock Units (RSUs), and Zoox Stock Appreciation Rights. A sign-on bonus may be offered as part of the compensation package. The listed range applies only to the base salary. Compensation will vary based on geographic location and level. Leveling, as well as positioning within a level, is determined by a range of factors, including, but not limited to, a candidate's relevant years of experience, domain knowledge, and interview performance. The salary range listed in this posting is representative of the range of levels Zoox is considering for this position.\n \nZoox also offers a comprehensive package of benefits, including paid time off (e.g. sick leave, vacation, bereavement), unpaid time off, Zoox Stock Appreciation Rights, Amazon RSUs, health insurance, long-term care insurance, long-term and short-term disability insurance, and life insurance.\n",
+     "lists": [
+      {
+       "text": "In this role, you will:",
+       "content": "\n<li>Create principled algorithmic improvements to specific areas of driving behavior and implement those changes in our code base.</li>\n<li>Use our extensive backend tooling to test your changes across many different driving situations at the press of a button.</li>\n<li>Lead on-vehicle drive reviews to generate actionable feedback on driving performance. Use this experience to help the team learn and make improvements.&nbsp;</li>\n<li>Attend conferences and survey literature to stay informed on the most recent developments in the fields of Robotics and Motion Planning.</li>\n<li>Write and file patents for novel technologies you develop.</li>\n"
+      },
+      {
+       "text": "Qualifications",
+       "content": "\n<li>Master's degree in Computer Science or related field and relevant experience</li>\n<li>Fluency in C++</li>\n<li>Understanding of configuration spaces and a variety of planning techniques (A*, RRTs, PRMs, etc.)</li>\n<li>Demonstrated ability to create real-time motion planning algorithms</li>\n"
+      },
+      {
+       "text": "Bonus Qualifications",
+       "content": "\n<li>Significant contributions to geometric- and/or sampling-based planning algorithms</li>\n<li>Experience with autonomous robots and machine learning or data-driven development processes</li>\n<li>Experience with ROS, pose estimation, SLAM, probabilistic filtering, 3D data, or CUDA</li>\n"
+      }
+     ]
+    },
+    {
+     "id": "c8bf3861-22f7-4c78-a055-f173dbdaf452",
+     "text": "Software Engineer - Perception Metrics Platform",
+     "hostedUrl": "https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452",
+     "createdAt": 1796675988528,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Boston, MA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "978e36ef-e8e9-4874-ade6-f33a80e46309",
+     "text": "Software Engineer - Pipeline Infrastructure & Integration",
+     "hostedUrl": "https://jobs.lever.co/zoox/978e36ef-e8e9-4874-ade6-f33a80e46309",
+     "createdAt": 1788885986523,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "2783987b-5ab8-4447-a9e4-77745439e7ba",
+     "text": "Software Engineer - Ride and Fleet Services",
+     "hostedUrl": "https://jobs.lever.co/zoox/2783987b-5ab8-4447-a9e4-77745439e7ba",
+     "createdAt": 1778557391859,
+     "categories": {
+      "location": "San Diego, CA",
+      "allLocations": [
+       "San Diego, CA",
+       "Seattle, WA",
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "94b5b4a5-257a-43d8-96bb-8dccd6d690f0",
+     "text": "Software Engineer - Road Network Tools",
+     "hostedUrl": "https://jobs.lever.co/zoox/94b5b4a5-257a-43d8-96bb-8dccd6d690f0",
+     "createdAt": 1742927056355,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "6da52aa7-0ccb-48d0-af25-0889f41ddee5",
+     "text": "Software Engineer - Robot Software Infrastructure",
+     "hostedUrl": "https://jobs.lever.co/zoox/6da52aa7-0ccb-48d0-af25-0889f41ddee5",
+     "createdAt": 1788887190214,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "88f6cb68-1534-44af-80db-10e43c203520",
+     "text": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
+     "createdAt": 1793400897859,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "8b32157b-ab44-4078-85ea-1d8d7b747a20",
+     "text": "Software Engineer Intern, Software Systems [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
+     "createdAt": 1793401565895,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "91ff6263-49fb-421e-860f-36e7b9bae784",
+     "text": "Software Engineer, ML Training Optimization",
+     "hostedUrl": "https://jobs.lever.co/zoox/91ff6263-49fb-421e-860f-36e7b9bae784",
+     "createdAt": 1792180151948,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "15b6716e-5b08-4e04-a0c7-00532b82fa69",
+     "text": "Software Engineer, Vehicle Deployment",
+     "hostedUrl": "https://jobs.lever.co/zoox/15b6716e-5b08-4e04-a0c7-00532b82fa69",
+     "createdAt": 1793900260425,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "8df66250-f2bd-4e4f-a807-239916ce84e6",
+     "text": "Software Engineering Manager - Service Platform",
+     "hostedUrl": "https://jobs.lever.co/zoox/8df66250-f2bd-4e4f-a807-239916ce84e6",
+     "createdAt": 1752001362870,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3",
+     "text": "Software Systems Engineer - Software Health and Complexity",
+     "hostedUrl": "https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3",
+     "createdAt": 1796933785464,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "01ff8f1c-eda8-4c45-9cca-b4461d8757d5",
+     "text": "Staff / Senior Staff Machine Learning Engineer - Collision Avoidance System",
+     "hostedUrl": "https://jobs.lever.co/zoox/01ff8f1c-eda8-4c45-9cca-b4461d8757d5",
+     "createdAt": 1793811931885,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "67e21fab-c93e-45c3-b54a-ae95056dbcdc",
+     "text": "Staff Chassis Engineer, Steering and Braking Actuation",
+     "hostedUrl": "https://jobs.lever.co/zoox/67e21fab-c93e-45c3-b54a-ae95056dbcdc",
+     "createdAt": 1791414461112,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "86b340fe-0d63-4f03-9aec-72b958f96c7f",
+     "text": "Staff Chassis Engineer, Steering and Braking Actuation",
+     "hostedUrl": "https://jobs.lever.co/zoox/86b340fe-0d63-4f03-9aec-72b958f96c7f",
+     "createdAt": 1793926378813,
+     "categories": {
+      "location": "Banbury, UK",
+      "allLocations": [
+       "Banbury, UK"
+      ]
+     }
+    },
+    {
+     "id": "2ec7b1be-46f6-420d-b582-e565fe4f6b3e",
+     "text": "Staff Compute Systems Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/2ec7b1be-46f6-420d-b582-e565fe4f6b3e",
+     "createdAt": 1789490679438,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "9f30b1a9-9637-431b-ad46-83ba696108bd",
+     "text": "Staff Logistics Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/9f30b1a9-9637-431b-ad46-83ba696108bd",
+     "createdAt": 1791415527699,
+     "categories": {
+      "location": "Hayward, CA",
+      "allLocations": [
+       "Hayward, CA"
+      ]
+     }
+    },
+    {
+     "id": "9945ef61-1c15-4cf1-9734-b65944c73757",
+     "text": "Staff Network Security Architect",
+     "hostedUrl": "https://jobs.lever.co/zoox/9945ef61-1c15-4cf1-9734-b65944c73757",
+     "createdAt": 1780520350651,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "ccddfb39-ba95-485c-b18e-b9c3cb08dcec",
+     "text": "Staff Program Manager, Executive Operations & Strategy",
+     "hostedUrl": "https://jobs.lever.co/zoox/ccddfb39-ba95-485c-b18e-b9c3cb08dcec",
+     "createdAt": 1792538568766,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "986356fb-ae25-4ddc-bdb5-c72f08f9b505",
+     "text": "Staff Restraints Engineer, Trim and Lighting",
+     "hostedUrl": "https://jobs.lever.co/zoox/986356fb-ae25-4ddc-bdb5-c72f08f9b505",
+     "createdAt": 1796685818326,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "6f987774-9331-46fa-991a-0e01e0c69282",
+     "text": "Staff Software Engineer - GPU System Software, Onboard Execution",
+     "hostedUrl": "https://jobs.lever.co/zoox/6f987774-9331-46fa-991a-0e01e0c69282",
+     "createdAt": 1793816026283,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA",
+       "Boston, MA",
+       "Seattle, WA"
+      ]
+     }
+    },
+    {
+     "id": "4c616be1-4d0c-42fc-9413-cc78b2f8df20",
+     "text": "Staff Software Engineer – Cloud & Embedded Systems Configuration",
+     "hostedUrl": "https://jobs.lever.co/zoox/4c616be1-4d0c-42fc-9413-cc78b2f8df20",
+     "createdAt": 1796763513234,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "fd2dfb61-b04c-4489-85ee-f55389c11126",
+     "text": "Staff Systems Engineer, Simulation Systems Verification and Validation Lead",
+     "hostedUrl": "https://jobs.lever.co/zoox/fd2dfb61-b04c-4489-85ee-f55389c11126",
+     "createdAt": 1793394160268,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "4258cd55-95e1-424e-9fe6-edbec8235281",
+     "text": "Staff Technical Program Manager - Compute Hardware",
+     "hostedUrl": "https://jobs.lever.co/zoox/4258cd55-95e1-424e-9fe6-edbec8235281",
+     "createdAt": 1789489722052,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "04519598-88f3-4494-bc0e-755fd7c48342",
+     "text": "Staff Vehicle Attributes Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/04519598-88f3-4494-bc0e-755fd7c48342",
+     "createdAt": 1784652969504,
+     "categories": {
+      "location": "Banbury, UK",
+      "allLocations": [
+       "Banbury, UK"
+      ]
+     }
+    },
+    {
+     "id": "33ff94ab-ec61-4c17-9651-2286d74a7ca8",
+     "text": "Strategic Sourcing Manager",
+     "hostedUrl": "https://jobs.lever.co/zoox/33ff94ab-ec61-4c17-9651-2286d74a7ca8",
+     "createdAt": 1711402377056,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "a1e4ce53-12b7-440c-b222-c1b598384c31",
+     "text": "Strategic Sourcing Manager, Battery",
+     "hostedUrl": "https://jobs.lever.co/zoox/a1e4ce53-12b7-440c-b222-c1b598384c31",
+     "createdAt": 1791391174993,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "80d07c0a-731c-45df-bb69-4ee5e18ea1b0",
+     "text": "Strategic Sourcing Manager, Mechanical Components",
+     "hostedUrl": "https://jobs.lever.co/zoox/80d07c0a-731c-45df-bb69-4ee5e18ea1b0",
+     "createdAt": 1791391441389,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
+     "text": "Supply Chain AI Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
+     "createdAt": 1795216503935,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "878b7756-0d92-40e5-8f49-f46b075944b1",
+     "text": "Sustainability Program Manager",
+     "hostedUrl": "https://jobs.lever.co/zoox/878b7756-0d92-40e5-8f49-f46b075944b1",
+     "createdAt": 1797005630842,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "be2e8cfd-c908-49f9-a618-b6369fc3e7f2",
+     "text": "Sustaining Engineer, Body & Closure Systems",
+     "hostedUrl": "https://jobs.lever.co/zoox/be2e8cfd-c908-49f9-a618-b6369fc3e7f2",
+     "createdAt": 1791308977252,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "442845d1-33b0-4801-a553-7fd9b806e46f",
+     "text": "Systems & Safety Engineering Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
+     "createdAt": 1794511146708,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "896f37b9-80b7-4077-a937-e499151ce5f2",
+     "text": "Systems Security Engineer - Quantitative Risk Assessment",
+     "hostedUrl": "https://jobs.lever.co/zoox/896f37b9-80b7-4077-a937-e499151ce5f2",
+     "createdAt": 1785959065186,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "e1f6143d-a18d-4d92-ad6c-fb2cd661609e",
+     "text": "Systems Test Engineer, System Behavior Analysis",
+     "hostedUrl": "https://jobs.lever.co/zoox/e1f6143d-a18d-4d92-ad6c-fb2cd661609e",
+     "createdAt": 1789754813094,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "769beb83-d5a1-4377-a629-074b4fc9cf33",
+     "text": "Team Lead, Ground Operations (2nd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/769beb83-d5a1-4377-a629-074b4fc9cf33",
+     "createdAt": 1797376179670,
+     "categories": {
+      "location": "Los Angeles, CA",
+      "allLocations": [
+       "Los Angeles, CA"
+      ]
+     }
+    },
+    {
+     "id": "7e869fac-be5b-4587-a05c-37cb6be4dc50",
+     "text": "Team Lead, Ground Operations (2nd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/7e869fac-be5b-4587-a05c-37cb6be4dc50",
+     "createdAt": 1797462030422,
+     "categories": {
+      "location": "Miami, FL",
+      "allLocations": [
+       "Miami, FL"
+      ]
+     }
+    },
+    {
+     "id": "e3a7ca8b-baf9-4b8e-9f78-6a934682912a",
+     "text": "Team Lead, Ground Operations (2nd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/e3a7ca8b-baf9-4b8e-9f78-6a934682912a",
+     "createdAt": 1797468234608,
+     "categories": {
+      "location": "Phoenix, AZ",
+      "allLocations": [
+       "Phoenix, AZ"
+      ]
+     }
+    },
+    {
+     "id": "eec561d0-52d7-4934-bd94-d62689933b1e",
+     "text": "Team Lead, Ground Operations (2nd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/eec561d0-52d7-4934-bd94-d62689933b1e",
+     "createdAt": 1797272917711,
+     "categories": {
+      "location": "Atlanta, GA",
+      "allLocations": [
+       "Atlanta, GA"
+      ]
+     }
+    },
+    {
+     "id": "714021f6-b6fe-48c6-bd0c-cc579ee938b9",
+     "text": "Team Lead, Ground Operations (3rd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/714021f6-b6fe-48c6-bd0c-cc579ee938b9",
+     "createdAt": 1791227092902,
+     "categories": {
+      "commitment": "Full-time",
+      "department": "Fleet Operations",
+      "location": "Dallas, TX",
+      "team": "Base Operations",
+      "allLocations": [
+       "Dallas, TX"
+      ]
+     },
+     "workplaceType": "onsite",
+     "salaryRange": {
+      "min": 40,
+      "max": 63,
+      "currency": "USD",
+      "interval": "per-hour-wage"
+     },
+     "descriptionPlain": "As the Team Lead for Ground Operations (3rd Shift), you will drive operational excellence by leading overnight fleet maintenance, rework, and mission readiness activities. Service efficiency and comprehensive fleet preparedness are key drivers of our success, making this role critical to ensuring that vehicle maintenance, reworks, and fleet readiness activities are optimized overnight during low-demand periods. You will be responsible for the holistic readiness of our vehicle fleet, ensuring maximum fleet uptime and vehicle availability for daytime operations.\nIn this technical leadership role, you will ensure vehicles are configured, maintained, and prepared for service, while shaping a positive workshop and depot culture. You will lead a team of skilled vehicle technicians and readiness and response associates on the overnight shift. By optimizing workflows and taking ownership of mission-critical readiness targets, you will act as a strategic partner to cross-functional teams, translating high-level operational goals into actionable plans for your 3rd-shift crew.\nShift: Sunday - Thursday, 10pm - 6am\n",
+     "additionalPlain": "",
+     "salaryDescriptionPlain": "Base Salary Range\n \nThere are three major components to compensation for this position: salary, Amazon Restricted Stock Units (RSUs), and Zoox Stock Appreciation Rights. A sign-on bonus may be offered as part of the compensation package. The listed range applies only to the base salary. Compensation will vary based on geographic location and level. Leveling, as well as positioning within a level, is determined by a range of factors, including, but not limited to, a candidate's relevant years of experience, domain knowledge, and interview performance. The salary range listed in this posting is representative of the range of levels Zoox is considering for this position.\n \nZoox also offers a comprehensive package of benefits, including paid time off (e.g. sick leave, vacation, bereavement), unpaid time off, Zoox Stock Appreciation Rights, Amazon RSUs, health insurance, long-term care insurance, long-term and short-term disability insurance, and life insurance.\n",
+     "lists": [
+      {
+       "text": "In this role, you will:",
+       "content": "<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n\n<li>Strategic Leadership &amp; Team Culture\n\n</li><li>Overnight Shift Leadership: Provide direct leadership, coaching, and mentorship to both technical staff and contract personnel during the 3rd shift.</li>\n<li>Team Development: Engage in the recruiting, hiring, onboarding, and training of workshop personnel. Foster a high-performance culture centered on accountability, safety, and continuous improvement.</li>\n<li>Resource Management: Assist in creating and managing employee and contractor schedules, including time-off.</li>\n<li>Performance Tracking: Support the tracking of Key Performance Indicators (KPIs) to measure individual and team performance, providing consistent feedback to help your team achieve its mission.</li>\n<li>Continuous Process Improvement: Identify bottlenecks in overnight workflows and implement lean methodologies to streamline maintenance, repair, and fleet readiness processes, driving ongoing operational efficiency.</li>\n\n\n<li>Technical Execution &amp; Maintenance\n\n</li><li>Overnight Maintenance Optimization: Lead vehicle maintenance and rework activities during low-demand periods to maximize daytime vehicle availability and service efficiency.</li>\n<li>Technical Escalation: Serve as the primary escalation point for complex technical issues, ensuring all work meets rigorous internal quality standards.</li>\n<li>Data-Driven Operations: Support the analysis, documentation, and reporting of fleet data to aid in root cause analysis on component and vehicle-level issues, preventing future downtime.</li>\n<li>Safety Stewardship: Enforce all health and safety policies in the workshop. Ensure the facility remains clean, organized, and free of hazardous materials in accordance with company and OSHA guidelines.</li>\n\n\n<li>Mission Readiness &amp; Logistics\n\n</li><li>Software Deployment: Ensure the correct software and firmware are deployed to the right vehicles at the right time to support morning operations.</li>\n<li>Pre-Mission Checks &amp; Ingest: Direct the ingest of vehicles, conduct rigorous pre-mission checks, and ensure the completion of readiness checklists for the first shift.</li>\n<li>Logistical Support: Oversee the logistical movement and storage of vehicles to ensure seamless shift transitions.</li>\n<li>Vehicle Operations: Manually drive and maneuver autonomous and auxiliary vehicles when needed to support readiness workflows and yard logistics.</li>\n<li>Multi-Site Support: Support team and vehicle fleet operations across multiple sites within the geo, coordinating across different Mission Readiness and Base Operations locations as operations scale.</li>\n\n\n\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>"
+      },
+      {
+       "text": "Qualifications",
+       "content": "<div>\n<div>\n<div>\n<div>\n<div>\n\n<li>5+ years of hands-on automotive technician experience combined with 2+ years of people leadership or supervisory experience.</li>\n<li>Willingness and ability to lead overnight operations (3rd shift).</li>\n<li>Extensive knowledge of automotive maintenance methods, diagnostic methods, parts, and tools, including high proficiency in CAN/LIN architecture, wiring diagrams, and soldering.</li>\n<li>Proven ability to quickly learn technical subjects.</li>\n<li>Excellent written and verbal communication skills; must be honest, responsible, and capable of translating technical details for cross-functional stakeholders.</li>\n<li>Demonstrated ability to manage time, multitask, and drive priorities effectively in a fast-paced, ambiguous startup environment.</li>\n<li>Clean driving record and the ability to travel locally and nationally (less than 20%).</li>\n\n</div>\n</div>\n</div>\n</div>\n</div>"
+      },
+      {
+       "text": "Bonus Qualifications",
+       "content": "<div>\n<div>\n<div>\n<div>\n<div>\n\n<li>Bachelor's degree in a technical or business field, or a Technical trade school certificate / Associate Degree in automotive repair.</li>\n<li>Strong understanding of electric vehicle architecture and high-voltage systems.</li>\n<li>Experience in a fast-paced service environment.</li>\n<li>Familiarity with Lean, Six Sigma, or other continuous improvement methodologies.</li>\n\n</div>\n</div>\n</div>\n</div>\n</div>"
+      }
+     ]
+    },
+    {
+     "id": "066512a6-d034-4a56-8228-4789fbd5bf7f",
+     "text": "Team Lead, Readiness & Response (2nd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/066512a6-d034-4a56-8228-4789fbd5bf7f",
+     "createdAt": 1794954272610,
+     "categories": {
+      "location": "San Francisco, CA",
+      "allLocations": [
+       "San Francisco, CA"
+      ]
+     }
+    },
+    {
+     "id": "540e1b23-9c86-48e1-a5a9-351b3ad60523",
+     "text": "Team Lead, Vehicle Operations (1st Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/540e1b23-9c86-48e1-a5a9-351b3ad60523",
+     "createdAt": 1797456067487,
+     "categories": {
+      "location": "San Francisco, CA",
+      "allLocations": [
+       "San Francisco, CA"
+      ]
+     }
+    },
+    {
+     "id": "20db2c77-edc0-4a33-a98b-204419333310",
+     "text": "Team Lead, Vehicle Operations (2nd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/20db2c77-edc0-4a33-a98b-204419333310",
+     "createdAt": 1797457467094,
+     "categories": {
+      "location": "San Diego, CA",
+      "allLocations": [
+       "San Diego, CA"
+      ]
+     }
+    },
+    {
+     "id": "363b7594-9506-40e9-9606-2b5fa1ca9970",
+     "text": "Team Lead, Vehicle Operations (2nd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/363b7594-9506-40e9-9606-2b5fa1ca9970",
+     "createdAt": 1797019681892,
+     "categories": {
+      "location": "Houston, TX",
+      "allLocations": [
+       "Houston, TX"
+      ]
+     }
+    },
+    {
+     "id": "a9d01083-406f-4517-8312-d1e6eb438f92",
+     "text": "Team Lead, Vehicle Operations (2nd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/a9d01083-406f-4517-8312-d1e6eb438f92",
+     "createdAt": 1797375491085,
+     "categories": {
+      "location": "Los Angeles, CA",
+      "allLocations": [
+       "Los Angeles, CA"
+      ]
+     }
+    },
+    {
+     "id": "5744993a-0ce1-466e-97df-35e7256047f8",
+     "text": "Team Lead, Vehicle Operations (3rd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/5744993a-0ce1-466e-97df-35e7256047f8",
+     "createdAt": 1797457629486,
+     "categories": {
+      "location": "San Diego, CA",
+      "allLocations": [
+       "San Diego, CA"
+      ]
+     }
+    },
+    {
+     "id": "af58310e-4041-4363-a3cc-e4e1338e167a",
+     "text": "Team Lead, Vehicle Operations (3rd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/af58310e-4041-4363-a3cc-e4e1338e167a",
+     "createdAt": 1797468596799,
+     "categories": {
+      "location": "Phoenix, AZ",
+      "allLocations": [
+       "Phoenix, AZ"
+      ]
+     }
+    },
+    {
+     "id": "2a958af6-aa18-4bf3-b7b1-bd0d557dd2ba",
+     "text": "Team Lead, Vehicle Technicians (1st Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/2a958af6-aa18-4bf3-b7b1-bd0d557dd2ba",
+     "createdAt": 1797375763264,
+     "categories": {
+      "location": "Los Angeles, CA",
+      "allLocations": [
+       "Los Angeles, CA"
+      ]
+     }
+    },
+    {
+     "id": "80d8492a-0cf3-41d8-b381-5c0014874e59",
+     "text": "Team Lead, Vehicle Technicians (1st Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/80d8492a-0cf3-41d8-b381-5c0014874e59",
+     "createdAt": 1793641984890,
+     "categories": {
+      "location": "San Francisco, CA",
+      "allLocations": [
+       "San Francisco, CA"
+      ]
+     }
+    },
+    {
+     "id": "d2e5385e-4ea1-41eb-8160-15bab47aad91",
+     "text": "Team Lead, Vehicle Technicians (2nd Shift)",
+     "hostedUrl": "https://jobs.lever.co/zoox/d2e5385e-4ea1-41eb-8160-15bab47aad91",
+     "createdAt": 1796334019308,
+     "categories": {
+      "location": "San Francisco, CA",
+      "allLocations": [
+       "San Francisco, CA"
+      ]
+     }
+    },
+    {
+     "id": "92aa7d9b-2a89-4e3e-b48e-7b2fc5fa1e9e",
+     "text": "Technical Program Manager - Body & Closures",
+     "hostedUrl": "https://jobs.lever.co/zoox/92aa7d9b-2a89-4e3e-b48e-7b2fc5fa1e9e",
+     "createdAt": 1789422061283,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "5c373b68-b18b-45ef-b69e-7c0f8e578b57",
+     "text": "Technical Program Manager - Product Software",
+     "hostedUrl": "https://jobs.lever.co/zoox/5c373b68-b18b-45ef-b69e-7c0f8e578b57",
+     "createdAt": 1779313782178,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "42bb084b-e5a0-47d7-bdf7-90a24026e4c5",
+     "text": "Technical Program Manager - System Behavior Analysis",
+     "hostedUrl": "https://jobs.lever.co/zoox/42bb084b-e5a0-47d7-bdf7-90a24026e4c5",
+     "createdAt": 1790377321821,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "0a22d356-f7f7-4374-b393-55637772edda",
+     "text": "Technical Program Manager, PMO - Test Fleet Program (Contract)",
+     "hostedUrl": "https://jobs.lever.co/zoox/0a22d356-f7f7-4374-b393-55637772edda",
+     "createdAt": 1781817435401,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "f5433da0-81fe-48bb-80f1-0bac539d4a02",
+     "text": "Technical Sourcer (Contract)",
+     "hostedUrl": "https://jobs.lever.co/zoox/f5433da0-81fe-48bb-80f1-0bac539d4a02",
+     "createdAt": 1767901762501,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "6a2a0d85-f466-4177-8236-eac6e2df2e93",
+     "text": "UX Designer Intern [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93",
+     "createdAt": 1794880791036,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
+     "text": "UX Researcher Intern, Rider Experience [Summer 2027]",
+     "hostedUrl": "https://jobs.lever.co/zoox/0bb7b3e0-d003-4c08-a00e-c21f6a697c6d",
+     "createdAt": 1796770425483,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "25fd2c27-0837-48fa-80c7-21e2e2bad024",
+     "text": "Validation Engineer, Feature Integration",
+     "hostedUrl": "https://jobs.lever.co/zoox/25fd2c27-0837-48fa-80c7-21e2e2bad024",
+     "createdAt": 1790274184733,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "5a4eb127-a3fd-4927-8f71-0cb06bcc44da",
+     "text": "Vehicle Program Analyst",
+     "hostedUrl": "https://jobs.lever.co/zoox/5a4eb127-a3fd-4927-8f71-0cb06bcc44da",
+     "createdAt": 1792172021936,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "90325b3d-1571-4e7f-8bfd-986edb593e2f",
+     "text": "Vehicle Safety - Occupant Protection Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/90325b3d-1571-4e7f-8bfd-986edb593e2f",
+     "createdAt": 1790288682801,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    },
+    {
+     "id": "5b0c4c1d-9308-4809-995a-223161fb5068",
+     "text": "Wireless Firmware Validation Engineer",
+     "hostedUrl": "https://jobs.lever.co/zoox/5b0c4c1d-9308-4809-995a-223161fb5068",
+     "createdAt": 1787784575384,
+     "categories": {
+      "location": "Foster City, CA",
+      "allLocations": [
+       "Foster City, CA"
+      ]
+     }
+    }
+   ]
+  }
+ }
+}
