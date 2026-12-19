@@ -49,15 +49,19 @@ Open source under the MIT license: https://github.com/c-tonneslan/first-posted
 
 ### Images
 
-The screenshots in [`screenshots/`](screenshots/) are real captures from the end-to-end test (`npm run e2e`): the unpacked extension in Chrome for Testing on live job pages. They are 2560 px wide at 2x scale and not yet cropped to the store's 1280×800 slot; crop or pad them before uploading. Suggested order:
+All in [`docs/store/`](store/), at the exact sizes the store asks for, as 24-bit PNG with no alpha channel. The screenshots are real captures of the unpacked extension in Chrome for Testing on live job pages, in a light color scheme, with a caption band added on top; the promo tiles are built from crops of the same real panel. Regenerate them with `npm run store-images` (`e2e/store.mjs`), which picks live postings from the APIs on every run, the same way the e2e test does, so the jobs and numbers change over time.
 
-| Store slot | File | Shows |
-| --- | --- | --- |
-| Screenshot 1 | `screenshots/greenhouse.png` | A long-open Greenhouse job with same-title postings and a batch-edit note |
-| Screenshot 2 | `screenshots/lever.png` | A Lever posting created years ago, with salaryRange |
-| Screenshot 3 | `screenshots/ashby.png` | An Ashby posting with compensation |
-| Screenshot 4 | `screenshots/toolbar-embedded.png` | The toolbar button on a company career page that embeds Greenhouse |
-| Screenshot 5 | `screenshots/options.png` | The options page |
+| Store slot | File | Size | Shows |
+| --- | --- | --- | --- |
+| Screenshot 1 | `store/1-greenhouse.png` | 1280×800 | A long-open Greenhouse job (Anthropic) with 6 same-title postings and a batch-edit note |
+| Screenshot 2 | `store/2-lever.png` | 1280×800 | A Lever posting (Zoox) created in 2016, with its salaryRange and another level of the same role |
+| Screenshot 3 | `store/3-ashby.png` | 1280×800 | An Ashby posting (Linear) with compensation and a same-title posting |
+| Screenshot 4 | `store/4-toolbar.png` | 1280×800 | The toolbar button on careers.airbnb.com, which embeds a Greenhouse application |
+| Screenshot 5 | `store/5-options.png` | 1280×800 | The options page |
+| Small promo tile | `store/promo-small-440x280.png` | 440×280 | Icon, name, and the real verdict, age and summary |
+| Marquee promo tile | `store/promo-marquee-1400x560.png` | 1400×560 | Icon, name, tagline, and the real Greenhouse panel |
+
+Upload the screenshots in that order. The numbers in them are whatever the APIs returned on the day they were captured (2026-12-19). The job pages in screenshots 1 to 4 are zoomed to 115% so the panel's text is readable at store size, except the Lever page, which is captured at 100% because its fixed header and large title wouldn't fit otherwise (its text is already 16px).
 
 **Icon**: `public/icons/icon-128.png`
 

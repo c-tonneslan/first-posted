@@ -255,6 +255,7 @@ flowchart LR
 | `npm run lint` / `npm run typecheck` | ESLint, `tsc --noEmit` |
 | `npm run check` | All four of the above |
 | `npm run e2e` | Build, launch Chrome for Testing in new headless mode with the extension loaded, pick live postings from each API, open their job pages, check the panel against the API's dates and counts, click the toolbar button on two company career sites and a page with no job, and write the screenshots in `docs/screenshots/` |
+| `npm run store-images` | Build, then capture the Chrome Web Store screenshots and promo tiles into `docs/store/` from live job pages (see [docs/STORE_LISTING.md](docs/STORE_LISTING.md#images)) |
 | `npm run record-fixtures` | Re-record `test/fixtures/` from the live APIs (`npm run record-fixtures -- greenhouse/anthropic` for one board) |
 | `npm run icons` | Rasterize `assets/icon.svg` into `public/icons/` |
 | `npm run zip` | Package `dist/` as `first-posted-v<version>.zip` |
