@@ -118,6 +118,11 @@ function createHost(m: Mounted): HostEl {
   el.dataset.key = m.key;
   el.dataset.placement = m.placement;
   el.dataset.origin = m.origin;
+  // Inline, so page CSS that happens to match a div here can't move or squash the panel.
+  el.style.cssText =
+    m.placement === 'inline'
+      ? 'display:block;margin:20px 0 8px;max-width:640px;height:auto;line-height:normal;'
+      : 'display:block;position:fixed;right:16px;bottom:16px;z-index:2147483646;width:min(400px, calc(100vw - 32px));height:auto;margin:0;';
   const root = el.attachShadow({ mode: 'open' });
   const style = document.createElement('style');
   style.textContent = STYLES;
@@ -160,6 +165,8 @@ interface Slot {
   insert(el: HTMLElement): void;
   /** Element whose font and color the panel copies. */
   reference: Element;
+  /** Left offset in px so the panel lines up with the title. */
+  indent?: number;
 }
 
 /** Where the panel goes on each job board: right under the title block. */
@@ -181,7 +188,10 @@ function findSlot(ref: JobRef | null): Slot | null {
     const h1 = document.querySelector('h1.ashby-job-posting-heading');
     // The title sits in a fixed-height wrapper; the panel goes after the wrapper, not inside it.
     const wrapper = h1?.parentElement;
-    if (h1 && wrapper) return { insert: (el) => wrapper.after(el), reference: wrapper.parentElement?.querySelector('[class*="_details"]') ?? h1 };
+    if (h1 && wrapper) {
+      const indent = Math.max(0, Math.round(h1.getBoundingClientRect().left - (wrapper.parentElement ?? wrapper).getBoundingClientRect().left));
+      return { insert: (el) => wrapper.after(el), reference: wrapper.parentElement?.querySelector('[class*="_details"]') ?? h1, indent };
+    }
   }
   return null;
 }
@@ -210,6 +220,7 @@ function mount(ref: JobRef | null, origin: Mounted['origin'], initial?: LoadStat
   const el = createHost(mounted);
   if (slot) {
     theme(el, slot.reference);
+    if (slot.indent) el.style.marginLeft = `${slot.indent}px`;
     slot.insert(el);
   } else {
     theme(el, document.body);

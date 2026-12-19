@@ -1,5 +1,6 @@
 /**
- * Shadow-DOM styles. The host element carries the page's own font, text color
+ * Shadow-DOM styles. The host's own layout (margin, width, fixed position) is
+ * set as inline styles in index.ts so page stylesheets can't override it. The host element carries the page's own font, text color
  * and background (read from the job header at mount time) as custom
  * properties, and `data-mode="dark"` when that background is dark. Borders
  * and muted text are mixed from the text color, so the panel sits naturally on
@@ -23,9 +24,17 @@ export const STYLES = /* css */ `
   --fp-long: #bc4c00;
   --fp-long-bg: #fff1e5;
   --fp-shadow: 0 1px 3px rgba(31, 35, 40, 0.12), 0 8px 24px rgba(66, 74, 83, 0.12);
+}
+/* Typography lives on .card, inside the shadow root: rules from the page that
+   match the host element beat :host rules (Ashby sets line-height: 0 on the
+   container the panel sits in), but they can't reach in here. */
+.card {
   font-family: var(--fp-font);
   font-size: 14px;
+  font-weight: 400;
   line-height: 1.5;
+  letter-spacing: normal;
+  text-align: left;
   color: var(--fp-fg);
 }
 :host([data-mode='dark']) {
