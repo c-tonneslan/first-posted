@@ -66,8 +66,10 @@ export type VerdictKind = 'fresh' | 'open-a-while' | 'long-open' | 'unknown';
 export interface Verdict {
   kind: VerdictKind;
   label: string;
-  /** One factual sentence. */
+  /** A few short factual sentences, starting with the posting age. */
   summary: string;
+  /** The sentences after the first, for the panel, where the age is already the headline. */
+  facts: string[];
 }
 
 export interface UpdateInfo {

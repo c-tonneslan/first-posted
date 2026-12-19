@@ -59,6 +59,9 @@ describe('verdict thresholds', () => {
     });
     expect(v.summary).toBe('First posted 247 days ago. 2 other open postings have the same title. 1 posting under another title is the same Greenhouse job. Updated 246 days after it was first posted.');
     expect(v.summary).not.toMatch(/fake|ghost|scam/i);
+    // The panel shows the age as its headline and only the remaining sentences below it.
+    expect(v.facts).toEqual(['2 other open postings have the same title.', '1 posting under another title is the same Greenhouse job.', 'Updated 246 days after it was first posted.']);
+    expect(verdictFor('lever', 10, [], null).facts).toEqual([]);
   });
 
   it('has an explicit unknown state', () => {

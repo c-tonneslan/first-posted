@@ -95,7 +95,7 @@ export function postedPhrase(ats: Ats, days: number): string {
 
 export function verdictFor(ats: Ats, ageDays: number | null, duplicates: DuplicatePosting[], update: UpdateInfo | null): Verdict {
   if (ageDays === null) {
-    return { kind: 'unknown', label: 'Age unknown', summary: 'The API returned no posting date for this job.' };
+    return { kind: 'unknown', label: 'Age unknown', summary: 'The API returned no posting date for this job.', facts: [] };
   }
   const sentences = [`${postedPhrase(ats, ageDays)}.`];
   const sameTitle = duplicates.filter((d) => d.reason === 'same-title').length;
@@ -106,8 +106,9 @@ export function verdictFor(ats: Ats, ageDays: number | null, duplicates: Duplica
   else if (sameOpening > 1) sentences.push(`${sameOpening} postings under other titles are the same Greenhouse job.`);
   if (update?.refreshed) sentences.push(`Updated ${update.daysAfterPosted.toLocaleString('en-US')} days after it was first posted.`);
   const summary = sentences.join(' ');
+  const facts = sentences.slice(1);
 
-  if (ageDays < FRESH_MAX_DAYS) return { kind: 'fresh', label: 'Fresh', summary };
-  if (ageDays < LONG_OPEN_DAYS) return { kind: 'open-a-while', label: 'Open a while', summary };
-  return { kind: 'long-open', label: 'Long-open', summary };
+  if (ageDays < FRESH_MAX_DAYS) return { kind: 'fresh', label: 'Fresh', summary, facts };
+  if (ageDays < LONG_OPEN_DAYS) return { kind: 'open-a-while', label: 'Open a while', summary, facts };
+  return { kind: 'long-open', label: 'Long-open', summary, facts };
 }
